@@ -1,0 +1,146 @@
+---
+import Layout from '../../layouts/BlogPost.astro';
+import '../../styles/guide.css';
+import { GUIDE_HUB, GUIDE_PAGES } from '../../data/guides';
+---
+
+<Layout
+	title={GUIDE_HUB.title}
+	description={GUIDE_HUB.description}
+	pubDate={new Date('2026-11-20')}
+>
+	<div class="guide-article">
+		<div class="guide-lead">
+			<p>
+				自宅コーヒーの味は、高価なマシンを買うことよりも<strong>「豆の性質・焙煎の仕組み・お湯の通し方」</strong>の3つを知ることで劇的に安定します。この基礎知識ガイドでは、自家焙煎歴15年の管理人（珈琲豆仙人）の実践経験と客観的なスペック・科学データをベースに、おうちコーヒーの基本を5つのテーマに分けて体系化しました。
+			</p>
+		</div>
+
+		<nav class="guide-toc" aria-label="このページの内容">
+			<p class="guide-toc-title">📑 このガイドの歩き方</p>
+			<ol>
+				<li><a href="#themes">5つの基礎知識テーマから選ぶ</a></li>
+				<li><a href="#roadmap">目的別・最初に読むおすすめの順番</a></li>
+				<li><a href="#spec-card">当ブログの「コーヒー豆スペックカード」の見方</a></li>
+				<li><a href="#standards">珈琲暮らしの検証・解説スタンス</a></li>
+			</ol>
+		</nav>
+
+		<h2 id="themes">1. 5つの基礎知識テーマ</h2>
+		<p>
+			気になるテーマから読み進めていただけます。すでに豆を買って手元にある方は「おすすめの淹れ方」、これから生豆を自分で焼いてみたい方は「手網焙煎・自家焙煎の始め方」から入るのがスムーズです。
+		</p>
+
+		<div class="guide-hub-grid">
+			{GUIDE_PAGES.map((guide) => (
+				<a href={guide.href} class="guide-hub-card">
+					<div class="guide-hub-card-top">
+						<span class="guide-hub-icon">{guide.icon}</span>
+						<span class="guide-hub-badge">{guide.badge}・約{guide.readingMinutes}分</span>
+					</div>
+					<h3>{guide.title}</h3>
+					<p>{guide.summary}</p>
+					<div class="guide-hub-card-footer">
+						<span>基礎知識を読む</span>
+						<span>→</span>
+					</div>
+				</a>
+			))}
+		</div>
+
+		<h2 id="roadmap">2. 目的別・最初に読むおすすめの順番</h2>
+		<div class="guide-table-wrap">
+			<table class="guide-table">
+				<thead>
+					<tr>
+						<th>あなたの目的</th>
+						<th>1ページ目</th>
+						<th>2ページ目</th>
+						<th>ゴール</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td><strong>買った豆を今日から美味しく淹れたい</strong></td>
+						<td><a href="/guide/brewing/">おすすめの淹れ方（高木まろやか式）</a></td>
+						<td><a href="/guide/roasting/#storage">鮮度と保存の基本</a></td>
+						<td>器具に頼らず雑味のないまろやかな一杯を再現</td>
+					</tr>
+					<tr>
+						<td><strong>好みの豆を迷わず選べるようになりたい</strong></td>
+						<td><a href="/guide/beans/">豆の基礎知識</a></td>
+						<td><a href="/guide/roasting/">焙煎と味わいの科学</a></td>
+						<td>産地・精製法・焙煎度から好みの味を逆算</td>
+					</tr>
+					<tr>
+						<td><strong>手網で自家焙煎にチャレンジしたい</strong></td>
+						<td><a href="/guide/home-roasting/">手網焙煎・自家焙煎の始め方</a></td>
+						<td><a href="/guide/roasting/">焙煎と味わいの科学</a></td>
+						<td>100〜150gの安全・低コスト手網焙煎を成功させる</td>
+					</tr>
+					<tr>
+						<td><strong>これから道具を少しずつ揃えたい</strong></td>
+						<td><a href="/guide/equipment/">器具の選び方と揃え方</a></td>
+						<td><a href="/guide/brewing/">抽出理論と味調整</a></td>
+						<td>無駄買いを防ぎ、ミルから順にコスパ良く揃える</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+		<h2 id="spec-card">3. 当ブログの「コーヒー豆スペックカード」の見方</h2>
+		<p>
+			「珈琲暮らし」の各コーヒー豆レビュー記事には、価格と内容量・産地・精製法・焙煎度から客観的に整理した<strong>スペックカード</strong>を掲載しています。以下の基準を知っておくと、どの豆が自分の好みや予算に合うか一目で比較できます。
+		</p>
+
+		<h3>4つのグレード分類基準</h3>
+		<div class="guide-grade-grid">
+			<div class="guide-grade-card">
+				<span class="guide-grade-badge" style="background: #b45309;">🏆 トップスペシャルティ (COE級)</span>
+				<h4>国際品評会・希少ロット</h4>
+				<p>
+					パナマ・ゲイシャやCup of Excellence（COE）入賞ロットなど、特別な香りと希少性を持つトップクラス。1杯あたりの単価は高めですが、唯一無二のフローラル感や果実味が味わえます。
+				</p>
+			</div>
+			<div class="guide-grade-card">
+				<span class="guide-grade-badge" style="background: #4f46e5;">💎 スペシャルティコーヒー</span>
+				<h4>単一農園・シングルオリジン</h4>
+				<p>
+					産地や農園・精製法が明確な高品質ロット（SCA評価80点以上相当の流通帯）。テロワール由来の個性的な酸味・甘み・透明感を楽しみたいときに最適です。
+				</p>
+			</div>
+			<div class="guide-grade-card">
+				<span class="guide-grade-badge" style="background: #0284c7;">☕ プレミアム / 高品位ブレンド</span>
+				<h4>専門店ブレンド・厳選ロット配合</h4>
+				<p>
+					複数の良質な豆を配合し、甘み・コク・苦味のバランスを整えた日常のご褒美向け。ブラックでもカフェオレでも破綻しにくい安定した味わいが強みです。
+				</p>
+			</div>
+			<div class="guide-grade-card">
+				<span class="guide-grade-badge" style="background: #059669;">📦 デイリー・コモディティ</span>
+				<h4>定番商業規格・大容量コスパ豆</h4>
+				<p>
+					500g〜2kgの大容量セットや定番商業規格豆など、毎日気兼ねなく飲める高コスパ帯。深煎り中心でミルクとの相性も良く、1杯あたり数十円台から楽しめます。
+				</p>
+			</div>
+		</div>
+
+		<h3>1杯あたり換算コストと5大風味指標</h3>
+		<ul>
+			<li><strong>1杯あたり換算コスト</strong>：商品価格と総内容量（g）から、<strong>標準的な1杯分「15g使用」あたりのおおよその原価（円）</strong>を算出しています。袋の価格だけでなく1杯単位でコスパを比較するための目安です。</li>
+			<li><strong>5大風味指標（各1.0〜5.0）</strong>：焙煎度と精製プロセスの傾向をもとに、<em>フローラルアロマ・クエン酸様の明るい酸質・クリーンカップ（透明感）・苦味とロースト感・ボディ（口当たりの厚み）</em>のバランスを示しています。</li>
+			<li><strong>推奨抽出湯温</strong>：浅煎りは香りと酸味を開く高めの湯温（90〜93℃）、中煎り〜中深煎りは甘み・バランス重視（86〜89℃）、深煎りは雑味を出さない低めの湯温（一般基準80〜85℃のうち、スペックカードでは標準目安として82〜85℃）を案内しています。</li>
+		</ul>
+
+		<h2 id="standards">4. 珈琲暮らしの検証・解説スタンス</h2>
+		<div class="guide-callout guide-callout-tip">
+			<p class="guide-callout-title">☕ 管理人（珈琲豆仙人）より</p>
+			<p>
+				私は手網焙煎からスタートし、オーブントースター改造機を経て、現在はガス式自作焙煎機を回すほど自家焙煎に魅せられてきました。一方で、ブログで紹介する市販の豆や最新マシンのすべてを自腹購入できているわけではありません。だからこそ、<strong>「実際に培った焙煎・抽出の現場感覚」と「公開されている公式仕様・成分データ・検証条件の公平な整理」</strong>を明確に分けて発信することをルールにしています。
+			</p>
+			<p>
+				詳しいプロフィールや検証方針は <a href="/about/">プロフィール・当ブログについて</a> もあわせてご覧ください。また、記事全体からテーマを探したい場合は <a href="/">トップページの検索・ジャンル絞り込み</a> や <a href="/archive/">過去ログ一覧</a> も活用できます。
+			</p>
+		</div>
+	</div>
+</Layout>

@@ -1,0 +1,260 @@
+---
+import Layout from '../../layouts/BlogPost.astro';
+import GuideFooterSection from '../../components/GuideFooterSection.astro';
+import '../../styles/guide.css';
+import { HOME_ROASTING_AFFILIATE_LINKS } from '../../data/guides';
+
+const faq = [
+	{
+		question: '手網焙煎で1回に焼く生豆は何グラムくらいがおすすめですか？',
+		answer:
+			'1回あたり100g〜150gがおすすめです。手網焙煎は10分以上網を振り続けるため、200g以上入れると重さで腱鞘炎など手首や指に負担がかかり、焼きムラも出やすくなります。',
+	},
+	{
+		question: '自宅のSiセンサー付きガスコンロでも手網焙煎はできますか？',
+		answer:
+			'「高温炒めモード」などでセンサーを解除できる機種であれば可能です。センサーを切れない場合は途中で自動的に弱火へ落とされ火力不足になりやすいため、カセットコンロを用意した方が安定して焙煎できます。',
+	},
+	{
+		question: '100円ショップの網でも代用できますか？',
+		answer:
+			'ダイソーなどの持ち手付き網（ザル）でも代用できますが、振ったときに豆が飛び出さないよう「蓋」が必須です。蓋になる別の網を用意し、振っても外れないように金属針金やクリップ等でしっかり固定する工作を行ってください。',
+	},
+	{
+		question: '生豆を焙煎直前に水やお湯で洗っても大丈夫ですか？',
+		answer:
+			'はい、むしろおすすめです。手網焙煎は構造上、焙煎中にチャフ（薄皮）を取り除くのが難しいため、焙煎直前に水やお湯で洗ってチャフや汚れを落としておくと、焦げたチャフ由来の雑味が確実に減ります。',
+	},
+];
+---
+
+<Layout
+	title="手網焙煎・自家焙煎の始め方｜道具・生豆洗い・手順"
+	description="これから自家焙煎を始めたい方向けの手網焙煎完全マニュアル。100〜150gの適量、Siセンサー対策とカセットコンロ、100均網での蓋工作、焙煎直前の生豆水洗いのコツまで詳しく解説します。"
+	pubDate={new Date('2026-11-20')}
+	faq={faq}
+>
+	<div class="guide-article">
+		<div class="guide-pr-notice">
+			💡 <strong>PR/Notice</strong>: 本ページにはプロモーション（Amazon・楽天市場・Yahoo!ショッピング等のアフィリエイトリンク）が含まれます。
+		</div>
+
+		<div class="guide-lead">
+			<p>
+				私が自家焙煎を始めた15年前の最初の道具も、キッチンのコンロ前で振る<strong>「手網（てあみ）」</strong>でした。数千円ほどの初期投資で生豆から自分の好みの煎り加減を探れる手網焙煎は、コーヒーの奥深さを知る一番の近道です。ここでは、15年の経験の中で辿り着いた<strong>「失敗しない豆の量・コンロ選び・生豆の事前水洗い・100均網の工夫」</strong>まで、初心者がつまずきやすいポイントをすべて実践目線でまとめました。
+			</p>
+		</div>
+
+		<nav class="guide-toc" aria-label="目次">
+			<p class="guide-toc-title">📑 このページの目次</p>
+			<ol>
+				<li><a href="#tools">手網焙煎に必要な道具と選び方（専用網・100均工作・コンロ）</a></li>
+				<li><a href="#prep">最重要ポイント：生豆の量（100〜150g）と直前の水洗い</a></li>
+				<li><a href="#steps">手網焙煎の実践5ステップ（水抜き〜1ハゼ〜急冷）</a></li>
+				<li><a href="#safety">よくある失敗とキッチンでの安全対策</a></li>
+				<li><a href="#step-up">もっと楽に・たくさん焼きたくなったら（焙煎機へ）</a></li>
+			</ol>
+		</nav>
+
+		<h2 id="tools">1. 手網焙煎に必要な道具と選び方</h2>
+		<p>
+			手網焙煎を始めるのに、最初から高価な専用焙煎機は必要ありません。まずは<strong>「蓋付きの金属製手網」「火力が安定するコンロ」「コーヒー生豆」「うちわ・ドライヤー（冷風）など」</strong>が揃えばすぐに始められます。
+		</p>
+
+		<h3>① 焙煎用の手網（蓋付きの専用ザル or 100均DIY）</h3>
+		<p>
+			一番手軽で確実なのは、コーヒー焙煎用として販売されている<strong>蓋付きの手網ロースター（煎り網）</strong>です。二重蓋やストッパーで振っても豆がこぼれにくく、柄のバランスも焙煎向けに作られています。
+		</p>
+
+		<div class="guide-aff-box">
+			<div class="guide-aff-box-header">
+				<span class="guide-aff-tag">定番スタート道具</span>
+				<h4>コーヒー焙煎用 手網ロースター（専用ザル）</h4>
+			</div>
+			<p class="guide-aff-desc">
+				蓋のロックがしっかりしており、網の目も生豆が落ちないサイズに設計されているため、最初の失敗を大きく減らせます。
+			</p>
+			<div class="guide-aff-buttons">
+				<a
+					href={HOME_ROASTING_AFFILIATE_LINKS.roastNet.amazon}
+					target="_blank"
+					rel="sponsored noopener noreferrer"
+					class="guide-aff-btn guide-aff-btn-amazon"
+				>
+					🛒 Amazonで手網を探す
+				</a>
+				<a
+					href={HOME_ROASTING_AFFILIATE_LINKS.roastNet.rakuten}
+					target="_blank"
+					rel="sponsored noopener noreferrer"
+					class="guide-aff-btn guide-aff-btn-rakuten"
+				>
+					🔴 楽天市場で手網を探す
+				</a>
+				<a
+					href={HOME_ROASTING_AFFILIATE_LINKS.roastNet.yahoo}
+					target="_blank"
+					rel="sponsored noopener noreferrer"
+					class="guide-aff-btn guide-aff-btn-yahoo"
+				>
+					🟣 Yahoo!で手網を探す
+				</a>
+			</div>
+			<p class="guide-aff-note">※リンク先は各ECモールの検索結果ページです。在庫・価格は最新表示をご確認ください。</p>
+		</div>
+
+		<div class="guide-callout guide-callout-tip">
+			<p class="guide-callout-title">💡 もっと安く試したいなら「ダイソー等の100均手網DIY」もアリ</p>
+			<p>
+				「まずは最低限の出費で試してみたい」という場合は、ダイソーなどの100円ショップで買える持ち手付きの金属ザル・手網でも焙煎自体は可能です。ただし、<strong>10分以上激しく振り続けることになるため「蓋」は必須</strong>です。
+			</p>
+			<p>
+				本体と同じ口径で蓋代わりになる金属の網（もう1枚のザルや丸網など）を別途用意し、豆を入れて振っても絶対に開いたり外れたりしないよう、<strong>針金や金属クリップ等で蝶番・留め具を作って固定する工作</strong>を必ず行ってください（※直火の上で振るため、溶ける可能性のある樹脂・プラスチック製パーツは絶対に使わないでください）。
+			</p>
+		</div>
+
+		<h3>② コンロ（熱源）の選び方：Siセンサー対策とカセットコンロ</h3>
+		<p>
+			手網焙煎で見落とされがちな最大の落とし穴が、家庭用ビルトインガスコンロの<strong>Siセンサー（過熱防止センサー）</strong>です。
+		</p>
+		<ul>
+			<li><strong>センサーを切れるなら切ってから使う</strong>：ご家庭のガスコンロに「高温炒めモード」などのセンサー解除・緩和機能がある場合は、必ず設定を切ってから焙煎してください。センサーが働くと、焙煎の肝心なタイミングで自動的に弱火へ落とされてしまい、火力不足で生焼け・酸っぱさの原因になります。</li>
+			<li><strong>解除できないなら「カセットコンロ」がおすすめ</strong>：センサーを無効化できないコンロやIHクッキングヒーターのご家庭では、カセットコンロを用意する方が安定した火力を保てます。卓上カセットコンロならベランダや換気扇下へ持ち出しやすいのも大きな利点です。</li>
+		</ul>
+
+		<div class="guide-aff-box">
+			<div class="guide-aff-box-header">
+				<span class="guide-aff-tag">安定火力・屋外/換気扇下にも</span>
+				<h4>カセットコンロ ＆ 焙煎用コーヒー生豆</h4>
+			</div>
+			<p class="guide-aff-desc">
+				生豆は扱いやすいブラジルやコロンビア（ウォッシュド）の500g〜1kgパックから始めると練習しやすいです。詳しくは <a href="/blog/green-coffee-beans-roast-1kg-guide/">コーヒー生豆1kgの選び方ガイド</a> も参考にしてください。
+			</p>
+			<div class="guide-aff-buttons">
+				<a
+					href={HOME_ROASTING_AFFILIATE_LINKS.cassetteStove.amazon}
+					target="_blank"
+					rel="sponsored noopener noreferrer"
+					class="guide-aff-btn guide-aff-btn-amazon"
+				>
+					🛒 Amazonでカセットコンロを見る
+				</a>
+				<a
+					href={HOME_ROASTING_AFFILIATE_LINKS.greenBeans.amazon}
+					target="_blank"
+					rel="sponsored noopener noreferrer"
+					class="guide-aff-btn guide-aff-btn-amazon"
+				>
+					☕ Amazonで焙煎用生豆を見る
+				</a>
+			</div>
+		</div>
+
+		<h3>③ その他あると便利な小物</h3>
+		<ul>
+			<li><strong>大きめの金属ザル・ネット</strong>：冷却は焙煎時の手網のままでも行えますが、別の金属ザルがあると素早く冷やせて便利です。また、焙煎前の生豆を水洗いするためにも、焙煎用とは別のザルやネットがあると重宝します。</li>
+			<li><strong>うちわ・扇風機・ドライヤー（冷風）</strong>：煎り止め後に豆の余熱を素早く奪うため。</li>
+			<li><strong>軍手または耐熱ミトン・キッチンタイマー</strong>：1ハゼや総焙煎時間の計測と火傷防止に役立ちます。</li>
+		</ul>
+
+		<h2 id="prep">2. 最重要ポイント：生豆の量（100〜150g）と直前の水洗い</h2>
+		<h3>1回の生豆量は「100g〜150g」に抑える</h3>
+		<p>
+			「せっかく焼くならまとめて200g・300g焼きたい」と思いがちですが、<strong>最初は必ず100g〜150g</strong>にしてください。手網焙煎はコンロの上で<strong>10分〜15分ほど網を振り続ける作業</strong>になります。生豆が増えるほど網が重くなり、手首や指に強い負荷がかかって<strong>腱鞘炎の原因</strong>になりかねません（<strong>実は管理人自身も、手網焙煎で手首や指を酷使して腱鞘炎になってしまったことがあります</strong>）。100〜150g（焙煎後で約85〜130g・コーヒー約5〜8杯分／1杯15g換算）なら腕の疲れも少なく、熱が均一に通りやすいため焼きムラも劇的に減ります。
+		</p>
+
+		<h3>ハンドピックと「焙煎直前の水洗い・湯洗い」（管理人おすすめ）</h3>
+		<ol>
+			<li><strong>ハンドピック（欠点豆の除去）</strong>：計量した生豆を平皿やバットに広げ、黒く変色した豆・虫食い豆・割れた豆を取り除きます。</li>
+			<li><strong>焙煎直前に水またはお湯で洗う</strong>：手網焙煎は網の内部からチャフ（生豆の薄皮）を吹き飛ばす構造がないため、そのまま焼くと焦げたチャフが豆にまとわりついて雑味が出やすくなります。そこでおすすめなのが、<strong>焙煎を始める直前に、焙煎用とは別に用意したザルやネットに生豆を入れ、水やお湯でゴシゴシ洗い流す方法</strong>です。手やネットで擦るようにゴシゴシしていると、表面の汚れと一緒にチャフが剥がれて落ちていきます。豆に付いた薄皮は少し剥がれにくいものもあるため、全部を完璧に落とし切ろうとせず<strong>ある程度綺麗になったらOK</strong>です。洗った後はザルでよく水気を切り、清潔なキッチンペーパーで表面の水分を軽く拭き取ってから手網へ移してください（※洗って長時間放置せず、すぐ焙煎にかけます）。</li>
+		</ol>
+
+		<h2 id="steps">3. 手網焙煎の実践5ステップ（水抜き〜1ハゼ〜急冷）</h2>
+		<p>
+			目安の所要時間は全体で<strong>10〜15分前後</strong>です。腕が疲れないよう、手首だけで返すのではなく「前後に水平にスライドさせながら豆を転がす」イメージで動かします。
+		</p>
+
+		<div class="guide-step-list">
+			<div class="guide-step-card">
+				<div class="guide-step-num">1</div>
+				<div class="guide-step-body">
+					<h3>水抜き（開始〜約4〜5分）：高め・弱中火でじっくり水分を飛ばす</h3>
+					<p>
+						火から20〜30cmほど高めの位置に手網を構え、弱火〜弱中火で絶えず左右・前後に揺すりながら生豆の表面と内部の水分を抜きます。直前に水洗いした場合は最初の1〜2分で表面の水気が飛ぶため、焦らず均一に温めます。生豆が青臭い香りから「干し草やトーストのような香り」へ変わり、色が薄いクリーム色になれば水抜き完了です。
+					</p>
+				</div>
+			</div>
+
+			<div class="guide-step-card">
+				<div class="guide-step-num">2</div>
+				<div class="guide-step-body">
+					<h3>温度上昇〜メイラード反応（約5〜8分）：少しずつ火に近づけ中火へ</h3>
+					<p>
+						火元から15〜20cmほどへ少し下げ、中火程度でテンポよく振り続けます。豆が薄茶色（シナモン色）に色づき、香ばしい甘い匂いが立ち上ってきます。ここで火力が弱すぎると渋味が残りやすいため、焦げない程度にしっかり熱を入れます。
+					</p>
+				</div>
+			</div>
+
+			<div class="guide-step-card">
+				<div class="guide-step-num">3</div>
+				<div class="guide-step-body">
+					<h3>1ハゼ（約8〜10分）：「パチパチ！」と弾ける音を聞く</h3>
+					<p>
+						豆内部の水蒸気が抜けて「パチッ、パチッ」と軽快に弾ける音が始まります（これが<strong>1ハゼ</strong>です）。浅煎り（ライト〜ミディアム）を狙う場合は、1ハゼが落ち着く頃、あるいは1ハゼ開始から数十秒〜1分半ほどで火から下ろします。
+					</p>
+				</div>
+			</div>
+
+			<div class="guide-step-card">
+				<div class="guide-step-num">4</div>
+				<div class="guide-step-body">
+					<h3>2ハゼと煎り止め（約11〜14分）：「ピチピチ」鳴ったら好みで引き上げ</h3>
+					<p>
+						1ハゼが完全に収まった後、さらに焼き続けると「ピチピチ、チリチリ」という細かい音の<strong>2ハゼ</strong>が始まります。中煎り〜中深煎りなら2ハゼ直前〜鳴り始め、深煎りなら2ハゼ中盤が煎り止めの合図です。火から外しても余熱で1段階ほど焙煎が進むため、<strong>「目標のほんの一歩手前」</strong>で引き上げるのがコツです。
+					</p>
+				</div>
+			</div>
+
+			<div class="guide-step-card">
+				<div class="guide-step-num">5</div>
+				<div class="guide-step-body">
+					<h3>急冷とガス抜き（煎り止め直後）：1分以内に冷まし切る</h3>
+					<p>
+						火から下ろしたら、焙煎に使った手網のまま（または別で用意した金属ザルへ移して）、うちわやドライヤーの冷風・扇風機を使って一気に冷まします。手で触れる温度まで素早く冷やすことで、余熱による過焙煎を防げます。直後に試飲するのも自家焙煎の醍醐味ですが、<strong>2〜3日密閉容器で休ませる（ガス抜き）</strong>と味がまろやかにまとまります。
+					</p>
+				</div>
+			</div>
+		</div>
+
+		<h2 id="safety">4. よくある失敗とキッチンでの安全対策</h2>
+		<div class="guide-callout guide-callout-warn">
+			<p class="guide-callout-title">⚠️ 安全に楽しむための必須ルール</p>
+			<ul>
+				<li><strong>換気扇は必ず「強」で回す（できれば窓も少し開ける）</strong>：特に中深煎り〜深煎りでは白い煙がかなり出ます。火災報知器が煙に反応しないよう、換気扇の真下で換気十分に行ってください。</li>
+				<li><strong>チャフの引火・火傷に注意</strong>：乾いたチャフがコンロの五徳に落ちて一瞬燃えることがあります。コンロ周りにキッチンペーパーや布巾など燃えやすい物を置かず、必ず軍手やミトンを着用してください。</li>
+				<li><strong>カセットコンロ使用時の注意</strong>：輻射熱でカセットボンベが過熱しないよう、長時間の強火連続使用や、ボンベカバーの上に網やザルを覆いかぶせる配置は避け、コンロの取扱説明書に従って安全に使用してください。</li>
+			</ul>
+		</div>
+
+		<h3>よくある味の失敗と修正ポイント</h3>
+		<ul>
+			<li><strong>酸っぱくて青臭い・渋い</strong>：水抜き不足または火力不足（Siセンサー作動）による「芯残り」の可能性が高いです。最初の水抜きを丁寧にしつつ、中盤は火力を落とさず1ハゼまでしっかり温度を上げてください。</li>
+			<li><strong>豆の表面だけ焦げて中が白い</strong>：火に近すぎ・強火すぎ、または手網を振るスピードが遅いサインです。火から少し離し、常に豆が網の中で転がり続けるリズムを保ちます。</li>
+		</ul>
+
+		<h2 id="step-up">5. もっと楽に・たくさん焼きたくなったら（焙煎機へ）</h2>
+		<p>
+			私自身、手網焙煎からスタートした後、「もっと安定した熱量で、腕が疲れずにたくさん焼きたい」と感じてオーブントースター改造焙煎機やガス式自作焙煎機へステップアップしていきました（詳しい経緯は <a href="/about/">プロフィール</a> にまとめています）。
+		</p>
+		<p>
+			「手網は楽しいけれど毎回腕を振り続けるのは大変」「煙やチャフを抑えながら再現性を上げたい」と感じ始めたら、市販の家庭用焙煎機の導入も検討してみてください。手網で1ハゼ・2ハゼの音と香り変化を身体で覚えておくと、家庭用焙煎機へ移行したときのプロファイル調整が格段に上達します。
+		</p>
+		<ul>
+			<li><a href="/blog/home-coffee-roaster-ranking/">家庭用焙煎機 自家焙煎おすすめ人気ランキング比較</a></li>
+			<li><a href="/blog/aubel-craft-roast-kit-review-comparison/">アウベルクラフト焙煎キットの徹底検証レビュー</a></li>
+			<li><a href="/blog/gene-cafe-cbr101a-roaster-review/">Gene Cafe CBR-101A の温度・時間プロファイル検証</a></li>
+		</ul>
+	</div>
+
+	<GuideFooterSection slot="after-guide" currentGuideId="home-roasting" sectionTitle="生豆・家庭用焙煎機の関連記事" />
+</Layout>

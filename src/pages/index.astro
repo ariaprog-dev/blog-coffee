@@ -5,6 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+import { GUIDE_PAGES } from '../data/guides';
 
 const posts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -84,6 +85,65 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 				max-width: 600px;
 				margin: 0 auto;
 				line-height: 1.7;
+			}
+
+			/* 基礎知識ガイドショートカット帯 */
+			.guide-banner-strip {
+				background: #ffffff;
+				border: 1px solid rgba(120, 53, 15, 0.14);
+				border-left: 5px solid #a16207;
+				border-radius: 14px;
+				padding: 1.1rem 1.35rem;
+				margin-bottom: 2.25rem;
+				box-shadow: 0 4px 12px rgba(120, 53, 15, 0.04);
+			}
+			.guide-banner-head {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				justify-content: space-between;
+				gap: 0.75rem;
+				margin-bottom: 0.85rem;
+			}
+			.guide-banner-title {
+				font-size: 1rem;
+				font-weight: 700;
+				color: #451a03;
+				margin: 0;
+			}
+			.guide-banner-all {
+				font-size: 0.85rem;
+				font-weight: 700;
+				color: #78350f;
+				text-decoration: none;
+				white-space: nowrap;
+			}
+			.guide-banner-all:hover {
+				text-decoration: underline;
+				color: #451a03;
+			}
+			.guide-banner-chips {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.55rem;
+			}
+			.guide-chip {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.35rem;
+				background: #fdf6e2;
+				border: 1px solid #fde68a;
+				color: #78350f;
+				font-size: 0.84rem;
+				font-weight: 600;
+				padding: 0.38rem 0.85rem;
+				border-radius: 9999px;
+				text-decoration: none;
+				transition: background 0.15s ease, transform 0.15s ease;
+			}
+			.guide-chip:hover {
+				background: #fef3c7;
+				transform: translateY(-1px);
 			}
 
 			/* 検索 & フィルターバー */
@@ -487,6 +547,22 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 			<section class="portal-hero">
 				<h1>珈琲暮らし</h1>
 				<p>至福の一杯を、自宅で。厳選された豆の香り、こだわりの抽出器具、心地よいカフェ時間を紡ぐ専門メディア。</p>
+			</section>
+
+			<!-- おうちコーヒー基礎知識ガイド導線 -->
+			<section class="guide-banner-strip" aria-label="おうちコーヒー基礎知識ガイド">
+				<div class="guide-banner-head">
+					<h2 class="guide-banner-title">📖 初めての方・もっと深く知りたい方へ｜おうちコーヒー基礎知識</h2>
+					<a href="/guide/" class="guide-banner-all">基礎知識トップを見る →</a>
+				</div>
+				<div class="guide-banner-chips">
+					{GUIDE_PAGES.map((g) => (
+						<a href={g.href} class="guide-chip">
+							<span>{g.icon}</span>
+							<span>{g.shortTitle}</span>
+						</a>
+					))}
+				</div>
 			</section>
 
 			<!-- 検索 & ジャンルフィルター -->
