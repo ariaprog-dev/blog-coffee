@@ -18,17 +18,14 @@ sidebarProducts:
   - title: 'ミルクピッチャー350ml 600ml 900ml　ミルクジャグ スチーム フォーム ミルクポット　計量カップ　ステンレス製　ラテアートピン付き 目盛り付き コーヒーラテアート用 ミルク泡立て器　ジャグ 　ドリンクピッチャー 耐熱 シルバー黒'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u72u1.ve2q5c7b.g00u72u1.ve2q6200/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funibuyoutdoor%2Fmilkpot-580ml%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funibuyoutdoor%2Fi%2F10000035%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/unibuyoutdoor/cabinet/compass1742340912.jpg?_ex=600x600'
-    price: 1980
     microCopy: '詳細を見る'
-  - title: '【お買い物マラソン限定最大1,000円OFFクーポン！】ミルクピッチャー ミルクジャグ 350ml 600ml 900ml スチーム フォームミルク用 ステンレス製 ミルクフォーマー コーヒーラテアート用 ミルクマグ ドリンクピッチャー 耐熱 ブラック シルバー'
+  - title: 'ミルクピッチャー ミルクジャグ 350ml 600ml 900ml スチーム フォームミルク用 ステンレス製 ミルクフォーマー コーヒーラテアート用 ミルクマグ ドリンクピッチャー 耐熱 ブラック シルバー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tkn81.ve2q59aa.g00tkn81.ve2q6ade/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fichifujiec%2Fnk049%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fichifujiec%2Fi%2F10000128%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ichifujiec/cabinet/nk049/nk049001.jpg?_ex=600x600'
-    price: 1980
     microCopy: '詳細を見る'
   - title: 'ステンレス ミルクジャグ ミルクピッチャー ラテアート ミルクマグ 350ml ミルクフォーマー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00slqj1.ve2q58b7.g00slqj1.ve2q6e2a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhappylab%2F10000011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhappylab%2Fi%2F10000011%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/happylab/cabinet/item/05979376/compass1664347853.jpg?_ex=600x600'
-    price: 1460
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="ミルクピッチャー350ml-600ml-900ml" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥1,980</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259F%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%2594%25E3%2583%2583%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC350ml%2520600ml%2520900ml" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -104,7 +101,7 @@ sidebarProducts:
 
 これを週に5回飲むと仮定すると、1ヶ月で約1,400円、1年間で約16,800円となる。一方で、カフェで1杯500円のラテを週5回飲むと、1ヶ月で約10,000円、1年間で約120,000円。
 
-この差額を考えると、初期投資として1,980円のピッチャーを購入しても、長期的に見れば圧倒的な節約になることがわかる。自宅で本格的なラテが楽しめ、なおかつ財布にも優しいのは嬉しいポイントだ。
+この差額を考えると、初期投資として専用のステンレスミルクピッチャーを導入しても（最新の販売価格は各ショップで確認）、長期的に見れば十分な節約につながりやすい。自宅で本格的なラテが楽しめ、なおかつ経済的にも無理なく続けやすい点は魅力だ。
 
 ## 完璧じゃないからこそ愛着がわく、小さな課題と向き合う
 
@@ -116,7 +113,7 @@ sidebarProducts:
 
 付属のラテアートピンは、デザインの幅を広げる補助ツールとして機能する。ラテアートの習得には練習が不可欠である。
 
-しかし、適切な道具と根気強い練習があれば、確実に上達できると実感している。
+しかし、適切な道具と継続的な練習を積み重ねれば、着実に描ける表現の幅を広げていける。
 
 容量選びも重要だ。ラインナップは350ml、600ml、900mlとある。
 
@@ -132,9 +129,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 1,980円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ユニバイ |
-| レビュー評価 | 4.62 (42件) |
 
 <strong>スペック情報</strong>
 

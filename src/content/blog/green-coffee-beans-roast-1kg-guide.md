@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '宅配便【コーヒー生豆】ブラジル　プレミアムショコラ　＜内容量＞1kg～10kg　家庭用 自家焙煎用'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00s9rc1.ve2q5c3a.g00s9rc1.ve2q6c40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F8coffee%2F8coffee-bra-01-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F8coffee%2Fi%2F10005731%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/8coffee/cabinet/compass1730964130.jpg?_ex=600x600'
-    price: 4137
     microCopy: '詳細を見る'
   - title: 'コーヒー生豆 コロンビア　スプレモ 1kg 送料無料 コーヒー豆 自家焙煎 生豆 珈琲 未焙煎 自家焙煎用生豆 珈琲生豆 ギフト お中元 ドリップ あす楽'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u3y41.ve2q540c.g00u3y41.ve2q603a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamatoshop%2F7130%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamatoshop%2Fi%2F10000030%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/yamatoshop/cabinet/compass1641529502.jpg?_ex=600x600'
-    price: 3520
     microCopy: '詳細を見る'
   - title: '宅配便【コーヒー生豆】ベトナム　RADAR FARM　Dung（ユン）さんのアラビカ　カティモール　アナエロビック　Natural＜内容量＞1kg～10kg　家庭用 自家焙煎用'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00s9rc1.ve2q5c3a.g00s9rc1.ve2q6c40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F8coffee%2F8coffee-vet-05%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F8coffee%2Fi%2F10005822%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/8coffee/cabinet/compass1739239520.jpg?_ex=600x600'
-    price: 4431
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -48,10 +45,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="宅配便-ブラジル-プレミアムショコラ-＜内容量＞1kg" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥4,137</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AE%2585%25E9%2585%258D%25E4%25BE%25BF%2520%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25B3%25E3%2583%25A9%2520%25EF%25BC%259C%25E5%2586%2585%25E5%25AE%25B9%25E9%2587%258F%25EF%25BC%259E1kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -122,7 +119,7 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 3,520円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | YAMATO屋 |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
@@ -138,7 +135,7 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 4,137円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 8coffee 楽天市場店 |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
@@ -150,11 +147,11 @@ sidebarProducts:
 
 「自家焙煎に慣れてきて、少し変わった風味にも挑戦してみたい」と感じたら、ベトナム RADAR FARM Dungさんのアラビカ カティモール アナエロビック Naturalを試してみるのも面白い。アナエロビック精製による、独特のフルーティーさやワインのような香りが魅力だ。
 
-この豆は、通常のコーヒーとは一線を画す風味を持つ。初めて口にした時は驚きと感動があった。通常のコーヒーに飽きてしまった人や、新しい味覚体験を求めている人には、ぜひ挑戦してみてほしい。ただし、独特の香りは好みが分かれる可能性があるため、まずは少量から試すのが賢明だろう。
+この豆は、通常のコーヒーとは一線を画す個性的な風味を持つ。日常的に飲む定番のブレンドに飽きてしまった人や、新しい味覚体験を求めている人に向いている選択肢だ。ただし、独特の香りは好みが分かれる可能性があるため、まずは少量から試すのが賢明だろう。
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 4,431円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 8coffee 楽天市場店 |
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/commodity-coffee-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コモディティ生豆 vs 大容量ブラジル業務用コーヒー豆 徹底比較！どっちを選ぶべき？</a> ／ <a href="/blog/luxury-coffee-beans-gift-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">高級コーヒー豆ギフトの選び方ガイド｜銘柄（ブルーマウンテン・ゲイシャ）と贈る相手別基準</a></p>

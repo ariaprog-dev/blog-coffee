@@ -4,7 +4,7 @@ description: '自家焙煎コーヒー豆1kgの大容量セットを無駄なく
 pubDate: '2026-10-19'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06823256/imgrc0101345526.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'grinder'
+mediaType: 'beans'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06805952/1bn106.jpg?_ex=600x600'
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/09142779/imgrc0087395060.jpg?_ex=600x600'
@@ -22,17 +22,14 @@ sidebarProducts:
   - title: '【まとめ買い・30%オフ】カロシ・トラジャ　1kg【自家焙煎コーヒー豆・レギュラーコーヒー】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tc6l1.ve2q5be3.g00tc6l1.ve2q67c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmamekohboh%2F0003-1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmamekohboh%2Fi%2F10000097%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06805952/1bn106.jpg?_ex=600x600'
-    price: 8120
     microCopy: '詳細を見る'
-  - title: '【まとめ買い・30％OFF】【送料無料】グァテマラ・アゾティアSHB 1kg【自家焙煎コーヒー豆・レギュラーコーヒ】'
+  - title: '【送料無料】グァテマラ・アゾティアSHB 1kg【自家焙煎コーヒー豆・レギュラーコーヒ】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tc6l1.ve2q5be3.g00tc6l1.ve2q67c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmamekohboh%2F0399-1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmamekohboh%2Fi%2F10000480%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/09142779/imgrc0087395060.jpg?_ex=600x600'
-    price: 8050
     microCopy: '詳細を見る'
   - title: '【まとめ買い・30%オフ】神田ブレンド 1kg【自家焙煎コーヒー豆・レギュラーコーヒー】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tc6l1.ve2q5be3.g00tc6l1.ve2q67c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmamekohboh%2F0053-1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmamekohboh%2Fi%2F10000113%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06742296/imgrc0101519253.jpg?_ex=600x600'
-    price: 7840
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -46,24 +43,24 @@ sidebarProducts:
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06805952/1bn106.jpg?_ex=600x600" alt="まとめ買い 30%オフ" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06805952/1bn106.jpg?_ex=600x600" alt="カロシ・トラジャ 自家焙煎コーヒー豆 1kg" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">☕ 専門エディター厳選</span><span style="color: #64748b; font-size: 0.75rem;">雑味ゼロ・高精度抽出</span></div>
-<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">まとめ買い 30%オフ</h4>
+<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">カロシ・トラジャ 自家焙煎コーヒー豆 1kg</h4>
 
-<div class="live-price-box" data-product-key="まとめ買い-30%オフ" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
+<div class="live-price-box" data-product-key="カロシ・トラジャ-自家焙煎コーヒー豆-1kg" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥8,120</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E8%25B2%25B7%25E3%2581%2584%252030%2525%25E3%2582%25AA%25E3%2583%2595" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AD%25E3%2582%25B7%25E3%2583%25BB%25E3%2583%2588%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25A3%2520%25E8%2587%25AA%25E5%25AE%25B6%25E7%2584%2599%25E7%2585%258E%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25201kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px;">
 <a href="https://hb.afl.rakuten.co.jp/hgc/g00tc6l1.ve2q5be3.g00tc6l1.ve2q67c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmamekohboh%2F0003-1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmamekohboh%2Fi%2F10000097%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #bf0000, #9e0000); color: #ffffff !important;">🔴 楽天市場（楽天ポイント還元）</a>
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E8%25B2%25B7%25E3%2581%2584%252030%2525%25E3%2582%25AA%25E3%2583%2595" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25AB%25E3%2583%25AD%25E3%2582%25B7%25E3%2583%25BB%25E3%2583%2588%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25A3%2520%25E8%2587%25AA%25E5%25AE%25B6%25E7%2584%2599%25E7%2585%258E%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25201kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
 
 </div>
 </div>
@@ -161,7 +158,7 @@ sidebarProducts:
 | コク | ★★★★ |
 | 甘味 | ★★★★ |
 | 酸味 | ★★★ |
-| 価格 | 7,490円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 内容量 | 1000g（500gずつ2袋） |
 | 品種 | ティピカ |
 | 精選方法 | ウォッシュド |
@@ -190,7 +187,7 @@ sidebarProducts:
 | コク | ★★★★ |
 | 甘味 | ★★★ |
 | 酸味 | ★★ |
-| 価格 | 8,120円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 内容量 | 1000g（500gずつ2袋） |
 | 品種 | ティピカ |
 | 精選方法 | スマトラ式 |
@@ -219,7 +216,7 @@ sidebarProducts:
 | コク | ★★ |
 | 甘味 | ★★★ |
 | 酸味 | ★★ |
-| 価格 | 8,050円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 内容量 | 1000g（500gずつ2袋） |
 | 品種 | ブルボンSHB |
 | 精選方法 | ウォッシュド |
@@ -248,7 +245,7 @@ sidebarProducts:
 | コク | ★★★ |
 | 甘味 | ★★★ |
 | 酸味 | ★★ |
-| 価格 | 7,840円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 内容量 | 1000g（500gずつ2袋） |
 | 使用豆 | グァテマラ・アゾティア、マンデリン・ラスナ・リントン、ブラジル・樹上完熟豆（DOT） |
 
@@ -265,7 +262,7 @@ sidebarProducts:
 
 まず、<strong>いきなり1kg購入する前に、200gや500gといった少量パックで相性を確かめる</strong>ことが有効である。どんなに評判の良い豆でも、自分の味覚に合うかは少量での確認を経て見極めるのが合理的な手順となる。
 
-少量で「これは！」と感じた豆を、次に1kgでまとめ買いする、というステップを踏むのが賢明だ。正直なところ、1kgは決して軽い買い物ではないので、このプロセスは重要だ。
+少量で「これは！」と感じた豆を、次に1kgでまとめ買いする、というステップを踏むのが賢明だ。確かに、1kgは決して軽い買い物ではないので、このプロセスは重要だ。
 
 次に、<strong>必要な器具が揃っているか確認しよう</strong>。豆の鮮度を最大限に保つためには、飲む直前に挽くのが鉄則だから、<strong>コーヒーミル（グラインダー）</strong>は必須だ。
 

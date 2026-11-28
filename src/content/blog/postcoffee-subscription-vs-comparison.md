@@ -22,17 +22,14 @@ sidebarProducts:
   - title: '【ふるさと納税】くるりカフェ オリジナル コーヒー ドリップ バッグ 【全3回定期便】 10g×10個 自家焙煎 ドリップコーヒー 珈琲 個包装 コーヒーバッグ オリジナル ブレンド お試し ポスト投函 30杯 簡単 本格コーヒー カフェタイム お取り寄せ 宮崎県 綾町 送料無料'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00smt31.ve2q5177.g00smt31.ve2q6588/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff453838-aya%2F0019-020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff453838-aya%2Fi%2F10001035%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f453838-aya/cabinet/krr/19-20_01.jpg?_ex=600x600'
-    price: 30000
     microCopy: '詳細を見る'
   - title: '【ふるさと納税】選べる定期便 自家焙煎 ブルーマウンテンNo.1＆ゲイシャ ポスト投函 6回 12回 珈琲 コーヒー お楽しみ Morrow珈琲'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00sxmc1.ve2q5f67.g00sxmc1.ve2q6d7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff402168-ogori%2F10000566%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff402168-ogori%2Fi%2F10000566%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f402168-ogori/cabinet/d_202405/sku_160455_01_web_s.jpg?_ex=600x600'
-    price: 125000
     microCopy: '詳細を見る'
   - title: '【ふるさと納税】コーヒー 定期便 6ヶ月 自家焙煎 世界の珈琲 飲み比べ 2種セット (豆/粉 選べる) 毎月お届け 100g×2袋×6回 計1.2kg 店主厳選 コーヒー豆 ブレンド 鮮度 丁寧 グルメ 生産地別 メール便 ポスト投函 お取り寄せ 福岡県 久留米市 送料無料'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t6uk1.ve2q53a2.g00t6uk1.ve2q6588/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff402036-kurume%2Fec106-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff402036-kurume%2Fi%2F10001343%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f402036-kurume/cabinet/iritanihonnpo/ec106-sku-s01.jpg?_ex=600x600'
-    price: 26000
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -54,10 +51,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="くるりカフェ-オリジナル-コーヒー-ドリップ-バッグ" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥30,000</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2581%258F%25E3%2582%258B%25E3%2582%258A%25E3%2582%25AB%25E3%2583%2595%25E3%2582%25A7%2520%25E3%2582%25AA%25E3%2583%25AA%25E3%2582%25B8%25E3%2583%258A%25E3%2583%25AB%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%2520%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2597%2520%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -78,7 +75,7 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 65,000円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 福岡県小郡市 |
 
 ### なぜブルーマウンテンは「珈琲の王様」なのか？その背景にある設計思想
@@ -115,7 +112,7 @@ Morrow珈琲の定期便を初めて利用する際、ブルーマウンテン�
 
 何度か試行錯誤を繰り返し、<strong>最適な抽出点</strong>を見つけ出すことが重要である。<strong>ドリップの落ちる速度が遅いと感じたら少し粗く、逆に薄いと感じたら少し細かく調整する</strong>ことが有効である。
 
-この微調整こそが、豆から淹れるコーヒーの醍醐味であり、自宅で本格的なコーヒーを追求する上での大切なプロセスだと実感する。
+この微調整こそが、豆から淹れるコーヒーの醍醐味であり、自宅で本格的なコーヒーを追求する上での大切なプロセスとなる。
 
 <strong>Morrow珈琲 ブルーマウンテン定期便はこちら</strong>
 
@@ -124,13 +121,13 @@ Morrow珈琲の定期便を初めて利用する際、ブルーマウンテン�
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.84rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DMorrow%25E7%258F%2588%25E7%2590%25B2%2520%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%259E%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2586%25E3%2583%25B3%25E5%25AE%259A%25E6%259C%259F%25E4%25BE%25BF" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMorrow%E7%8F%88%E7%90%B2%20%E3%83%96%E3%83%AB%E3%83%BC%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3%E5%AE%9A%E6%9C%9F%E4%BE%BF%2F" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DMorrow%25E7%258F%2588%25E7%2590%25B2%2520%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%259E%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2586%25E3%2583%25B3%25E5%25AE%259A%25E6%259C%259F%25E4%25BE%25BF" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
 </div>
 
-## 【ふるさと納税】くるりカフェ ドリップバッグ定期便：忙しい日々の救世主、手軽な本格派
+## 【ふるさと納税】くるりカフェ ドリップバッグ定期便：忙しい日々の有力な選択肢、手軽な本格派
 
 次に紹介するのは、宮崎県綾町のくるりカフェが提供するオリジナルドリップバッグの定期便だ。こちらは、手間をかけずに美味しいコーヒーを楽しみたいというニーズに特化した商品と言える。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 30,000円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 宮崎県綾町 |
 
 ### ドリップバッグが実現する「本格」と「手軽さ」の両立メカニズム
@@ -147,11 +144,11 @@ Morrow珈琲の定期便を初めて利用する際、ブルーマウンテン�
 
 また、粉が均一に浸らない、いわゆる「チャネリング」を防ぐためには、<strong>ゆっくりと円を描くように少量ずつお湯を注ぐ</strong>ことが重要だ。くるりカフェのドリップバッグを淹れる際、勢いよくお湯を注ぐと、粉全体に均一にお湯が行き渡らず、<strong>一部が抽出不足</strong>になる場合がある。
 
-以降は、最初の少量のお湯で粉全体を湿らせ、20秒ほど蒸らしてから、さらにゆっくりと注ぎ足す工夫をしている。このひと手間で、<strong>同じドリップバッグでも格段にクリアな味わい</strong>を引き出せるようになる。
+実際の抽出では、最初の少量のお湯で粉全体を湿らせ、20秒ほど蒸らしてから、さらにゆっくりと注ぎ足す工夫が有効である。このひと手間で、<strong>同じドリップバッグでも格段にクリアな味わい</strong>を引き出せるようになる。
 
 <strong>くるりカフェ ドリップバッグ定期便はこちら</strong>
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/specialty-coffee-subscription/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">PostCoffee（ポストコーヒー）の評判と口コミを徹底検証！無料コーヒー診断から届く定期便の本音レビュー</a> ／ <a href="/blog/gold-blend-premium-series-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ゴールドブレンドプレミアムの香りと味わい。毎朝の一杯を格上げする本音レビュー</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/specialty-coffee-subscription/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">PostCoffee（ポストコーヒー）の特徴と評判を徹底検証！無料コーヒー診断から届く定期便ガイド</a> ／ <a href="/blog/gold-blend-premium-series-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ゴールドブレンドプレミアムの香りと味わい。毎朝の一杯を格上げする特徴解説</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>くるりカフェ ドリップバッグ定期便</strong></div>
@@ -172,15 +169,11 @@ Morrow珈琲の定期便は、<strong>豆から淹れる本質的な楽しみ</s
 
 ふるさと納税におけるコストパフォーマンスは、寄付額と返礼品の内容を総合的に判断する必要がある。
 
-Morrow珈琲は寄付額が<strong>65,000円</strong>と高額だ。しかし、選べるプランによっては<strong>200gのブルーマウンテンNo.1とブレンドが12か月</strong>届く。
+Morrow珈琲の定期便は、選べるプランによっては<strong>200gのブルーマウンテンNo.1とブレンドが12か月（計4.8kg）</strong>届き、年間を通じてまとまった杯数を確保できるのが強みだ（最新の寄付額は各ショップで確認）。
 
-仮に200gで約20杯分とすると、年間で合計約240杯分。1杯あたりの寄付額は約270円となる。
+「珈琲の王様」と呼ばれる<strong>希少な豆を長期的に、そして安定的に供給</strong>してもらえる点は、毎日の贅沢を約束する選択肢と捉えることもできる。
 
-これは「珈琲の王様」と呼ばれる<strong>希少な豆を長期的に、そして安定的に供給</strong>してもらえると考えると、決して高い買い物ではない。毎日の贅沢を約束する投資と捉えることもできる。
-
-対して、くるりカフェは寄付額が<strong>30,000円</strong>。ドリップバッグ10個が3回（計30杯分）届く。
-
-1杯あたりの寄付額は1,000円だ。単純な杯数で比較すると割高に感じるが、これはあくまで「<strong>お試しサイズ</strong>」としての側面が強い。
+対して、くるりカフェはドリップバッグ10個が3回（計30杯分、計300g）届く仕様となっており（最新の寄付額は各ショップで確認）、総量よりも「<strong>お試しサイズ</strong>」としての側面が強い。
 
 様々なコーヒーを気軽に試したい人にとっては、手軽な価格帯で3ヶ月間、<strong>自家焙煎のオリジナルブレンド</strong>を楽しめる良い機会となる。
 
@@ -189,9 +182,9 @@ Morrow珈琲は寄付額が<strong>65,000円</strong>と高額だ。しかし、
 | <strong>提供形態</strong> | 豆または粉 | ドリップバッグ |
 | <strong>コーヒーの種類</strong> | ブルーマウンテンNo.1、ブレンド | オリジナルブレンド |
 | <strong>内容量（例）</strong> | 200g×2種×12か月（計4.8kg） | 10g×10個×3回（計300g） |
-| <strong>寄付額</strong> | 65,000円 | 30,000円 |
+| <strong>寄付額</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 | <strong>期間</strong> | 6か月または12か月 | 3か月 |
-| <strong>1杯あたりの寄付額（概算）</strong> | 約270円（200g/20杯換算、12か月の場合） | 1,000円（10g/1杯換算、3回の場合） |
+| <strong>総量・ボリューム感</strong> | 大容量・長期定期便向け | 少量・お試しサイズ向け |
 | <strong>淹れる手間</strong> | ミル、ドリッパー等器具が必要 | カップとお湯のみ |
 | <strong>鮮度維持</strong> | 豆なら挽きたて、粉は早期消費推奨 | 個包装で比較的良好 |
 | <strong>カスタマイズ性</strong> | 高い（挽き目、湯温、注ぎ方） | 低い（湯温、注ぎ方のみ） |

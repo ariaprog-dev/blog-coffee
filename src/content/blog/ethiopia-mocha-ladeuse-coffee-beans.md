@@ -18,7 +18,6 @@ sidebarProducts:
 - title: エチオピアモカ ラデュース
   url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A8%E3%83%81%E3%82%AA%E3%83%94%E3%82%A2%E3%83%A2%E3%82%AB%20%E3%83%A9%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%2F
   imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/0600/0647-15r.jpg?_ex=600x600
-  price: 2980
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -48,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="エチオピアモカ-ラデュース" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 0.95rem; font-weight: 700; color: #334155;">価格・在庫は各ショップで確認</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2583%2581%25E3%2582%25AA%25E3%2583%2594%25E3%2582%25A2%25E3%2583%25A2%25E3%2582%25AB%2520%25E3%2583%25A9%25E3%2583%2587%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%25B9" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -108,17 +107,11 @@ sidebarProducts:
 
 ## 毎日の一杯を豊かにするコスパと手軽さ
 
-エチオピアモカを自宅で楽しむ最大のメリットは、そのコストパフォーマンスの高さにある。スペシャルティコーヒーをカフェで飲むと一杯あたり500円から700円程度はかかるが、豆を自身で購入し自宅で淹れれば、その費用は劇的に抑えられる。
+エチオピアモカを自宅で楽しむ最大のメリットは、そのコストパフォーマンスの高さにある。スペシャルティコーヒーをカフェで飲む場合と比べ、自分で豆を購入して自宅で淹れれば1杯あたりのコストを大きく抑えやすい（豆の最新価格は各ショップで確認可能）。
 
-仮に、一般的なスペシャルティコーヒー豆（200g）を1,500円で購入したとしよう。一杯あたり約10gの豆を使用すると考えれば、200gの豆で20杯分のコーヒーが淹れられる計算になる。
+「初期費用が気になる」という場合でも、基本的なハンドドリップセット（ドリッパー、サーバー、ケトル、ミル）は比較的手頃な予算帯のエントリーモデルから一通り揃えることが可能だ。一度器具を揃えてしまえば、あとは豆代とフィルター代くらいで済むため、長期的に見れば費用対効果の高い趣味となり得る。
 
-つまり、一杯あたりの豆のコストは75円だ。これにフィルターや電気代などの消耗品費を加えても、一杯100円程度で本格的なスペシャルティコーヒーが楽しめる計算となる。
-
-カフェで飲むのと比較して、1/5から1/7程度の価格で、毎日質の高いコーヒーを味わえることは非常に魅力的な要素である。
-
-「初期費用が気になる」という声も聞かれるが、基本的なハンドドリップセット（ドリッパー、サーバー、ケトル、ミル）を揃えても、数千円から1万円程度で一通り揃えることが可能だ。一度揃えてしまえば、あとは豆代とフィルター代くらいで済むため、長期的に見れば確実に元が取れる投資と言える。
-
-例えば、エントリーモデルのミルとドリッパーは合わせて5,000円程度で入手可能であり、これらで毎日コーヒーを淹れることができる。ミルには手動と電動があり、手動は静音性に優れるが時間と労力を要する。
+ミルには手動と電動があり、手動は初期費用を抑えつつ静音性に優れるが挽く時間と労力を要する。
 
 電動は手軽だが、価格帯と動作音が考慮点となる。用途や予算に合わせて選ぶのが良いだろう。
 

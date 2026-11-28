@@ -4,7 +4,7 @@ description: 'ドリップスタンド 木製の選び方・おすすめ比較�
 pubDate: '2026-10-16'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mukukoubou/cabinet/kochi/coffee-stand-m01s.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'grinder'
+mediaType: 'dripper'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/mukukoubou/cabinet/kochi/coffee-stand-m01s.jpg?_ex=600x600'
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/eatoki-r/cabinet/image7/100001332_1.jpg?_ex=600x600'
@@ -22,17 +22,14 @@ sidebarProducts:
   - title: '飛騨クラフト kochi コチ コーヒードリップスタンド 国産クラフト 木製 ウォールナット'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00q62o1.ve2q509f.g00q62o1.ve2q6187/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmukukoubou%2F10007189%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmukukoubou%2Fi%2F10009141%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mukukoubou/cabinet/kochi/coffee-stand-m01s.jpg?_ex=600x600'
-    price: 5500
     microCopy: '詳細を見る'
-  - title: '【クーポン発行中】【正規販売店】HARIO ハリオ ドリップスタンドセット ウォールナット ドリップスタンド 600ml コーヒー ドリッパー サーバー スタンド 4個セット コーヒードリッパー ハンドドリップ ドリッパースタンド 天然木 木製 セット【ポイント10倍】'
+  - title: '【正規販売店】HARIO ハリオ ドリップスタンドセット ウォールナット ドリップスタンド 600ml コーヒー ドリッパー サーバー スタンド 4個セット コーヒードリッパー ハンドドリップ ドリッパースタンド 天然木 木製 セット【ポイント10倍】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00urc81.ve2q5736.g00urc81.ve2q6099/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Featoki-r%2F100001332-yyot%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Featoki-r%2Fi%2F10000109%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/eatoki-r/cabinet/image7/100001332_1.jpg?_ex=600x600'
-    price: 11000
     microCopy: '詳細を見る'
   - title: '【マラソン期間中 最大P50.5倍】 ドリッパースタンド 木製 おしゃれ 送料無料ペレグリンデザインウッドペッカー コーヒードリップスタンド WPCDPeregrine Design Woodpecker コーヒードリッパー キャンプ'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pzd81.ve2q548f.g00pzd81.ve2q65eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplywood%2F19950002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fplywood%2Fi%2F10015508%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/plywood/cabinet/501/19950002.jpg?_ex=600x600'
-    price: 13200
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -54,10 +51,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="飛騨クラフト-kochi-コチ-コーヒードリップスタンド" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥5,500</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%25A3%259B%25E9%25A8%25A8%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520kochi%2520%25E3%2582%25B3%25E3%2583%2581%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2597%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -92,14 +89,13 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | <strong>6,490円</strong> |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ギギliving |
 | 全体サイズ(cm) | 幅10×奥行13×高さ12.5 |
 | ドリッパーセット部分（上部穴） | 直径<strong>6.4cm</strong> |
 | 重量 | <strong>320g</strong> |
 | 材質 | 天然木（ウォールナット無垢材）、真鍮 |
 | 生産国 | 日本(飛騨) |
-| レビュー評価 | 4.0 (1件) |
 
 このスタンドの魅力は、ウォールナットが持つ深く落ち着いた色合いと、真鍮製のネジが織りなすコントラストだ。真鍮は経年変化によって色合いが深まり、使い込むほどに<strong>自分だけの「味」</strong>が出てくる。工業製品にはない、手仕事ならではの温かみが感じられるデザインだ。
 
@@ -126,7 +122,7 @@ MUKU工房の「飛騨クラフト kochi コチ コーヒードリップスタ�
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | <strong>5,500円</strong> |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | MUKU工房(家具&クラフト) |
 | 材質 | 木製（ウォールナット） |
 | 生産国 | 国産（飛騨クラフト） |
@@ -153,7 +149,7 @@ MUKU工房の「飛騨クラフト kochi コチ コーヒードリップスタ�
 
 | 比較項目 | ギギliving製スタンド | MUKU工房製スタンド |
 | :--- | :--- | :--- |
-| 価格 | <strong>6,490円</strong> | <strong>5,500円</strong> |
+| 価格 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 | 素材の明記 | ウォールナット<strong>無垢材</strong> | ウォールナット（木製） |
 | デザインアクセント | <strong>真鍮ネジ</strong> | なし（シンプル） |
 | サイズ（H×W×D） | 12.5×10×13cm | 詳細不明 |
@@ -161,7 +157,7 @@ MUKU工房の「飛騨クラフト kochi コチ コーヒードリップスタ�
 | 重量 | <strong>320g</strong> | 詳細不明 |
 | 生産背景 | 日本(飛騨) | 国産（飛騨クラフト） |
 
-価格差は<strong>990円</strong>だ。この差は、ギギlivingが「無垢材」であることを明確に謳い、かつ「真鍮ネジ」というデザインアクセントを加えている点に起因すると考えられる。無垢材は加工が難しく、材料コストも高くなりがちだ。真鍮のパーツもコストに影響する。
+両製品の価格差（最新の販売価格は各ショップで確認）は、ギギlivingが「無垢材」であることを明確に謳い、かつ「真鍮ネジ」というデザインアクセントを加えている点に起因すると考えられる。無垢材は加工が難しく、材料コストも高くなりがちだ。真鍮のパーツもコストに影響する。
 
 MUKU工房の製品は詳細スペックが不明なため断言はできないが、よりシンプルで装飾を排している分、コストを抑えられている可能性がある。また、ドリッパー穴のサイズが明記されているギギlivingの方が、<strong>手持ちのドリッパーとの相性を事前に確認できる</strong>点で安心感があるはずだ。
 
@@ -173,7 +169,7 @@ MUKU工房の製品は詳細スペックが不明なため断言はできない�
 
 このため、ドリップの前に<strong>濡れ布巾を用意する</strong>ことが推奨される。万が一跳ねてもすぐに拭き取れるようにするためである。
 
-また、ドリッパーの安定性を高めるため、底面の縁にシリコン製のバンドを巻いてみたこともある。これにより、<strong>ドリッパーとスタンドの密着性が高まり、さらに安定して抽出できる</strong>ようになった。
+また、ドリッパーの安定性を高めるため、底面の縁に薄手のシリコンシートやクッション材を添える使い方も有効だ。これにより、<strong>ドリッパーとスタンドの密着性が高まり、さらに安定して抽出しやすくなる</strong>。
 
 木製スタンドは、こうしたちょっとした手間や工夫を楽しむ余地がある道具だ。
 
@@ -182,10 +178,10 @@ MUKU工房の製品は詳細スペックが不明なため断言はできない�
 どちらのスタンドも「飛騨」の木工技術が詰まった、ウォールナットの魅力が光る製品であることは間違いない。あなたのコーヒーライフにどちらがフィットするか、選び方のヒントを提案しよう。
 
 *   <strong>デザイン性・所有欲を重視するなら「ギギliving製スタンド」</strong>
-    *   <strong>ウォールナット無垢材の豊かな表情</strong>と、<strong>真鍮ネジのアクセント</strong>が、道具としての美しさを追求する人にはたまらないはずだ。経年変化を楽しみながら長く愛用したい、とことんこだわりたいあなたには、ギギlivingがベストな選択肢だ。<strong>約6,500円</strong>という価格も、その価値を考えれば納得できる範囲だろう。
+    *   <strong>ウォールナット無垢材の豊かな表情</strong>と、<strong>真鍮ネジのアクセント</strong>が、道具としての美しさを追求する人にはたまらないはずだ。経年変化を楽しみながら長く愛用したい、とことんこだわりたいあなたには、ギギlivingが有力な選択肢となる。細部の仕上げや素材仕様にこだわるほど満足感を得やすい。
 
-*   <strong>シンプルさとコストを重視するなら「MUKU工房製スタンド」</strong>
-    *   <strong>5,500円</strong>という価格は、同じウォールナット材のスタンドとしては魅力的だ。装飾を排したミニマルなデザインは、どんなインテリアにも自然に馴染む。機能美を追求し、<strong>余計な要素を削ぎ落とした道具</strong>を好む人には、MUKU工房製が向いている。ただし、詳しいスペックが不明なため、購入時はショップへの問い合わせや口コミで情報を補完するのが賢明だ。
+*   <strong>シンプルさとコスパバランスを重視するなら「MUKU工房製スタンド」</strong>
+    *   同じウォールナット材を使いながら、装飾を排したミニマルなデザインと控えめな価格帯が魅力だ（最新の販売価格は各ショップで確認）。どんなインテリアにも自然に馴染み、機能美を追求して<strong>余計な要素を削ぎ落とした道具</strong>を好む人には、MUKU工房製が向いている。ただし、詳しいスペックが不明なため、購入時はショップへの問い合わせや商品詳細で情報を補完するのが賢明だ。
 
 ## まとめ
 

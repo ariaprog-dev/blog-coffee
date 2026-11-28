@@ -25,17 +25,14 @@ sidebarProducts:
   - title: '（東証上場の安心企業）新品・在庫ありKalita（カリタ）コーヒーミル　ナイスカットG［プレミアムブラウン］61119 KH-100　 送料無料（沖縄・離島配送不可）'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qs0i1.ve2q5c67.g00qs0i1.ve2q6701/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2F61119%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmitenekakakubamboo%2Fi%2F10015115%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mitenekakakubamboo/cabinet/03168880/03952843/04062394/61119.jpg?_ex=600x600'
-    price: 33900
     microCopy: '詳細を見る'
   - title: 'カリタ／Kalita ナイスカットG (プレミアムブラウン)　選べるコーヒー豆付 電動ミル 61119 　コーヒーミル グラインダー コーヒー豆 家庭用 業務用 上町珈琲 日本製 新品 ナイスカットミル 贈り物 包装無料'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qg4l1.ve2q5126.g00qg4l1.ve2q6818/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-uemachicoffee%2Fsm-nicecutg_pb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-uemachicoffee%2Fi%2F10000792%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/auc-uemachicoffee/cabinet/kalita/nicecutg-ir.jpg?_ex=600x600'
-    price: 39800
     microCopy: '詳細を見る'
   - title: 'ナイスカットG ナイスカットミル ブラウン インディアンレッド カリタ 小型 電動ミル コーヒーグラインダーコーヒーミル 電動 おしゃれ コーヒー カリタナイスカットG kalita ナイスカットミル コーヒーグラインダーギフト プレゼント 退職祝い 誕生日 母の日 父の日 シール'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00q4l41.ve2q55fb.g00q4l41.ve2q69d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcherrybell%2Fkalita_nicecut_b_c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcherrybell%2Fi%2F10003666%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/cherrybell/cabinet/item/ka/nicecut2026_1.jpg?_ex=600x600'
-    price: 37580
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -63,10 +60,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="新品-在庫ありkalita-コーヒーミル" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥33,900</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%2596%25B0%25E5%2593%2581%2520%25E5%259C%25A8%25E5%25BA%25AB%25E3%2581%2582%25E3%2582%258AKalita%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -111,7 +108,7 @@ sidebarProducts:
 | **10gの挽き時間** | **約5〜8秒（スムーズ）** | 約15〜20秒（ゆっくり） | **約3〜5秒（一瞬）** |
 | **本体サイズ（幅）** | **約12.0cm（最スリム）** | 約12.3cm | 約16.5cm（やや大柄） |
 | **本体重量** | 約2.3kg（適度な重量） | 約3.2kg | 約5.0kg（超重量鋳物） |
-| **価格帯の目安** | **約33,000〜39,000円** | 約45,000〜55,000円 | 約48,000〜58,000円 |
+| **価格帯の目安** | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 
 ---
 

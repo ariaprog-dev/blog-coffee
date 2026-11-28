@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '電気ケトル 温度調節 ケトル グースネック 0.8L 1200W 50-100度 保温機能 空焚き防止 1℃単位 細口 EGL-C1281 ドリップケトル コーヒーケトル ステンレス おしゃれ 新生活 山善 YAMAZEN 【送料無料】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pui91.ve2q5008.g00pui91.ve2q663b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F76033%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10037463%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/018/main-s4x25.jpg?_ex=600x600'
-    price: 8980
     microCopy: '詳細を見る'
   - title: '【ポイント15倍】brewista ブリューイスタ 1.0L ステンレススチール 電気ケトル 温度調節 保温機能 細口 コーヒーケトル ドリップケトル 電気ポット 湯沸かしポット おしゃれ かわいい 北欧 軽量 軽い 持ちやすい タイマー インテリア コーヒー 珈琲'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00txeg1.ve2q5090.g00txeg1.ve2q62b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitchenavi%2F2498-000480%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitchenavi%2Fi%2F10000320%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/kitchenavi/cabinet/brewista/2498-000480_1_15.jpg?_ex=600x600'
-    price: 29700
     microCopy: '詳細を見る'
   - title: '電気ケトル 温度調節 ケトル グースネック 0.8L 1000W 温度設定機能 50-100度 保温 空焚き防止 EKG-C801 電気ポット 温度調節電気ケトル 細口 ドリップケトル コーヒー 湯沸かし器 おしゃれ シンプル 山善 YAMAZEN 【送料無料】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pui91.ve2q5008.g00pui91.ve2q663b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F39885%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10029958%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/015/main-77678.jpg?_ex=600x600'
-    price: 7980
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -44,10 +41,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="電気ケトル-温度調節-ケトル-グースネック-0-8l" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥8,980</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%259B%25BB%25E6%25B0%2597%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%2520%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25AA%25BF%25E7%25AF%2580%2520%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%2520%25E3%2582%25B0%25E3%2583%25BC%25E3%2582%25B9%25E3%2583%258D%25E3%2583%2583%25E3%2582%25AF%25200%25208L" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -68,7 +65,7 @@ sidebarProducts:
 
 山善の電気ケトルEGL-C1281は、その悩みを解決する製品である。細口ノズルで注ぎやすく、1度単位で温度設定が可能。初心者でも安定した美味しいコーヒーを淹れるのに適している。
 
-電気ケトル 温度調節 ケトル グースネック 0は、自宅ドリップの質を向上させる。これから自宅コーヒーを始めたい人にとって、最初のパートナーとして十分な機能を持つ。
+山善の温度調節機能付きグースネック電気ケトル（0.8L）は、自宅ドリップの質を向上させる。これから自宅コーヒーを始めたい人にとって、最初のパートナーとして十分な機能を持つ。
 
 ## 狙った温度を維持する精密さ：細口ノズルと温度制御の真価
 
@@ -90,11 +87,11 @@ sidebarProducts:
 
 毎日のコーヒーにかかるコストを考えてみると、このケトルは非常に経済的だ。一杯あたり約100円のコーヒー豆を使うと仮定して、電気代は1回あたり約1円程度。カフェで一杯500円と考えると、自宅で淹れる方が圧倒的に安く、年間で大きな節約になる。
 
-保温機能が付いている点も、忙しい朝には重宝する。一度設定した温度をキープしてくれるので、途中で手が離れても安心だ。淹れたての美味しさをいつでも楽しめるのは、地味だが嬉しい機能だと感じている。
+保温機能が付いている点も、忙しい朝には重宝する。一度設定した温度をキープしてくれるため、途中で手が離れても安心だ。淹れたての温度感を保ちやすいのは、日常使いにおいて実用性の高い機能と言える。
 
 ## 確かな実力：安定した美味しさを生み出すスペック検証
 
-この電気ケトル 温度調節 ケトル グースネック 0は、多くのユーザーからの高いレビュー評価が選択基準の一つとなる。くらしのeショップでのレビュー評価は4.39（1082件）と非常に高く、多くの人がその実力を認めていることがわかる。
+この山善の温度調節機能付きグースネック電気ケトルは、湯温制御と細口ノズルを両立したエントリーモデルとして人気を集めている（最新の評価や販売条件は各ショップで確認できる）。
 
 このケトルは、湯温を安定させることで、自宅でのコーヒー抽出の質を向上させる。これにより、狙った温度での安定した抽出が可能となる。
 
@@ -110,15 +107,14 @@ sidebarProducts:
 
 容量は0.8Lなので、一度に大人数分のコーヒーを淹れるのには向いていない。家族が多い場合や来客が多い家庭では、少し物足りなく感じるかもしれない。その場合は、複数回に分けて沸かすか、より大容量のケトルを検討する必要がある。
 
-価格は8,980円と、普通の電気ケトルと比べると初期費用はやや高めである。しかし、温度調節機能や細口ノズルによるドリップの安定性は、日々のコーヒー体験の向上に貢献する。その価値は十分にあると考えられる。
+一般的な単機能の電気ケトルと比べると初期費用はやや高めに位置するが（最新の販売価格は各ショップで確認）、温度調節機能や細口ノズルによるドリップの安定性は、日々のコーヒー体験の向上に貢献する。その価値は十分にあると考えられる。
 
 内側はステンレス構造なので、カルキ汚れなどが付着することもある。定期的なクエン酸洗浄で清潔さを保つのが効果的だ。正しい手入れをすれば、長く快適に使えるはずだ。
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 8,980円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | くらしのeショップ |
-| レビュー評価 | 4.39 (1082件) |
 
 ## コーヒーライフを豊かにする、最初の”こだわり”ケトル
 
@@ -128,7 +124,7 @@ sidebarProducts:
 
 「湯温が安定せず、味がなかなか決まらない」「ドリップに自信がない」そんな悩みを抱えるなら、ぜひこのケトルを検討してみてほしい。きっと、あなたのコーヒーライフを次のステージへと引き上げてくれるはずだ。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/temp-control-gooseneck-kettle-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">温度設定機能付き電気ケトル 0.8L vs グースネック細口ドリップケトル 徹底比較！どっちを選ぶべき？</a> ／ <a href="/blog/ultra-fine-drip-pot-350ml-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">極細3.4mmノズル ドリップポット本音レビュー！湯量調整で味は変わる？</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/temp-control-gooseneck-kettle-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">温度設定機能付き電気ケトル 0.8L vs グースネック細口ドリップケトル 徹底比較！どっちを選ぶべき？</a> ／ <a href="/blog/ultra-fine-drip-pot-350ml-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">極細3.4mmノズル ドリップポット徹底解説！湯量調整で味は変わる？</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>電気ケトル 温度調節 ケトル グースネック 0 8L</strong></div>

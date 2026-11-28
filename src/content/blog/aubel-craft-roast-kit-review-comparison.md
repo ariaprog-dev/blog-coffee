@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '【ふるさと納税】遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器 珈琲焙煎 自家焙煎 調理器具 キッチン アウトドア キャンプ 手軽 手回し式 ロースター 自宅焙煎 送料無料'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u30q1.ve2q5a1b.g00u30q1.ve2q6ce5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff232165-tokoname%2Fdh002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff232165-tokoname%2Fi%2F10000734%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f232165-tokoname/cabinet/item3/10833667/tkdh-002_s01.jpg?_ex=600x600'
-    price: 60000
     microCopy: '詳細を見る'
   - title: '【中古】[アウベルクラフト] 遠赤コーヒー焙煎キット 焙煎機 コーヒーロースター 直火 手回し 本格コーヒー焙煎をご家庭で 日本製 燕三条製ステンレス (S'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tywq1.ve2q50f4.g00tywq1.ve2q643b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajimura4861%2Fhb0d2tzrkc5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajimura4861%2Fi%2F12816367%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ajimura4861/cabinet/20220401-1/b0d2tzrkc5.jpg?_ex=600x600'
-    price: 35673
     microCopy: '詳細を見る'
   - title: '【中古】[アウベルクラフト] 遠赤コーヒー焙煎キット 焙煎機 コーヒーロースター 直火 手回し 本格コーヒー焙煎をご家庭で 日本製 燕三条製ステンレス (L'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tywq1.ve2q50f4.g00tywq1.ve2q643b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajimura4861%2Fb0d2v16n9h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajimura4861%2Fi%2F12809763%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ajimura4861/cabinet/20220401-1/b0d2v16n9h.jpg?_ex=600x600'
-    price: 35475
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -48,10 +45,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="遠赤-コーヒー焙煎キット-アウベルクラフト-焙煎器" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥60,000</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%2581%25A0%25E8%25B5%25A4%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520%25E7%2584%2599%25E7%2585%258E%25E5%2599%25A8" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -94,7 +91,7 @@ sidebarProducts:
 
 市販の焙煎豆やカフェで飲むコーヒーに比べれば、その差は歴然だ。
 
-日々の使い勝手も、このキットを選ぶ上で重要なポイントだった。焙煎器本体はステンレス製で、構造が非常にシンプルだ。
+日々の使い勝手も、このキットを選ぶ上で重要なポイントとなる。焙煎器本体はステンレス製で、構造が非常にシンプルだ。
 
 使用後は、冷めた焙煎器からチャフ（薄皮）を払い、軽く拭き取るだけで手入れが完了する。投入窓から豆の出し入れがスムーズにできるのも、小さなことだが毎日の作業では地味にありがたい。
 
@@ -132,9 +129,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 60,000円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 愛知県常滑市 |
-| レビュー評価 | 5.0 (1件) |
 
 ## 自宅でプロの味を追求するあなたへ
 
@@ -149,9 +145,9 @@ sidebarProducts:
 *   高品質なコーヒーを、長期的に見て経済的に楽しみたいと考える人。
 *   手作業の道具に愛着を感じ、長く使い続けたいと考える人。
 
-初期投資として60,000円という価格は安価ではない。しかし、このキットが提供する焙煎体験とコーヒー生活の質の向上を考慮すると、その価値は十分である。
+初期投資（最新の寄付金額・販売価格は各ショップで確認）は一般的な器具に比べると高めだが、このキットが提供する焙煎体験とコーヒー生活の質の向上を考慮すると、検討する価値は十分にある。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用焙煎機 自家焙煎おすすめ人気ランキング2選を徹底比較！</a> ／ <a href="/blog/kaldi-mild-coffee-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カルディ「マイルドカルディ」の真価：定番が選ばれる理由と自宅コーヒーの最適解</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】家庭用焙煎機 自家焙煎おすすめ人気ランキング2選を徹底比較！</a> ／ <a href="/blog/kaldi-mild-coffee-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カルディ「マイルドカルディ」の真価：定番が選ばれる理由と自宅コーヒーの最適解</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器</strong></div>

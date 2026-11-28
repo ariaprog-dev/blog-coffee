@@ -1,5 +1,5 @@
 ---
-title: 浅煎りコーヒー豆は酸っぱくない？苦味ゼロの秘訣と本音レビュー！
+title: 浅煎りコーヒー豆は酸っぱくない？苦味を抑えて甘みを引き出す抽出ガイド
 description: 「浅煎りコーヒー豆は酸っぱい」という誤解を解消！商品名「浅煎りコーヒー豆は酸っぱくない」のレビューとスペックを徹底解説。Amazonから購入可能。フルーティーな酸味と複雑な甘みが織りなす、あなたの新しいコーヒー体験がここから始まります。
 pubDate: '2026-08-12'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/coffeebaka/cabinet/2019/imgrc0082131311.jpg?_ex=600x600
@@ -18,7 +18,6 @@ sidebarProducts:
 - title: 浅煎りコーヒー豆は酸っぱくない 苦味ゼロの秘訣
   url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%B5%85%E7%85%8E%E3%82%8A%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E8%B1%86%E3%81%AF%E9%85%B8%E3%81%A3%E3%81%B1%E3%81%8F%E3%81%AA%E3%81%84%20%E8%8B%A6%E5%91%B3%E3%82%BC%E3%83%AD%E3%81%AE%E7%A7%98%E8%A8%A3%2F
   imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/coffeebaka/cabinet/2019/imgrc0082131311.jpg?_ex=600x600
-  price: 2980
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -38,10 +37,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="浅煎りコーヒー豆は酸っぱくない-苦味ゼロの秘訣" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 0.95rem; font-weight: 700; color: #334155;">価格・在庫は各ショップで確認</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25B5%2585%25E7%2585%258E%25E3%2582%258A%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25E3%2581%25AF%25E9%2585%25B8%25E3%2581%25A3%25E3%2581%25B1%25E3%2581%258F%25E3%2581%25AA%25E3%2581%2584%2520%25E8%258B%25A6%25E5%2591%25B3%25E3%2582%25BC%25E3%2583%25AD%25E3%2581%25AE%25E7%25A7%2598%25E8%25A8%25A3" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -193,7 +192,7 @@ V60のような器具を使用し、湯をゆっくりと、しかし確実に�
 
 これらの点を踏まえれば、「浅煎りコーヒー豆は酸っぱくない」は、決して難しい豆ではありません。むしろ、浅煎りの奥深さと抽出の楽しさを伝える、優れた教材のような豆です。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/coffeecarrot-ethiopia-light-roast/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">「浅煎り苦手」が激変！珈琲きゃろっと エチオピアで毎日の朝が変わる</a> ／ <a href="/blog/light-roast-apple-flavor-coffee-250g/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">浅煎り「アメリカンブレンド」で失敗しない！お湯の温度で味が変わる本音レビュー</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/coffeecarrot-ethiopia-light-roast/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">「浅煎り苦手」が激変！珈琲きゃろっと エチオピアで毎日の朝が変わる</a> ／ <a href="/blog/light-roast-apple-flavor-coffee-250g/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">浅煎り「アメリカンブレンド」で失敗しない！お湯の温度と抽出のポイント解説</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>浅煎りコーヒー豆 300g</strong></div>

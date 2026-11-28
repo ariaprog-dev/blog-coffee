@@ -18,7 +18,6 @@ sidebarProducts:
   - title: 'コーヒー豆 2kg ストロング ブレンド 深煎り'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tbho1.ve2q5bdd.g00tbho1.ve2q671b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2Fstrong-500-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdripcoffee%2Fi%2F10000423%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/dripcoffee/cabinet/it01/0400003329496_ne2.jpg?_ex=600x600'
-    price: 5700
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -42,10 +41,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="コーヒー豆-2kg-ストロング-ブレンド-深煎り" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥5,700</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25202kg%2520%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25B0%2520%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589%2520%25E6%25B7%25B1%25E7%2585%258E%25E3%2582%258A" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -125,7 +124,7 @@ A3: 中粗挽き（グラニュー糖よりやや大きめのザラメ状）が�
 
 深煎り豆ならではの重厚なコクと甘みを最大限に引き出す鍵は、82〜85℃の低温抽出と中粗挽きの組み合わせにあります。高温による過抽出や雑味を抑えることで、ブラウンゴールドが本来持つ黒糖のようなまろやかな余韻をクリアに堪能できます。日々のハンドドリップに温度管理のひと工夫を取り入れることで、雑味のない深煎り体験を追求することができます。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/mandheling-g1-dark-roast-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">マンデリン G1 深煎りおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/dark-roast-coffee-beans-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー豆 ブレンドコーヒー 500g 深煎り 中煎り vs 深煎りコーヒー豆 リバティブレンド 200g 豆でも…</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/mandheling-g1-dark-roast-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】マンデリン G1 深煎りおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/dark-roast-coffee-beans-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー豆 ブレンドコーヒー 500g 深煎り 中煎り vs 深煎りコーヒー豆 リバティブレンド 200g 豆でも粉でも可 徹底比較！どっちを選ぶべき？</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>コーヒー豆 2kg ストロング ブレンド 深煎り</strong></div>

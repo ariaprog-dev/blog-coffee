@@ -22,17 +22,14 @@ sidebarProducts:
   - title: '電気ケトル 温度調節 ケトル グースネック 0.8L 1000W 温度設定機能 50-100度 保温 空焚き防止 EKG-C801 電気ポット 温度調節電気ケトル 細口 ドリップケトル コーヒー 湯沸かし器 おしゃれ シンプル 山善 YAMAZEN 【送料無料】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pui91.ve2q5008.g00pui91.ve2q663b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F39885%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10029958%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/015/main-77678.jpg?_ex=600x600'
-    price: 7980
     microCopy: '詳細を見る'
   - title: '【ポイント15倍】brewista ブリューイスタ 1.0L ステンレススチール 電気ケトル 温度調節 保温機能 細口 コーヒーケトル ドリップケトル 電気ポット 湯沸かしポット おしゃれ かわいい 北欧 軽量 軽い 持ちやすい タイマー インテリア コーヒー 珈琲'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00txeg1.ve2q5090.g00txeg1.ve2q62b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitchenavi%2F2498-000480%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitchenavi%2Fi%2F10000320%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/kitchenavi/cabinet/brewista/2498-000480_1_15.jpg?_ex=600x600'
-    price: 29700
     microCopy: '詳細を見る'
   - title: '電気ケトル コーヒーケトル コーヒードリップ 保温 温度調節 0.8L 急速沸騰 細口 注ぎやすい 空焚き防止 自動電源OFF 手入れ簡単 ステンレス 快適な使い心地 お茶 高級感 おしゃれ 安心保証'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00s3uj1.ve2q5836.g00s3uj1.ve2q6ac3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbjc-shop%2F23901%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbjc-shop%2Fi%2F10001770%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/bjc-shop/cabinet/10414660/23901-1.jpg?_ex=600x600'
-    price: 6580
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -54,10 +51,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="電気ケトル-温度調節-ケトル-グースネック-0-8l" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥7,980</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%259B%25BB%25E6%25B0%2597%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%2520%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25AA%25BF%25E7%25AF%2580%2520%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%2520%25E3%2582%25B0%25E3%2583%25BC%25E3%2582%25B9%25E3%2583%258D%25E3%2583%2583%25E3%2582%25AF%25200%25208L" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -80,9 +77,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 8,980円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | くらしのeショップ |
-| レビュー評価 | 4.39 (1083件) |
 | 容量 | 0.8L |
 | 消費電力 | <strong>1200W</strong> |
 | 温度設定範囲 | 50-100℃（1度単位） |
@@ -106,9 +102,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 7,980円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | くらしのeショップ |
-| レビュー評価 | 4.43 (712件) |
 | 容量 | 0.8L |
 | 消費電力 | 1000W |
 | 温度設定範囲 | 50-100℃（1度単位） |
@@ -150,7 +145,7 @@ EKG-C801もまた、1度単位での温度設定と保温機能を備えてい�
 
 ドリッパーのリブを伝って空気がスムーズに抜けることで、抽出が滞ることもない。
 
-以前は普通の電気ケトルでドリップしていたが、お湯が暴れてしまい、湯量のコントロールに困難を伴う場合があった。細口ケトルを使用すると、<strong>お湯が静かに、そして意図通りに落ちていく感覚</strong>が得られる。
+通常の広口ケトルで注ぐ場合お湯の勢いが強くなりやすいが、細口ケトルを使うと<strong>お湯が静かに、意図したスピードで落ちやすくなる</strong>ため、初心者でも抽出を安定させやすい。
 
 ## 2つの山善ケトル、徹底比較でわかる真の価値
 
@@ -181,20 +176,20 @@ EGL-C1281は<strong>0.7m</strong>、EKG-C801は<strong>0.9m</strong>となって
 
 EKG-C801の0.9mは、この手のケトルとしては比較的長めであり、<strong>設置場所の選択肢が広がる</strong>。キッチンのコンセントの配置や、どこにケトルを置きたいかを事前に確認しておくのが賢明だろう。
 
-### 価格とコスパ: 機能差と財布のバランス
+### 価格帯とコスパ: 機能差と予算のバランス
 
-価格はEGL-C1281が8,980円、EKG-C801が7,980円と、<strong>EKG-C801が1,000円安い</strong>。
+最新の販売価格は各ショップやセール状況によって変動するが、一般的にはワンタッチ式のEKG-C801のほうが価格を抑えやすく、1200W＋タッチパネル仕様のEGL-C1281はその分高機能モデルとして位置づけられる傾向がある。
 
-この1,000円の差をどう見るかだ。
-<strong>素早い沸騰と洗練されたタッチパネル操作</strong>に価値を見出すなら、EGL-C1281の価格は妥当だろう。毎日使うものだからこそ、使い心地の良さや満足度を重視する選択だ。
+この機能差をどう見るかが選び分けのポイントだ。
+<strong>素早い沸騰と洗練されたタッチパネル操作</strong>に価値を見出すなら、EGL-C1281の機能構成は納得感が高い。毎日使うものだからこそ、使い心地の良さや視認性を重視する選択だ。
 
-一方、<strong>基本的な温度調節と細口ノズル機能を備えつつ、コストを抑えたい</strong>ならEKG-C801は非常に魅力的だ。1,000円安くても、ドリップコーヒーの質を上げるための核となる機能はきちんと搭載されている。
+一方、<strong>基本的な温度調節と細口ノズル機能を備えつつ、初期費用を抑えたい</strong>ならEKG-C801は非常に魅力的だ。価格を抑えた位置づけでありながら、ドリップコーヒーの質を上げるための核心となる機能はきちんと搭載されている。
 
 ## 比較表: 山善の2モデルを徹底比較
 
 | 比較項目 | 山善 EGL-C1281 (1200Wモデル) | 山善 EKG-C801 (1000Wモデル) |
 | :--- | :--- | :--- |
-| <strong>価格</strong> | <strong>8,980円</strong> | <strong>7,980円</strong> |
+| <strong>価格</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 | 容量 | 0.8L | 0.8L |
 | 消費電力 | <strong>1200W</strong> | <strong>1000W</strong> |
 | 沸騰速度 | <strong>速い</strong> | 標準 |
@@ -215,11 +210,11 @@ EKG-C801の0.9mは、この手のケトルとしては比較的長めであり�
 *   <strong>キッチンのデザイン性や操作感にもこだわりたい人</strong>。薄型タッチパネルのスマートな外観と直感的な操作性を求めるなら、こちらが満足度が高いはずだ。
 *   様々な豆の焙煎度に合わせて、<strong>緻密な湯温調整を頻繁に行いたい</strong>、コーヒー愛好家。
 
-正直、コードの短さは少し割り切りが必要かもしれない。しかし、その分得られる快適性は大きい。
+コードの長さ（0.7m）は設置環境によって少し割り切りが必要かもしれない。しかし、その分得られる快適性は大きい。
 
 ### EKG-C801がベストな人
 
-*   <strong>コストを抑えつつ、ドリップコーヒーの質を向上させたい人</strong>。1,000円安い価格で、温度調節と細口ノズルという核心的な機能を十分に享受できる。
+*   <strong>初期費用を抑えつつ、ドリップコーヒーの質を向上させたい人</strong>。温度調節と細口ノズルという核心的な機能をシンプルに備えており、導入ハードルを下げやすい。
 *   <strong>設置場所の自由度を重視する人</strong>。0.9mのコード長は、コンセントの位置に囚われずにケトルを置きたい場合に有利だ。
 *   <strong>複雑な操作よりも、ワンタッチで手軽にコーヒーを淹れたい人</strong>。シンプルな操作性を好むなら、こちらのモデルが適している。
 

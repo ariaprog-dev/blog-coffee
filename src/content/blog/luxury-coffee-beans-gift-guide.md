@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '木箱入 ブルーマウンテン ＆ コピ・ルアク ギフトセット 大人の高級コーヒーギフト 送料無料 | 高級 コーヒー豆 贅沢 ジャコウネコ 珈琲 プレゼント お祝い 内祝 誕生日 退職祝 御礼 専門店 焙煎直送'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tyfv1.ve2q5e1a.g00tyfv1.ve2q6ca4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyorozuya462%2Fcompass1776425596%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyorozuya462%2Fi%2F10000459%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/yorozuya462/cabinet/compass1776424658.jpg?_ex=600x600'
-    price: 12800
     microCopy: '詳細を見る'
   - title: 'Nスタで紹介 敬老の日 コーヒー豆 雪の下熟成珈琲 ギフト 珈琲豆 コーヒー 粉雪・綿雪 ブラジル インドネシア 100g×2 200g 熟成珈琲 コーヒー好きが喜ぶ コーヒーギフト コーヒー 好きな人へのプレゼント おしゃれ 高級コーヒー豆 飲み比べ セット 焙煎したて 豆のまま'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qpk51.ve2q5d69.g00qpk51.ve2q6723/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkomi-coffee%2Fyukibeensgift400%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkomi-coffee%2Fi%2F10000663%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/komi-coffee/cabinet/03865770/imgrc0115435796.jpg?_ex=600x600'
-    price: 3456
     microCopy: '詳細を見る'
   - title: 'スペシャルティコーヒー エスプレッソブレンド 200g 高級 深煎り コーヒー豆 コーヒーギフト ビター エスプレッソブレンド豆 エスプレッソ用コーヒー 挽コーヒー豆 中挽き スペシャリティコーヒー こーひーマメ 高級コーヒー豆 焙煎コーヒー豆 自家焙煎'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00ujbz1.ve2q586f.g00ujbz1.ve2q64e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnico-coffee-and-bakery%2F0009-200g%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnico-coffee-and-bakery%2Fi%2F10000077%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/nico-coffee-and-bakery/cabinet/10454169/10675929/imgrc0087396514.jpg?_ex=600x600'
-    price: 2160
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="木箱入-ブルーマウンテン-＆-コピ-ルアク-ギフトセット" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥12,800</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%259C%25A8%25E7%25AE%25B1%25E5%2585%25A5%2520%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%259E%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2586%25E3%2583%25B3%2520%25EF%25BC%2586%2520%25E3%2582%25B3%25E3%2583%2594%2520%25E3%2583%25AB%25E3%2582%25A2%25E3%2582%25AF%2520%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -131,9 +128,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 6,500円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 澤井珈琲Beans&Leaf |
-| レビュー評価 | 4.71 (463件) |
 
 「コーヒーの王様」として名高いブルーマウンテンを2種類、木樽に詰めたギフトセットだ。ブルマンビンテージは野性味と芳醇な香りを、ブルマンサンライズブレンドはブラジル産豆とのブレンドで、より活気ある風味を楽しめる。
 
@@ -150,7 +146,7 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 12,800円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | あたごコーヒー |
 
 「コーヒーの王様」ブルーマウンテンNo.1と、神秘的な製法で知られるコピ・ルアク。この二つの希少な銘柄を一度に味わえる贅沢なセットだ。
@@ -170,9 +166,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 3,456円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | コーヒー通販 香福屋 |
-| レビュー評価 | 4.0 (1件) |
 
 雪の下で熟成させたという、ユニークな製法で作られたコーヒーだ。ブラジルとインドネシアの豆がセットになっており、熟成によるまろやかさや風味の変化を楽しめる。
 
@@ -191,7 +186,7 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 2,160円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | NICO coffee and bakery |
 
 エスプレッソマシンを所有している方や、自宅でカフェラテを作ることを好む方には、このスペシャルティエスプレッソブレンドが適している。Qグレーダー監修の高品質な生豆を自家焙煎しており、しっかりとしたボディと程よい甘みが特徴。
@@ -200,7 +195,7 @@ sidebarProducts:
 
 日常に本格的なコーヒー体験を贈りたい時に検討したい。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/blue-mountain-kopi-luwak-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">「ブルーマウンテン＆コピ・ルアク」をどう活かす？正直な感想と淹れ方</a> ／ <a href="/blog/mocha-geisha-coffee-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">モカ ゲイシャ G3 vs ゲイシャ G1 ナチュラル 徹底比較！グレードの違いと風味の特徴</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/blue-mountain-kopi-luwak-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">「ブルーマウンテン＆コピ・ルアク」をどう活かす？風味の特徴と淹れ方ガイド</a> ／ <a href="/blog/mocha-geisha-coffee-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">モカ ゲイシャ G3 vs ゲイシャ G1 ナチュラル 徹底比較！グレードの違いと風味の特徴</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>NICO coffee and bakery スペシャルティコーヒー</strong></div>

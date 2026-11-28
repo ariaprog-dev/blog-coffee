@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '【ふるさと納税】極細3.4mmノズル ドリップポット(コーヒードリップポット) 350ml 1〜2人用 コーヒー ドリップ 珈琲器具 燕三条製【015P061/017S004】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00thr51.ve2q5bd7.g00thr51.ve2q62e6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff152048-sanjo%2F017s004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff152048-sanjo%2Fi%2F10001188%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f152048-sanjo/cabinet/sanjof/10000_4/imgrc0103201400.jpg?_ex=600x600'
-    price: 19000
     microCopy: '詳細を見る'
   - title: '【ふるさと納税】 珈琲考具 3点セット (ドリップポットITTEKI、ドリッパー、キャニスター) 【 ステンレス コーヒーセット ギフトセット キャニスター プレゼント ドリップポット ドリッパー 下村企販 新潟県 燕市 燕三条 】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u4bj1.ve2q5131.g00u4bj1.ve2q6a6e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff152137-tsubame%2F10001936%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff152137-tsubame%2Fi%2F10002002%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f152137-tsubame/cabinet/12425458/tb378-10001936-s-r.jpg?_ex=600x600'
-    price: 20000
     microCopy: '詳細を見る'
   - title: '【ふるさと納税】HARIO 点滴式水出しコーヒー器具「スロードリップブリューワーハリオ 雫」［SBS-5B］｜ハリオ 耐熱 ガラス キッチン 日用品 キッチン用品 日本製 おしゃれ かわいい 点滴式 水出し コーヒー お茶 ギフト プレゼント お祝 _BE40'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00s6nv1.ve2q5786.g00s6nv1.ve2q6d3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082040-koga%2F5701-30043016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082040-koga%2Fi%2F10000848%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/i3/5701-43016-01.jpg?_ex=600x600'
-    price: 16000
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="極細3-4mmノズル-ドリップポット-350ml" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥19,000</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25A5%25B5%25E7%25B4%25B03%25204mm%25E3%2583%258E%25E3%2582%25BA%25E3%2583%25AB%2520%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2597%25E3%2583%259D%25E3%2583%2583%25E3%2583%2588%2520350ml" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -90,15 +87,11 @@ sidebarProducts:
 
 朝の忙しい時間でも、電気ケトルで沸かしたお湯を移し替えれば、すぐにドリップを始められる。注ぎ口が非常に細いため、他の作業をしながらでも慎重に注湯する必要がなく、気が散らないのが良い。
 
-初めて使った時、あまりに湯線が細く、感覚的に「もっと勢いよく出したいのに」と少し戸惑ったが、すぐにその緻密さが逆に抽出への集中を促すと気づいた。数回練習すれば、狙った場所に安定して湯を落とす感覚を掴めるはずだ。
+使い始めの頃は極細の湯線に対して「もっと勢いよく出したい」と感じる場合もあるが、数回注いでいくうちに、その緻密さこそが抽出への集中と湯量コントロールを支えていることが理解できる。狙った場所に安定して湯を落とす感覚を掴みやすい設計だ。
 
 後片付けもシンプルだ。パーツは本体のみで、開口部も適度な広さがあるため、スポンジを入れて内部を洗いやすい。ステンレス製なので錆びの心配も少なく、手入れは非常に楽だ。毎日使うものだからこそ、この手軽さは非常に評価できる。
 
-気になるコストだが、本体価格は19,000円だ。もしこれを3年間、毎日1杯のコーヒーを淹れるために使ったと仮定しよう。
-
-1日あたりの償却費用は、約19,000円 ÷ (365日 × 3年) ≒ 17.3円となる。これに、スペシャルティコーヒー豆（10gで約30円）とペーパーフィルター（約5円）を合わせると、1杯あたりのコストは約52.3円。
-
-コンビニコーヒーが100円から150円程度であることを考えると、このポットがもたらす極上の1杯が、実はかなり経済的に楽しめることがわかるだろう。
+コスト面では職人の手仕事による燕三条製アイテムゆえに一般的なケトルより初期費用は高めだが（最新価格は各ショップで確認）、ステンレス製の高い耐久性により何年も繰り返し愛用できるため、長期的に毎日の自宅ドリップの質を高めてくれる道具として検討しやすい。
 
 ## 導入前の注意点と使いこなしのコツ
 
@@ -122,9 +115,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 19,000円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 新潟県三条市 |
-| レビュー評価 | 5.0 (3件) |
 
 同価格帯の競合モデルと比較すると、このポットは「注ぎの精度」に特化している点が際立つ。例えば、ガラス製や陶器製のドリップポットはデザイン性が高くインテリアとしても美しいが、ガラス製は破損のリスクや保温性の低さが、陶器製は重量や急な温度変化への弱さがデメリットとして挙げられる。
 
@@ -142,7 +134,7 @@ sidebarProducts:
 
 そう願うコーヒー愛好家にとって、このポットへの投資は、単なる道具の購入ではなく、「自宅コーヒーを究める」という体験への投資だと言える。日々の忙しさの中でも、一杯のコーヒーを通じて得られる知的な刺激と深い満足感は、何物にも代えがたい価値がある。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と本音レビュー</a> ／ <a href="/blog/fellow-coffee-kettle-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">FELLOW Stagg ドリップケトル vs 温度調節電気ケトル 徹底比較！どっちを選ぶべき？</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説</a> ／ <a href="/blog/fellow-coffee-kettle-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">FELLOW Stagg ドリップケトル vs 温度調節電気ケトル 徹底比較！どっちを選ぶべき？</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>極細3 4mmノズル ドリップポット 350ml</strong></div>

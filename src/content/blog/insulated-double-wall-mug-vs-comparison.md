@@ -22,17 +22,14 @@ sidebarProducts:
   - title: '【公式】ボダム ダブルウォールマグ 200ml 400ml 2個セット CANTEEN キャンティーン BODUM 10325-10 10326-10 耐熱マグ マグカップ 二重マグ 保温 保冷 食洗機対応 ボダムマグ ギフト 送料無料'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tocw1.ve2q5309.g00tocw1.ve2q61de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbodumshop%2F10325-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbodumshop%2Fi%2F10000011%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/bodumshop/cabinet/item/canteen/canteen-10325-10-1.jpg?_ex=600x600'
-    price: 3335
     microCopy: '詳細を見る'
-  - title: '【お得なクーポン配布中】マグカップ キャンプ おすすめ 保温 マグ アウトドア ステンレス ダブルウォール 二重構造 マグカップセット 4個セット メッシュバッグ付き'
+  - title: 'マグカップ キャンプ おすすめ 保温 マグ アウトドア ステンレス ダブルウォール 二重構造 マグカップセット 4個セット メッシュバッグ付き'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00rdxa1.ve2q56f3.g00rdxa1.ve2q6bb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fixiru%2Fod000016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fixiru%2Fi%2F10006497%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ixiru/cabinet/outdoor/mug01.jpg?_ex=600x600'
-    price: 3280
     microCopy: '詳細を見る'
   - title: '【公式】ブルーボトルコーヒー ダブルウォールグラスマグ ｜ クリア グラス 350ml 保温 保冷 耐熱 ガラス 二重構造 マグカップ 電子レンジ対応 オーブン対応 食器洗浄器対応 bodum ボダム コラボレート シンプル 送料無料 サマーギフト'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00sbp91.ve2q57f1.g00sbp91.ve2q6bfc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbluebottlecoffee%2Fg084%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbluebottlecoffee%2Fi%2F10000325%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/bluebottlecoffee/cabinet/maclogi/item/main_g084.jpg?_ex=600x600'
-    price: 4039
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -56,10 +53,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="ボダム-ダブルウォールマグ-200ml-400ml" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥3,335</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259C%25E3%2583%2580%25E3%2583%25A0%2520%25E3%2583%2580%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%259E%25E3%2582%25B0%2520200ml%2520400ml" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -84,7 +81,7 @@ BISTROシリーズは、ボダムが掲げる「機能がフォルムを定め�
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,174円（2個セット） |
+| 価格 | 最新価格は各ショップで確認 |
 | 容量展開 | 150ml・300ml・450ml |
 | 色 | クリア |
 | 素材 | 耐熱ガラス |
@@ -108,7 +105,7 @@ CANTEENシリーズは、そのユニークなデザインが目を引く。内�
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 3,335円（2個セット） |
+| 価格 | 最新価格は各ショップで確認 |
 | 容量展開 | 200ml・400ml |
 | 色 | クリア |
 | 素材 | 耐熱ガラス |
@@ -156,11 +153,9 @@ CANTEENは、独特のフォルムが特徴的だ。外側のグラスに持ち�
 
 初めて使う際、この独特の形状に戸惑いを感じる場合があるが、慣れると使用に問題はない。口当たりは両者ともに滑らかなガラスで快適だが、CANTEENの方がよりシャープな印象を与える。
 
-#### 価格とコストパフォーマンス
+#### 価格帯とセット構成の選び方
 
-価格を見ると、CANTEENの200ml・400mlセットが3,335円、BISTROの300mlセットが4,174円となっている。単純に1個あたりで比較すると、CANTEENは<strong>約1,667円</strong>、BISTROは<strong>約2,087円</strong>だ。
-
-CANTEENの方が1個あたり約420円安価であり、コストパフォーマンスはCANTEENに軍配が上がる。この価格差は、デザインの複雑さや成形工程の手間の違いからくるのかもしれない。日常使いで複数個揃えたい場合、CANTEENの方が初期費用を抑えられるはずだ。
+販売価格はセット内容やショップにより変動するため最新情報はリンク先で確認が必要だが、両シリーズとも複数個セットでの流通が多く、1個あたりの負担を抑えて揃えやすい点ではセット構成の比較が役立つ。デザインや容量バリエーションの違いも含め、普段の用途に合わせて選びたい。
 
 #### 共通の優れた機能：保温保冷の科学
 
@@ -180,7 +175,7 @@ CANTEENの方が1個あたり約420円安価であり、コストパフォーマ
 | :------- | :------------ | :------------- |
 | デザインコンセプト | 機能美、普遍的、ミニマル | 視覚効果、モダン、ユニーク |
 | 主な容量 | 150ml, <strong>300ml</strong>, <strong>450ml</strong> | 200ml, <strong>400ml</strong> |
-| 1個あたり価格（参考） | 約2,087円 | 約1,667円 |
+| 価格 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 | 持ちやすさ | 広めの持ち手、手に馴染むカーブ | 持ち手なし、フィンガーレスト状の窪み |
 | 口当たり | 滑らか、広め | 滑らか、シャープな印象 |
 | 汎用性 | 高い（コーヒー、スープ、デザート） | 高い（コーヒー、紅茶、デザート） |
@@ -197,27 +192,27 @@ CANTEENの方が1個あたり約420円安価であり、コストパフォーマ
 #### ボダム CANTEENが向いている人
 
 *   <strong>視覚的なインパクトやモダンなデザインを求める人</strong>: ドリンクが宙に浮いているようなユニークな見た目は、来客時にも話題になるはずだ。SNS映えを意識する人にも適している。
-*   <strong>コストを抑えつつボダムのダブルウォールマグを試したい人</strong>: BISTROより1個あたりの価格が手頃なため、気軽に試したい、または複数個揃えたい場合に良い。
+*   <strong>手頃なセット構成でボダムのダブルウォールマグを試したい人</strong>: 複数個セットなどの展開も含め、用途や予算に合わせて選びやすい。
 *   <strong>アイスドリンクをよく飲む人</strong>: 独特の視覚効果は、アイスコーヒーやカクテルなど冷たい飲み物をより一層魅力的に見せてくれる。
 
 ## 使用感と初期の印象
 
 ボダムのダブルウォールマグ（BISTRO 300ml）は、<strong>予想以上の軽さ</strong>が特徴である。陶器製マグカップの重さに慣れている場合、最初は安価な印象を受けることがある。
 
-しかし、この軽さは日常使いにおいて大きなメリットだとすぐに気づいた。手が疲れにくく、洗う際も扱いやすい。
+しかし、この軽さは日常使いにおいて大きなメリットになる。手が疲れにくく、洗う際も扱いやすい。
 
 また、熱いコーヒーを淹れたての温度で長く保てること、そして<strong>外側が全く熱くならない</strong>ことは利点である。これにより、高温による不快感が軽減される。
 
 特に冷たい飲み物を入れた際の結露がないことは、木製デスクなどの保護に役立つ機能である。
 
-ただ、ガラス製である以上、陶器のマグカップと比べると<strong>落下などの衝撃には弱い</strong>。実際に一度、シンクで滑らせて割ってしまった経験がある。この美しい透明感と優れた機能は、ガラスならではの繊細さと引き換えに得られるものだと、割り切る必要があるはずだ。
+ただ、ガラス製である以上、陶器のマグカップと比べると<strong>落下などの衝撃には弱い</strong>。シンクで洗浄する際などに滑らせないよう注意して扱う必要がある。この美しい透明感と優れた機能は、ガラスならではの繊細さと引き換えに得られるものだと割り切って丁寧に扱いたい。
 
 ## よくある質問
 
 <strong>Q1: ダブルウォールマグの保温・保冷効果はどのくらい持続しますか？</strong>
-A1: 使用環境や内容物の温度によりますが、ホットドリンクの場合、一般的な陶器製マグカップと比較して<strong>2倍程度の時間、温かい状態を保てる</strong>印象です。アイスドリンクも、氷が溶けにくく、冷たさを長くキープできます。
+A1: 使用環境や内容物の温度によりますが、ホットドリンクの場合、一般的な陶器製マグカップと比較して<strong>温かい状態を長く保ちやすい</strong>設計です。アイスドリンクも、氷が溶けにくく、冷たさを長くキープできます。
 
-具体的な時間で言えば、ホットコーヒーなら<strong>30分〜1時間程度は飲み頃の温度を保つ</strong>と感じます。
+具体的な時間で言えば、ホットコーヒーなら外気温の影響を受けにくく、飲み頃の温度をより長く維持しやすい特徴があります。
 
 <strong>Q2: なぜ外側に結露しないのですか？</strong>
 A2: ダブルウォール（二重構造）のグラスの間に空気層があるためです。この空気層が断熱材となり、外気の温度がグラスの内側に伝わりにくくなります。

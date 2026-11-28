@@ -4,7 +4,7 @@ description: 「自家焙煎 ブレンドコーヒー 500g（豆・中細挽き�
 pubDate: '2026-08-03'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/liberty55/cabinet/biiino/item/main-image/20260724123324_1.jpg?_ex=600x600
 genre: coffee
-mediaType: grinder
+mediaType: beans
 tags:
 - angle:brewing-science
 faq:
@@ -18,7 +18,6 @@ sidebarProducts:
 - title: ブレンドコーヒー500g
   url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%96%E3%83%AC%E3%83%B3%E3%83%89%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC500g%2F
   imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/liberty55/cabinet/biiino/item/main-image/20260724123324_1.jpg?_ex=600x600
-  price: 2980
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -41,10 +40,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="ブレンドコーヒー500g" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 0.95rem; font-weight: 700; color: #334155;">価格・在庫は各ショップで確認</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC500g" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -120,9 +119,9 @@ sidebarProducts:
 | 適した用途   | 自宅でカフェ品質の本格的なコーヒーを楽しみたい方         |
 | 販売元       | 公式ショップで確認                                       |
 
-## 細挽きドリップの魅力と客観的な抽出性能
+## 細挽きドリップの特徴と抽出性能
 
-「自家焙煎 ブレンドコーヒー 500g（豆・中細挽き）」の評判を検索すると、細挽きドリップの奥深さに言及する声が多く見られます。特に目立つのは、「中挽きドリップとは異なるコクと香り」「カフェのような濃厚な一杯が自宅で楽しめる」「エスプレッソのような深みがありながら、後味はクリア」といった、その独特の風味に対する評価です。
+「自家焙煎 ブレンドコーヒー 500g（豆・中細挽き）」は、細挽きドリップならではのしっかりとしたコクと芳醇な香りを引き出しやすいブレンド設計が特徴です。お湯との接触面積を増やすことで濃厚なボディ感を引き出しつつ、適切な湯温管理と丁寧な抽出を組み合わせることで後味をすっきり保ちやすくなります。
 
 「自家焙煎 ブレンドコーヒー 500g（豆・中細挽き）」を細挽きで淹れると、これまでのドリップコーヒーとは異なる重厚なボディ感と、カラメルのような甘苦さが同居する複雑な風味が特徴となります。
 

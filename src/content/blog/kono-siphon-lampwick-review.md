@@ -19,17 +19,14 @@ sidebarProducts:
   - title: 'KONO コーノ フラスコ4人用 サイフォン PR型 SKD型 レトロ 昭和レトロ おしゃれ お洒落 サイフォンセット 4人用 フラスコ コーヒー コーヒータイム 珈琲 珈琲時間 おうち時間 おうちカフェ 器具 コーヒー器具'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00twes1.ve2q5361.g00twes1.ve2q6fb7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftobidasu-baisenjo%2Fkig-syphon-flask4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftobidasu-baisenjo%2Fi%2F10000248%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tobidasu-baisenjo/cabinet/shouhin01/07871280/09325562/imgrc0150793912.jpg?_ex=600x600'
-    price: 4620
     microCopy: '詳細を見る'
   - title: 'KONO コーノ アルコールランプ 風防付き 茶色 白色 サイフォン ガラス レトロ 昭和レトロ おしゃれ お洒落 サイフォンセット コーヒー コーヒータイム 珈琲 珈琲時間 おうち時間 おうちカフェ 器具 コーヒー器具'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00twes1.ve2q5361.g00twes1.ve2q6fb7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftobidasu-baisenjo%2Fkig-syphon-lamp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftobidasu-baisenjo%2Fi%2F10000257%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tobidasu-baisenjo/cabinet/shouhin01/07871280/09325562/imgrc0150793902.jpg?_ex=600x600'
-    price: 1870
     microCopy: '詳細を見る'
   - title: 'KONO コーノ 濾過布 4枚入 サイフォン レトロ 昭和レトロ おしゃれ お洒落 サイフォンセット 2〜3人用 4人用 コーヒー コーヒータイム 珈琲 珈琲時間 おうち時間 おうちカフェ 器具 コーヒー器具'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00twes1.ve2q5361.g00twes1.ve2q6fb7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftobidasu-baisenjo%2Fkig-syphon-filterclothhandsewing%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftobidasu-baisenjo%2Fi%2F10000246%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tobidasu-baisenjo/cabinet/shouhin01/07871280/09325562/img-01.jpg?_ex=600x600'
-    price: 890
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -51,10 +48,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="kono-コーノ-フラスコ4人用-サイフォン-pr型" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥4,620</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DKONO%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%258E%2520%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25B9%25E3%2582%25B34%25E4%25BA%25BA%25E7%2594%25A8%2520%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25B3%2520PR%25E5%259E%258B" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -73,7 +70,7 @@ sidebarProducts:
 
 サイフォン抽出の成否は、適切な湯温と抽出時間を維持できるかにかかっている。その安定性を左右するのが、アルコールランプの炎、つまりランプ芯の品質だ。KONOのランプ芯は、セラミック製のセト口とレーヨン製の芯地がセットになっている。
 
-この組み合わせが、均一で安定した炎を生み出す最大の強みだ。安価な互換品では、炎が揺らいだり、変な臭いがしたりすることがあった。しかしKONO製は素材の質が高く、アルコールを効率的に吸い上げ、常に安定した熱量をフラスコに供給する。
+この組み合わせが、均一で安定した炎を生み出す最大の強みだ。品質のばらつきが大きい互換品では炎が揺らいだり異臭が生じたりする場合もあるが、KONO製はセラミック製セト口とレーヨン製芯地の精度が高く、アルコールを効率的に吸い上げ、常に安定した熱量をフラスコに供給する。
 
 安定した火力は、抽出温度の急激な変化を防ぐ。これにより、過抽出や低抽出といった味のブレのリスクが大きく減るのだ。
 
@@ -81,29 +78,28 @@ sidebarProducts:
 
 ## 日常使いでの安定感と経済性
 
-ランプ芯は消耗品だが、KONOのセト口と芯は交換が非常に手軽だ。劣化したと感じたら、新しいものにサッと交換できる。特別な工具も技術も必要ない。
+ランプ芯は消耗品だが、KONOのセト口と芯は交換が非常に手軽だ。劣化した場合は新しい芯地・パーツへ交換すればよく、特別な工具も技術も必要ない。
 
 日々の手入れもそこまで手間ではない。使用後に芯の先端を少し整える程度で十分だ。シンプルな構造なので、余計なパーツもなく、清潔に保ちやすい。
 
-このランプ芯の価格は420円。一見すると小さな部品に感じるかもしれない。しかし、その寿命は使い方にもよるが、数ヶ月から半年は持つだろう。仮に月に20回サイフォンを使うと計算しても、1回あたりのコストはわずか数円程度だ。
+消耗品パーツでありながら交換コストは抑えやすく（最新価格は各ショップで確認）、寿命は使用頻度にもよるが数ヶ月から半年ほど使えることが多い。1回あたりの交換負担を少なく抑えながら抽出状態を保てる点も魅力だ。
 
-安価な互換品を頻繁に交換するよりも、質の高いKONO製を適切に使う方が、結果的に安定したコーヒーの味と、長期的な満足感に繋がる。美味しいコーヒーを淹れるための必要経費として考えれば、これは十分にリーズナブルな投資だと言える。
+互換品を頻繁に取り替えるよりも、純正品の安定した燃焼品質を維持する方が、安定したコーヒーの味と長期的な満足感に繋がりやすい。美味しいサイフォンコーヒーを淹れるための必要経費として、合理的な選択といえる。
 
-## 実際に使って実感したクリアな味わい
+## 安定火力が生み出すクリアな味わい
 
-以前は、サイフォンの付属の芯や安価な互換品が使用されていた。しかし、炎が不安定で、抽出中に湯の対流が定まらないという問題があった。丁寧に挽いた豆も、風味が不明瞭な味に仕上がることがあった。
+サイフォン付属の劣化した芯や火力の不安定な芯では、抽出中に湯の対流が定まらず、せっかく丁寧に挽いた豆も雑味や過抽出が生じやすくなる。
 
-KONO製のランプ芯に交換後、炎は穏やかに燃焼し、フラスコ内の湯は均一に加熱される。湯が上昇する際の動きも、より滑らかになる。
+一方、状態の良いKONO製ランプ芯に交換すると、炎は穏やかに燃焼し、フラスコ内の湯は均一に加熱される。湯が上昇する際の動きもより滑らかになりやすい。
 
-結果として、カップに注がれたコーヒーはクリアな味わいとなる。雑味がなくなり、豆本来の甘みや酸味、香りが明確に感じられる。特に浅煎りのエチオピアを抽出した際には、フローラルな香りが際立つ。
+結果として、カップに注がれたコーヒーはクリアな味わいへと近づく。雑味が抑えられ、豆本来の甘みや酸味、華やかな香りが明確に立ち上がりやすいのだ。
 
-サイフォンでコーヒーを淹れる醍醐味は、その視覚的な美しさにもある。炎が安定していると、湯がフラスコ内を行き交う様子も落ち着いて見え、コーヒーを淹れる時間がより豊かなものになる。この小さな部品は、コーヒー抽出の品質を向上させる。
+サイフォンでコーヒーを淹れる醍醐味は、その視覚的な美しさにもある。炎が安定していると、湯がフラスコ内を行き交う様子も落ち着いて見え、コーヒーを淹れる時間がより豊かなものになる。この小さな部品は、サイフォン抽出全体の再現性を支える重要なパーツである。
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 420円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | とびだす焙煎所 |
-| レビュー評価 | 4.25 (4件) |
 
 ## 継続的な品質維持のための手入れと割り切り
 
@@ -113,7 +109,7 @@ KONOのランプ芯は高品質だが、消耗品であることには変わり�
 
 また、アルコールが不足した状態でランプを使い続けると、芯が焦げ付き、劣化が早まる原因になる。使用後はアルコールランプの蓋をしっかり閉め、アルコールの揮発を防ぐのも大切だ。芯の先端が黒く焦げ付いてきたら、ハサミでカットして形を整えると、より長く使えるだろう。
 
-これらの地道な手入れをすることで、ランプ芯は長くその性能を発揮してくれる。420円という価格は、本格的なサイフォン抽出を追求する愛好家にとっては、決して高い投資ではない。良質な抽出体験を得るための必要経費として捉えるべきだ。
+これらの地道な手入れをすることで、ランプ芯は長くその性能を発揮してくれる。良質なサイフォン抽出環境を維持するための必須パーツとして、交換用を常備しておくと安心だ。
 
 ## サイフォン抽出の質を高めるための選択
 
@@ -123,7 +119,7 @@ KONOのランプ芯は、サイフォン抽出の品質にこだわりたい人�
 
 このKONO コーノ ランプ芯 セト口付 サイフォンは、サイフォン抽出を愛する全ての人に、自信を持って推薦できる。日々のコーヒータイムが、より一層充実したものになるはずだ。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/french-press-double-wall-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">フレンチプレス ダブルウォールの選び方ガイド｜保温力・微粉対策・おすすめ3選</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と本音レビュー</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/french-press-double-wall-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">フレンチプレス ダブルウォールの選び方ガイド｜保温力・微粉対策・おすすめ3選</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>KONO コーノ フラスコ4人用 サイフォン PR型</strong></div>

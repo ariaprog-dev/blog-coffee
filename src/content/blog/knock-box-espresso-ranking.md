@@ -18,17 +18,14 @@ sidebarProducts:
   - title: 'エスプレッソ用 ノックボックス ステンレス イタリア製 コーヒーかす デロンギ De''Longhi DLSC059 Knock Box'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00synl1.ve2q55bc.g00synl1.ve2q669f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falphaespace-usa%2F2009024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falphaespace-usa%2Fi%2F10014812%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alphaespace-usa/cabinet/img25/2009024.jpg?_ex=600x600'
-    price: 19660
     microCopy: '詳細を見る'
   - title: 'コーヒーかすバケツ 3000ml コーヒーノックボックス ステンレス製 収納 カス受け箱 大容量 コーヒーカス入れ かす入れ箱 滑り止め エスプレッソ用 ゴミ箱 3000ml 家庭用 キッチン用品'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00txbv1.ve2q5d12.g00txbv1.ve2q6e30/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fikeike-chest%2Fcjfj1233130%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fikeike-chest%2Fi%2F10011912%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ikeike-chest/cabinet/image49/cjfj1233130.jpg?_ex=600x600'
-    price: 4030
     microCopy: '詳細を見る'
   - title: 'コーヒーかすバケツ 3000ml コーヒーノックボックス ステンレス製 収納 カス受け箱 大容量 コーヒーカス入れ かす入れ箱 滑り止め エスプレッソ用 ゴミ箱 3000ml 家庭用 キッチン用品'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00txo41.ve2q5e5f.g00txo41.ve2q6fa9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falita%2Fruru03395%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falita%2Fi%2F10023509%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alita/cabinet/202604161709370004/ruru03395_395.jpg?_ex=600x600'
-    price: 4550
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -52,10 +49,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="エスプレッソ用-ノックボックス-ステンレス-イタリア製" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥19,660</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2582%25B9%25E3%2583%2597%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25BD%25E7%2594%25A8%2520%25E3%2583%258E%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9%2520%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25AA%25E3%2582%25A2%25E8%25A3%25BD" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -85,7 +82,7 @@ MeiyidouSHOPのノックボックスは、約2127gという重厚なオーク材
 
 軽量なプラスチック製ノックボックスでは、強く叩くと本体がカウンターを滑り、片手で押さえながら叩く手間が生じることがある。
 
-この重厚な木製ベースのノックボックスに変えてからは、その問題が一切なくなった。片手でポルタフィルターを叩きつけるだけで、コーヒーパスがスルッと落ちる快適さを手に入れたのだ。
+重厚な木製ベースのノックボックスは重量で本体をしっかり支えられるため、片手でポルタフィルターを叩きつけるだけでも本体が滑りにくく、安定してコーヒーカスを落とせる点が特長だ。
 
 ステンレス製の受け皿は取り外し可能で、丸みを帯びた設計が清掃のしやすさに貢献している。コーヒーの油分がこびりつきやすい内側も、スポンジで簡単に洗い流せる。
 
@@ -103,7 +100,7 @@ MeiyidouSHOPのノックボックスは、約2127gという重厚なオーク材
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 5,100円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | MeiyidouSHOP |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
@@ -115,7 +112,7 @@ MeiyidouSHOPのノックボックスは、約2127gという重厚なオーク材
 
 第2位に選んだのは、先ほどのMeiyidouSHOPの製品と酷似したデザインながら、3000mlという具体的な容量表記があるこのノックボックスだ。同じく高品質な木製ベースとステンレス製の組み合わせで、その基本的な性能は第1位と遜色ない。
 
-価格も4,030円と、今回紹介する木製タイプの中では最も手頃なのも魅力だ。
+木製ベースとステンレスの組み合わせの中でも比較的手頃な価格帯で展開されている点も魅力だ（最新の販売価格は各ショップで確認）。
 
 エスプレッソを毎日数杯淹れる場合、コーヒーパスは比較的早く溜まる傾向がある。この3000mlという容量は、2〜3日に一度の処理で対応可能である。
 
@@ -135,7 +132,7 @@ MeiyidouSHOPのノックボックスは、約2127gという重厚なオーク材
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,030円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ikeike0チェスト |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
@@ -162,13 +159,13 @@ MeiyidouSHOPのノックボックスは、約2127gという重厚なオーク材
 - イタリア製というブランドの安心感。
 
 #### デメリット
-- 約19,660円と、今回紹介する中では群を抜いて高価。
+- イタリア製・デロンギ純正品のため、今回紹介する他モデルと比較して価格帯は高めに位置する（最新の販売価格は各ショップで確認）。
 - 本体が軽量なため、ポルタフィルターを叩きつける際に本体が動く可能性がある。安定性を高める工夫が必要となる。
 - 容量が小さいため、エスプレッソを頻繁に淹れる場合は捨てる回数が増える。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 19,660円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | アルファエスパス米国楽天市場店 |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
@@ -180,7 +177,7 @@ MeiyidouSHOPのノックボックスは、約2127gという重厚なオーク材
 
 このノックボックスは、第2位で紹介したikeike0チェストの製品と、スペックやデザインがほぼ同一だ。3000mlの大容量と、木製ベースによる安定性、そしてステンレス製カップの清掃性といった基本的な機能は十分に備えている。
 
-しかし、価格が4,550円と、第2位のikeike0チェスト（4,030円）と比較してやや高くなるため、今回のランキングでは第4位とした。機能面で大きな差はないため、購入を検討する際は、販売ショップの信頼性やポイント還元率なども考慮すると良いはずだ。
+販売ショップによって価格や在庫状況に差が出やすいため（最新の販売価格は各ショップで確認）、機能面での大きな差がない分、購入を検討する際は配送条件やポイント還元率などもあわせて比較すると選びやすい。
 
 #### メリット
 - 3000mlの大容量で、頻繁にコーヒーパスを捨てる手間が省ける。
@@ -193,10 +190,10 @@ MeiyidouSHOPのノックボックスは、約2127gという重厚なオーク材
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,550円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | alita |
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/delonghi-espresso-machine-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">デロンギ エスプレッソマシンおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/lelife-51mm-bottomless-portafilter/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">Delonghi EC0680の味のブレ解消！ボトムレス ポルタフィルター導入レビュー</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/delonghi-espresso-machine-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】デロンギ エスプレッソマシンおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/lelife-51mm-bottomless-portafilter/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">Delonghi EC0680の味のブレ解消！ボトムレス ポルタフィルター導入レビュー</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>コーヒーかすバケツ 3000ml コーヒーノックボックス</strong></div>

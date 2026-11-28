@@ -18,7 +18,6 @@ sidebarProducts:
   - title: 'ポルタフィルター 51mm エスプレッソボトムレスポルタフィルター 交換用 Delonghi EC680/EC685適用'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tq7j1.ve2q58bb.g00tq7j1.ve2q6d35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgerbera-global%2Fger0270%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgerbera-global%2Fi%2F10000525%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gerbera-global/cabinet/08976190/ger0270.jpg?_ex=600x600'
-    price: 4980
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -34,10 +33,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="ポルタフィルター-51mm" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥4,980</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259D%25E3%2583%25AB%25E3%2582%25BF%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%25E3%2582%25BF%25E3%2583%25BC%252051mm" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -165,7 +164,7 @@ Lelife 51mm ボトムレス ポルタフィルター Delonghi EC0680は多くの
 
 豊かなクレマと芳醇なアロマ、そして安定した抽出品質を追求するユーザーにとって、このボトムレスポルタフィルターはコーヒーライフに変化をもたらす可能性を秘めています。日々の抽出プロセスに手間をかけ、納得のいく一杯を自宅で淹れたいと考えるコーヒー愛好家にとって、この製品は単なる互換品以上の価値を提供し得るでしょう。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/knock-box-espresso-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ノックボックス エスプレッソ用おすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/milk-pitcher-latte-art-350ml-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ミルクピッチャー 350ml vs 600ml 徹底比較！ラテアートに最適な容量と選び方</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/knock-box-espresso-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】ノックボックス エスプレッソ用おすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/milk-pitcher-latte-art-350ml-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ミルクピッチャー 350ml vs 600ml 徹底比較！ラテアートに最適な容量と選び方</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ポルタフィルター 51mm</strong></div>

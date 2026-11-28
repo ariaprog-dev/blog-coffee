@@ -22,17 +22,14 @@ sidebarProducts:
   - title: 'エアロプレス オリジナル コーヒーメーカー｜公式小川珈琲 コーヒー抽出器具 コーヒーメーカー 珈琲 キャンプ 持ち運び アウトドア お手入れ楽 ホットコーヒー 小川珈琲 夏ギフト 山の日 お歳暮 暑中見舞い 差し入れ ギフト'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00sjd21.ve2q5785.g00sjd21.ve2q66e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foc-shop%2F4996%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foc-shop%2Fi%2F10000937%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/oc-shop/cabinet/item/09710650/imgrc0102524767.jpg?_ex=600x600'
-    price: 9900
     microCopy: '詳細を見る'
   - title: 'AeroPress Go Travel Coffee Makerエアロプレス ゴー トラベル コーヒー メーカー専用ペーパー（350枚入）送料無料旅行やアウトドアシーンなど外出先での抽出におすすめ'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pxzh1.ve2q5efb.g00pxzh1.ve2q638c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsujimoto%2Faeropressgo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsujimoto%2Fi%2F10001278%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tsujimoto/cabinet/img/gear/g_aeropressgo/aeropressgo.jpg?_ex=600x600'
-    price: 10780
     microCopy: '詳細を見る'
   - title: '【国内正規品】 エアロプレス ゴー コーヒーメーカー コーヒーミル用 手挽き 珈琲豆用 AeroPress Go Coffee Maker'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00r28j1.ve2q50e5.g00r28j1.ve2q6622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgreenzone%2F101024202020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgreenzone%2Fi%2F10005322%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/greenzone/cabinet/it10102420/101024202020.jpg?_ex=600x600'
-    price: 10780
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -52,10 +49,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="エアロプレス-オリジナル-コーヒーメーカー｜公式小川珈琲" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥9,900</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2582%25A2%25E3%2583%25AD%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%2520%25E3%2582%25AA%25E3%2583%25AA%25E3%2582%25B8%25E3%2583%258A%25E3%2583%25AB%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%25A1%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25BC%25EF%25BD%259C%25E5%2585%25AC%25E5%25BC%258F%25E5%25B0%258F%25E5%25B7%259D%25E7%258F%2588%25E7%2590%25B2" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>

@@ -18,7 +18,6 @@ sidebarProducts:
 - title: 安定した美味さ
   url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E7%BE%8E%E5%91%B3%E3%81%95%2F
   imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/riccado/cabinet/cg430/cg400_th_flag2.jpg?_ex=600x600
-  price: 2980
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -40,10 +39,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="安定した美味さ" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 0.95rem; font-weight: 700; color: #334155;">価格・在庫は各ショップで確認</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AE%2589%25E5%25AE%259A%25E3%2581%2597%25E3%2581%259F%25E7%25BE%258E%25E5%2591%25B3%25E3%2581%2595" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -135,11 +134,9 @@ sidebarProducts:
 
 豆の鮮度や焙煎度を調整しても、決定的な解決に至らないケースも存在します。
 
-しかし、このグラインダーの導入により、挽き目の均一性が実現され、これらの課題が解消されたという意見が聞かれます。
+しかし、このグラインダーの導入により、挽き目の均一性が実現され、味のばらつきが抑えられるというメリットが挙げられます。微粉の混入や粒度の偏りが減ることで、雑味を抑えながら豆本来の甘みや酸味をクリアに引き出しやすくなる点は多くのコーヒー愛好家からも重視されています。
 
-SNSやコーヒー愛好家のコミュニティでも、同様の声が多く見受けられます。「挽きムラがなくなっただけで、これほどまでに味が変わるのかと本当に驚いた」「以前は感じていた嫌な雑味が一切なくなり、豆本来の甘みや酸味がクリアに感じられるようになった」といった意見は多くの共感を集めています。
-
-特に、普段からスペシャルティコーヒーのような高品質な豆を選んで楽しんでいる人ほど、このグラインダーがもたらす恩恵は大きいと実感するでしょう。
+特に、普段からスペシャルティコーヒーのような高品質な豆を選んで楽しんでいる人ほど、粒度の均一性がもたらす恩恵を感じられやすいでしょう。
 
 最も顕著な変化は「再現性の高さ」です。同じ豆、同じ抽出レシピで淹れれば、常に安定した品質のコーヒーが得られます。
 
@@ -185,7 +182,7 @@ SNSやコーヒー愛好家のコミュニティでも、同様の声が多く�
 
 キッチンのカウンターなど、日常的に使う場所に安定して置けるスペースを確保できるか、事前に確認しておくことが重要です。キッチンの作業スペースの一角に定位置を設ける場合、日々の動線を邪魔しない配置を考慮する必要があるでしょう。
 
-そして、最も重要なのが「手入れの手間」です。正直なところ、手入れを怠ると、どんなに高性能なグラインダーでもその本領を発揮できません。
+そして、最も重要なのが「手入れの手間」です。前提として、手入れを怠ると、どんなに高性能なグラインダーでもその本領を発揮できません。
 
 挽かれたコーヒーの微粉や油分は、刃や内部の通路に付着しやすく、時間が経つと酸化して古い豆の匂いを新しい豆に移してしまいます。これがコーヒーの雑味の原因となるのです。
 

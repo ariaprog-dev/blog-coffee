@@ -22,17 +22,14 @@ sidebarProducts:
   - title: 'コーヒー豆 おすすめ 人気 珈琲豆 正規品【送料無料 たっぷりサイズ 1.13kg 2個セット】カークランド シグネチャー 正規品 コーヒー豆 おすすめ スターバックス風 エスプレッソ ブレンド コーヒー ダークロースト コーヒー スタバ風 コストコ COSTCO'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qoax1.ve2q52ef.g00qoax1.ve2q63dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbaby-alice%2F6979200-twd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbaby-alice%2Fi%2F10005672%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/baby-alice/cabinet/kirk-esp-2.jpg?_ex=600x600'
-    price: 9789
     microCopy: '詳細を見る'
   - title: 'コーヒー豆 おすすめ 人気 珈琲豆 正規品【送料無料 たっぷりサイズ 1.13kg】カークランド シグネチャー 正規品 コーヒー豆 おすすめ スターバックス風 エスプレッソ ブレンド コーヒー ダークロースト コーヒー 豆タイプ 豆 スタバ風 コストコ COSTCO'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qoax1.ve2q52ef.g00qoax1.ve2q63dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbaby-alice%2F6979200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbaby-alice%2Fi%2F10005656%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/baby-alice/cabinet/kirk-esp.jpg?_ex=600x600'
-    price: 4998
     microCopy: '詳細を見る'
   - title: 'コーヒー豆 おすすめ 人気 珈琲豆 正規品【送料無料 たっぷりサイズ 1.13kg】カークランド シグネチャー スターバックス風 ハウスブレンド コーヒー 豆タイプ コーヒー 豆 スタバ風 コストコ COSTCO'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qoax1.ve2q52ef.g00qoax1.ve2q63dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbaby-alice%2F6979000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbaby-alice%2Fi%2F10005657%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/baby-alice/cabinet/6979000-suma01.jpg?_ex=600x600'
-    price: 4998
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -56,10 +53,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="コーヒー豆" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥9,789</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -140,9 +137,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,998円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | Baby ALICE(ベビーアリス) |
-| レビュー評価 | 4.6 (5件) |
 
 たっぷりサイズをストックしたいなら、2個セットもある。
 
@@ -150,9 +146,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 9,789円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | Baby ALICE(ベビーアリス) |
-| レビュー評価 | 4.75 (12件) |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>スターバックス ハウスブレンド</strong></div>
@@ -167,9 +162,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,998円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | Baby ALICE(ベビーアリス) |
-| レビュー評価 | 4.5 (2件) |
 
 こちらも2個セットで購入できる。
 
@@ -177,9 +171,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 9,789円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | Baby ALICE(ベビーアリス) |
-| レビュー評価 | 5.0 (13件) |
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/mocha-geisha-coffee-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">モカ ゲイシャ G3 vs ゲイシャ G1 ナチュラル 徹底比較！グレードの違いと風味の特徴</a> ／ <a href="/blog/ethiopia-mocha-ladeuse-coffee-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">エチオピアモカ・ラデュースで、いつものコーヒーが劇的変化！味のブレなし淹れ方レビュー</a></p>
 
@@ -192,9 +185,7 @@ sidebarProducts:
 
 自宅でスタバの味を楽しむことは、想像以上に手軽に始められる。まずは、今回紹介したカークランドのスターバックス風ブレンドから、あなたの飲みたいスタイルに合った豆を選んでみよう。
 
-大容量の豆は、1杯あたりのコストを大幅に抑えられるのも大きな魅力だ。例えば、1.13kgの豆で約113杯分のコーヒーが淹れられると仮定すると、約5,000円の商品であれば1杯あたり約44円という計算になる。
-
-これは、スタバのドリップコーヒーが1杯350円前後することを考えると、驚くべきコスパの良さだ。
+大容量の豆は、1杯あたりのコストを抑えやすいのも大きな魅力だ。例えば、1.13kgの豆を1杯10gで淹れるとすれば約113杯分を抽出でき（最新の販売価格は各ショップで確認）、カフェの店舗でドリンクを1杯ずつ注文する場合と比べて日常のコーヒー代を大きく抑えやすい。
 
 最初は手軽なドリッパーとケトル、そして手挽きミルから始めても全く問題ない。コーヒーを淹れるプロセス自体が、日常の小さな喜びになるはずだ。
 

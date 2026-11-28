@@ -22,17 +22,14 @@ sidebarProducts:
   - title: 'コーヒー豆 ハワイ コナ エクストラファンシー 200g (豆) × 1個 キーコーヒー レギュラーコーヒー　珈琲 珈琲豆 ストレート ハワイコナ'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00q5iy1.ve2q55f5.g00q5iy1.ve2q6c6c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeycomr%2Ftc122000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeycomr%2Fi%2F10001046%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/keycomr/cabinet/item/06994934/tc122000.jpg?_ex=600x600'
-    price: 6804
     microCopy: '詳細を見る'
   - title: 'ハワイコナコーヒー レガリア 200g エクストラファンシー100% コーヒー ハワイコナコーヒー coffee'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qrpg1.ve2q5d22.g00qrpg1.ve2q6e6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbio-cosme%2Fkona-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbio-cosme%2Fi%2F10001241%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/bio-cosme/cabinet/coffee/regalia02.jpg?_ex=600x600'
-    price: 5747
     microCopy: '詳細を見る'
   - title: '【ふるさと納税】R134 COFFEE 世界の銘豆セット - ハワイコナ エクストラファンシー×ブルーマウンテン【自家焙煎・100g 粉×2種】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t47o1.ve2q5c4b.g00t47o1.ve2q63bf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff142085-zushi%2F58750884%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff142085-zushi%2Fi%2F10000695%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f142085-zushi/cabinet/d_202512/58750884_01_web_s.jpg?_ex=600x600'
-    price: 20000
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -56,10 +53,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="コーヒー豆-ハワイ-コナ-エクストラファンシー-200g" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥6,804</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%2520%25E3%2583%258F%25E3%2583%25AF%25E3%2582%25A4%2520%25E3%2582%25B3%25E3%2583%258A%2520%25E3%2582%25A8%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2595%25E3%2582%25A1%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25BC%2520200g" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -84,9 +81,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 6,804円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | キーコーヒー公式 楽天市場店 |
-| レビュー評価 | 5.0 (1件) |
 | 品名 | レギュラーコーヒー(豆) |
 | 生豆生産国名 | アメリカ合衆国（ハワイ） |
 | 内容量 | 200g |
@@ -109,9 +105,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 5,747円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 自然派化粧品ナチュラルスタイル |
-| レビュー評価 | 3.8 (5件) |
 | 品名 | レギュラーコーヒー(豆) |
 | 生豆生産国 | アメリカ合衆国（ハワイ・コナ） |
 | 原材料 | コーヒー豆 |
@@ -120,16 +115,16 @@ sidebarProducts:
 | 保存方法 | 要冷蔵（2週間以上保存なら冷凍推奨） |
 | 焙煎度合 | ミディアムーハイ |
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/awajishima-drip-coffee-3-mix/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ドリップコーヒーファクトリー淡路島アソート！3種飲み比べが叶える贅沢カフェ時間</a> ／ <a href="/blog/blue-mountain-kopi-luwak-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">「ブルーマウンテン＆コピ・ルアク」をどう活かす？正直な感想と淹れ方</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/awajishima-drip-coffee-3-mix/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ドリップコーヒーファクトリー淡路島アソート！3種飲み比べが叶える贅沢カフェ時間</a> ／ <a href="/blog/blue-mountain-kopi-luwak-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">「ブルーマウンテン＆コピ・ルアク」をどう活かす？風味の特徴と淹れ方ガイド</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>HQC レガリア ハワイコナコーヒー エクストラファンシー100%</strong></div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.84rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DHQC%2520%25E3%2583%25AC%25E3%2582%25AC%25E3%2583%25AA%25E3%2582%25A2%2520%25E3%2583%258F%25E3%2583%25AF%25E3%2582%25A4%25E3%2582%25B3%25E3%2583%258A%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00qrpg1.ve2q5d22.g00qrpg1.ve2q6e6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbio-cosme%2Fkona-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbio-cosme%2Fi%2F10001241%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DHQC%2520%25E3%2583%25AC%25E3%2582%25AC%25E3%2583%25AA%25E3%2582%25A2%2520%25E3%2583%258F%25E3%2583%25AF%25E3%2582%25A4%25E3%2582%25B3%25E3%2583%258A%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
 </div>
 
-## 【徹底比較】焙煎度合い、鮮度、価格で味わいがどう変わるか
+## 【徹底比較】焙煎度合い、鮮度、特徴の違いを深掘り
 
-ここからは、両者のハ具体的な違いを深掘りしていく。
+ここからは、両者の具体的な違いを深掘りしていく。
 
 ### 焙煎度合いが演出するハワイコナの個性
 
@@ -139,19 +134,19 @@ sidebarProducts:
 
 生豆本来の個性を最大限に活かしたいという、<strong>作り手のこだわりが強く反映されている</strong>と言える。浅めの焙煎は豆の細胞構造が硬いため、抽出が難しい場合もあるが、成功すれば格別な透明感と華やかさを楽しめる。
 
-### 価格と鮮度が示す「価値」の違い
+### 鮮度管理と賞味期限が示す「価値」の違い
 
-価格で見ると、レガリアが200gで5,747円、キーコーヒーが6,804円と、<strong>レガリアの方が約1,000円ほど安価</strong>だ。しかし、この価格差は単なる安さだけではない、それぞれの「価値」の提供方法に起因する。
+販売価格は時期やショップによって変動するため最新情報はリンク先で確認が必要だが、両者の違いは単なる価格差ではなく、それぞれの「価値」の提供方法に起因する。
 
-レガリアは<strong>「注文後に焙煎」という鮮度への強いこだわり</strong>が特徴。生豆の風味が最も豊かな状態で楽しめるため、賞味期限も6ヶ月と短く設定され、要冷蔵保存が推奨されている。これは、ハワイコナの繊細な風味を最大限に味わってほしいという農園側のメッセージでもあるはずだ。
+レガリアは<strong>「注文後に焙煎」という鮮度への強いこだわり</strong>が特徴。生豆の風味が最も豊かな状態で楽しめるため、賞味期限も6ヶ月と短く設定され、要冷蔵保存が推奨されている。これは、ハワイコナの繊細な風味を最大限に味わってほしいという農園側の意図の表れでもある。
 
 キーコーヒーは13ヶ月という長い賞味期限が設定されており、一般的な保存方法で長く楽しめる。これは、<strong>流通と品質保持の安定性を重視</strong>している証拠だ。老舗ブランドとして、いつでも安定した品質のハワイコナを提供できる体制を整えている。
 
-### 抽出時の「小さな戸惑い」と最適な淹れ方
+### 抽出時の注意点と最適な淹れ方
 
 レガリアを湯温（90℃以上）でドリップすると、酸味がシャープに立つ傾向がある。そこで、<strong>湯温を88℃前後に調整し、豆を中粗挽きにすることで、甘みが引き出され、角の取れた上品な酸味とクリアな後味</strong>が得られる。
 
-浅煎り寄りの豆は、高温で一気に抽出すると刺激が強くなりすぎる傾向があるため、繊細な温度管理が重要だと再認識した瞬間だった。
+浅煎り寄りの豆は、高温で一気に抽出すると刺激が強くなりすぎる傾向があるため、繊細な温度管理が重要なポイントとなる。
 
 キーコーヒーの豆は、比較的<strong>どんな淹れ方でも安定した味</strong>が出やすい。やや粗めに挽き、抽出時間を短めにすることで、雑味が少なくスッキリとした味わいとなる。
 
@@ -166,8 +161,7 @@ sidebarProducts:
 | :--- | :--- | :--- |
 | <strong>ブランド</strong> | キーコーヒー | HQC（ハワイアンクイーンコーヒー農園直輸入） |
 | <strong>内容量</strong> | 200g | 200g |
-| <strong>価格 (200g)</strong> | <strong>6,804円</strong> | <strong>5,747円</strong> |
-| <strong>100g単価</strong> | 3,402円 | 2,873.5円 |
+| <strong>価格 (200g)</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 | <strong>焙煎度合</strong> | 普通煎り | <strong>ミディアムーハイ（注文後焙煎）</strong> |
 | <strong>風味プロファイル（公式）</strong> | 爽やかな香りと豊かな酸味、キレのある後味 | 甘く芳醇な香りとフルーティーな酸味、スッキリした後味 |
 | <strong>特徴</strong> | 老舗ブランドの安定した品質、万人受けするバランス | コンテスト受賞農園直輸入、鮮度重視の個性的な味わい |

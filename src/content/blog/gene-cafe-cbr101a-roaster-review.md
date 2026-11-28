@@ -18,17 +18,14 @@ sidebarProducts:
   - title: 'Gene Cafe ジェネカフェ CBR-101A 珈琲焙煎機コーヒーロースター コーヒー豆 焙煎器 生豆 電動コーヒー焙煎機 ロースト機 国内正規品 1年保証付き (黒)'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00ud9c1.ve2q5ac7.g00ud9c1.ve2q69a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-online-shop%2F10000057%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-online-shop%2Fi%2F10000087%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/k-online-shop/cabinet/09440415/imgrc0153417508.jpg?_ex=600x600'
-    price: 81700
     microCopy: '詳細を見る'
   - title: '【長期保証付】Gene Cafe CBR-101A ブラック コーヒー焙煎機 Gene Cafe'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00skfb1.ve2q5e77.g00skfb1.ve2q6d76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonesmart%2Feset000046360%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonesmart%2Fi%2F10135574%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/onesmart/cabinet/108/3000000001352.jpg?_ex=600x600'
-    price: 126500
     microCopy: '詳細を見る'
   - title: '【中古】【未使用】Gene Cafe ジェネカフェ CBR-101A 珈琲焙煎機コーヒーロースター コーヒー豆 焙煎器 生豆 電動コーヒー焙煎機 ロースト機 TSTオリジナル ペーパ'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tywq1.ve2q50f4.g00tywq1.ve2q643b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajimura4861%2Fsb08w3kywhg%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajimura4861%2Fi%2F12823550%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ajimura4861/cabinet/20220401-1/b08w3kywhg.jpg?_ex=600x600'
-    price: 196800
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="gene-cafe-ジェネカフェ-cbr-101a" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥81,700</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DGene%2520Cafe%2520%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%258D%25E3%2582%25AB%25E3%2583%2595%25E3%2582%25A7%2520CBR-101A" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>

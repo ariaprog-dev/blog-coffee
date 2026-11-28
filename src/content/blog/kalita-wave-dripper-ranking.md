@@ -19,20 +19,17 @@ faq:
   - question: 'ウェーブフィルターは他のドリッパーでも使えますか？'
     answer: 'いいえ、ウェーブフィルターはカリタのウェーブドリッパー専用に設計されています。その波形形状と、ドリッパーの平底・三つ穴構造が一体となって機能するように作られているため、他の円錐形や台形ドリッパーでは使用できません。フィルターの効果を最大限に引き出すためにも、専用のウェーブフィルターを使用してください。'
 sidebarProducts:
-  - title: '【4H限定★5％OFFクーポン】14日20時～ カリタ ドリッパー WDS-185 ステンレス製 [ 5097 ] 日本製 ウェーブフィルター 185専用 2~4人用 コーヒー カリタウェーブシリーズ ドリップ ドリッパー ハンドドリップ 珈琲 家庭用 カフェ お店 ツバメ TSUBAME kalita 送料無料 母の'
+  - title: 'カリタ ドリッパー WDS-185 ステンレス製 [ 5097 ] 日本製 ウェーブフィルター 185専用 2~4人用 コーヒー カリタウェーブシリーズ ドリップ ドリッパー ハンドドリップ 珈琲 家庭用 カフェ お店 ツバメ TSUBAME kalita 送料無料 母の'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qe941.ve2q513f.g00qe941.ve2q61a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopworld%2F000000114360%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopworld%2Fi%2F10139792%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/shopworld/cabinet/05902777/05932121/114360_main.jpg?_ex=600x600'
-    price: 5478
     microCopy: '詳細を見る'
   - title: 'Kalita　カリタ　ウェーブドリッパー　185S　05151'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qybx1.ve2q54aa.g00qybx1.ve2q684a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibret%2F10050125%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flibret%2Fi%2F10050125%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/libret/cabinet/item212/4901369051510_1.jpg?_ex=600x600'
-    price: 4235
     microCopy: '詳細を見る'
-  - title: '【4H限定★5％OFFクーポン】14日20時～ カリタ ドリッパー WDC-185 銅製 ツバメ [ 5099 ] 日本製 ウェーブフィルター 185用 2〜4人用 コーヒー カリタウェーブシリーズ ドリップ ドリッパー ハンドドリップ 珈琲 家庭用 カフェ お店 TSUBAME kalita WDC185 送料無料 母の日'
+  - title: 'カリタ ドリッパー WDC-185 銅製 ツバメ [ 5099 ] 日本製 ウェーブフィルター 185用 2〜4人用 コーヒー カリタウェーブシリーズ ドリップ ドリッパー ハンドドリップ 珈琲 家庭用 カフェ お店 TSUBAME kalita WDC185 送料無料 母の日'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qe941.ve2q513f.g00qe941.ve2q61a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopworld%2F000000114358%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopworld%2Fi%2F10139733%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/shopworld/cabinet/05902777/05932121/imgrc0117811512.jpg?_ex=600x600'
-    price: 7980
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -57,10 +54,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="14日20時-カリタ-ドリッパー-wds-185" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥5,478</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D14%25E6%2597%25A520%25E6%2599%2582%2520%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2591%25E3%2583%25BC%2520WDS-185" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -81,10 +78,10 @@ sidebarProducts:
 
 | 順位 | 商品名 | 主な特徴 | 価格帯 | おすすめな人 |
 | :--- | :--- | :--- | :--- | :--- |
-| <strong>第1位</strong> | WDS-185 ステンレス製 | 安定した抽出、耐久性、手入れのしやすさ、汎用性の高い2〜4人用。<strong>コスパと実用性のバランスが最高</strong>。 | 5,478円 | 家族や来客とコーヒーを楽しむ人、日常使いのしやすさを重視する人 |
-| <strong>第2位</strong> | 185S ステンレス製 | WDS-185と同等の機能。<strong>最も手頃な価格</strong>でウェーブドリッパーを試したい人向け。 | 4,235円 | 初めてウェーブドリッパーを使う人、価格を抑えたい人 |
-| <strong>第3位</strong> | WDC-155 銅製 ツバメ | 銅の高い熱伝導率で、<strong>繊細な味を安定抽出</strong>。メイド・イン・ツバメの高級感。1〜2人用。 | 7,080円 | 1〜2人分のコーヒーにこだわりたい人、所有感を重視する人 |
-| <strong>第4位</strong> | WDC-185 銅製 ツバメ | 銅製の魅力を多人数で。最高の抽出体験と<strong>燕の職人技を求める</strong>、こだわり派向け。2〜4人用。 | 7,980円 | 最高の素材で最高のコーヒーを抽出したい人、来客が多い人 |
+| <strong>第1位</strong> | WDS-185 ステンレス製 | 安定した抽出、耐久性、手入れのしやすさ、汎用性の高い2〜4人用。<strong>コスパと実用性のバランスに優れる</strong>。 | 最新価格は各ショップで確認 | 家族や来客とコーヒーを楽しむ人、日常使いのしやすさを重視する人 |
+| <strong>第2位</strong> | 185S ステンレス製 | WDS-185と同等の機能。<strong>手頃な価格帯</strong>でウェーブドリッパーを試したい人向け。 | 最新価格は各ショップで確認 | 初めてウェーブドリッパーを使う人、初期費用を抑えたい人 |
+| <strong>第3位</strong> | WDC-155 銅製 ツバメ | 銅の高い熱伝導率で、<strong>繊細な味を安定抽出</strong>。メイド・イン・ツバメの高級感。1〜2人用。 | 最新価格は各ショップで確認 | 1〜2人分のコーヒーにこだわりたい人、所有感を重視する人 |
+| <strong>第4位</strong> | WDC-185 銅製 ツバメ | 銅製の魅力を多人数で。充実の抽出体験と<strong>燕の職人技を求める</strong>、こだわり派向け。2〜4人用。 | 最新価格は各ショップで確認 | 素材にこだわってコーヒーを抽出したい人、来客が多い人 |
 
 ---
 
@@ -112,11 +109,11 @@ sidebarProducts:
 
 <strong>WDS-185 ステンレス製ドリッパー</strong>は、推奨される製品である。2〜4人分に対応するサイズ感は、一人でたっぷり飲む時も、家族や友人とのコーヒータイムにもちょうど良い。ステンレス製なので、<strong>耐久性が高く、手入れがしやすい</strong>のが大きなメリットだ。
 
-ウェーブドリッパーを初めて使用する際、円錐形ドリッパーに慣れていると、ウェーブフィルターの設置方法に疑問が生じる場合がある。
+ウェーブドリッパーを初めて使用する際、円錐形ドリッパーに慣れていると、ウェーブフィルターの設置方法に戸惑う場合がある。
 
-しかし、いざお湯を注いでみると、その心配は杞憂だとすぐに分かった。<strong>湯の落ちるスピードが一定で、抽出が安定している</strong>。
+しかし、専用の平底フィルターをセットしてお湯を注ぐと、<strong>湯の落ちるスピードが一定になりやすく、抽出が安定する</strong>設計になっている。
 
-特別な技術がなくても、毎回美味しいコーヒーが淹れられるのは本当に助かる。
+特別な技術がなくても、毎回安定した抽出結果を得やすい点は日々の利用で心強い。
 
 熱伝導率は銅に及ばないものの、ステンレスは<strong>保温性に優れている</strong>ため、抽出中の温度が極端に下がることも少ない。朝の忙しい時間でも、神経質にならずにドリップできる安心感がある。
 
@@ -130,9 +127,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 5,478円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ショップワールド |
-| レビュー評価 | 4.67 (3件) |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>WDS-185 ステンレス製</strong></div>
@@ -147,7 +143,7 @@ WDS-185との具体的な違いについて公式説明からは判別が難し�
 
 しかし、抽出性能においては同等と見て間違いないだろう。
 
-このモデルの最大の魅力は、その<strong>手頃な価格</strong>にある。<strong>約4,235円</strong>という価格は、ウェーブドリッパー入門用としても最適だ。
+このモデルの最大の魅力は、その<strong>手頃な価格帯</strong>にある。ステンレス製の基本機能を備えながら抑えた価格設定となっており、ウェーブドリッパー入門用としても取り入れやすい（最新価格は各ショップで確認）。
 
 品質は高く維持されつつ、コストを抑えられるのは非常にありがたい。初めてウェーブドリッパーを試したい人や、サブのドリッパーとして購入したい人にも強く適している。
 
@@ -157,9 +153,8 @@ WDS-185との具体的な違いについて公式説明からは判別が難し�
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,235円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | リブレ |
-| レビュー評価 | 5.0 (2件) |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>185S ステンレス製</strong></div>
@@ -186,9 +181,8 @@ WDC-155は、<strong>1〜2人分のコーヒーを抽出する際に適してい
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 7,080円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ショップワールド |
-| レビュー評価 | 5.0 (3件) |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>WDC-155 銅製 ツバメ</strong></div>
@@ -199,13 +193,13 @@ WDC-155は、<strong>1〜2人分のコーヒーを抽出する際に適してい
 
 WDC-185 銅製は、先のWDC-155の2〜4人分に対応する大型モデルだ。銅製の<strong>優れた熱伝導性</strong>はそのままに、<strong>より多くのコーヒーを安定して抽出できる</strong>。家族が多い家庭や来客が多い場合でも、このドリッパーは特別な日のコーヒータイムに活用できる。
 
-銅製ドリッパーを使うと、豆の持つポテンシャルを最大限に引き出せるように感じる。特に、豆の個性を際立たせたいスペシャルティコーヒーを淹れる際に、その真価を発揮する。
+銅製ドリッパーは、豆の持つポテンシャルを丁寧に引き出しやすい特性を備えている。特に、豆の個性を際立たせたいスペシャルティコーヒーを淹れる際に、その真価を発揮する。
 
-抽出後のコーヒーは、<strong>口当たりが驚くほど滑らかで、後味も非常にクリア</strong>だ。雑味が一切なく、コーヒー豆本来の風味がダイレクトに伝わってくる。
+抽出後のコーヒーは、<strong>口当たりが滑らかで、後味も非常にクリア</strong>だ。雑味を抑え、コーヒー豆本来の風味がダイレクトに伝わりやすい。
 
 これは、銅が持つ温度安定性と、ウェーブドリッパーの均一な抽出メカニズムが融合した結果である。
 
-「Made in TSUBAME」の刻印が示す通り、<strong>燕の研磨職人による手作業の仕上げ</strong>は、ただの道具以上の価値を感じさせる。キッチンに置いているだけで、その存在感と輝きに心が満たされる。最高の道具で、最高のコーヒー体験を追求したい人には、まさにうってつけの一品だ。
+「Made in TSUBAME」の刻印が示す通り、<strong>燕の研磨職人による手作業の仕上げ</strong>は、ただの道具以上の満足感をもたらす。キッチンに置いているだけで存在感と輝きが引き立ち、道具にこだわって抽出を楽しみたい人に適した一品だ。
 
 #### こんな人には向いていないかも
 
@@ -215,13 +209,12 @@ WDC-185 銅製は、先のWDC-155の2〜4人分に対応する大型モデルだ
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 7,980円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ショップワールド |
-| レビュー評価 | 4.75 (4件) |
 
 ---
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kalita-wdc155-copper-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ銅製ウェーブドリッパーWDC-155 レビュー：抽出の科学と銅素材の魅力</a> ／ <a href="/blog/coffee-server-heatproof-glass-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒーサーバー 耐熱ガラスおすすめ人気ランキング4選を徹底比較！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kalita-wdc155-copper-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ銅製ウェーブドリッパーWDC-155 レビュー：抽出の科学と銅素材の魅力</a> ／ <a href="/blog/coffee-server-heatproof-glass-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】コーヒーサーバー 耐熱ガラスおすすめ人気ランキング4選を徹底比較！</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>WDC-185 銅製 ツバメ</strong></div>

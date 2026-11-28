@@ -4,7 +4,7 @@ description: '冷蔵庫に入れるだけで楽しめる水出しアイスコー
 pubDate: '2026-10-12'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1200/1202-4r.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'dripper'
+mediaType: 'beans'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1200/1202-4r.jpg?_ex=600x600'
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/rvjapan/cabinet/11778791/13662794/imgrc0117703590.jpg?_ex=600x600'
@@ -22,17 +22,14 @@ sidebarProducts:
   - title: '送料無料【約120杯分入】水出しアイスコーヒーバッグ/簡単・便利・おいしい・まろやかなコク/グルメコーヒー豆専門加藤珈琲店'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pl5f1.ve2q5fd0.g00pl5f1.ve2q6f99/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgourmetcoffee%2F1202-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgourmetcoffee%2Fi%2F10007300%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1200/1202-4r.jpg?_ex=600x600'
-    price: 4104
     microCopy: '詳細を見る'
   - title: 'MJB アイスコーヒー 1袋 水出しコーヒー パック バッグ コールドブリュー 18g×40バッグ アラビカ豆 100% ギフト ラッピング対応可 コストコ 通販 送料無料'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00uolg1.ve2q51fe.g00uolg1.ve2q6f9d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frvjapan%2Fcompass1750669595%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frvjapan%2Fi%2F10000050%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rvjapan/cabinet/11778791/13662794/imgrc0117703590.jpg?_ex=600x600'
-    price: 3760
     microCopy: '詳細を見る'
   - title: '《高評価4.66★》水出し珈琲 10パック 約30杯分 ( 1パック3杯分×10パック 水出しコーヒー 水だし珈琲 パック 珈琲 アイスコーヒー 秋ギフト ギフト お徳用 コールドブリュー コーヒーバッグ コーヒーパック 送料無料 ティーライフ ) 《ランキング受賞》'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pufz1.ve2q51be.g00pufz1.ve2q6a02/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftea-life%2F90919%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftea-life%2Fi%2F10001910%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tea-life/cabinet/drink/c-coffee/90919_thumb03.jpg?_ex=600x600'
-    price: 1990
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -52,10 +49,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="水出しアイスコーヒーバッグ-簡単-便利-おいしい" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥4,104</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25B0%25B4%25E5%2587%25BA%25E3%2581%2597%25E3%2582%25A2%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2520%25E7%25B0%25A1%25E5%258D%2598%2520%25E4%25BE%25BF%25E5%2588%25A9%2520%25E3%2581%258A%25E3%2581%2584%25E3%2581%2597%25E3%2581%2584" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -98,9 +95,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,104円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | グルメコーヒー豆専門!加藤珈琲店 |
-| レビュー評価 | 4.77 (1042件) |
 
 <strong>スペシャルティコーヒーを100%使用</strong>し、フレンチロースト（深煎り）に仕上げられている。水出しによって、この深煎りの持つ「まろやかなコク」と「穏やかな苦味」が最大限に引き出される設計だ。
 
@@ -125,7 +121,7 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 3,760円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | RVJAPAN |
 
 <strong>冷蔵庫で4時間冷やすだけ</strong>で、甘みのあるマイルドなコールドブリューコーヒーが作れる点が大きな魅力だ。急いでいる時や、急にアイスコーヒーが飲みたくなった時に重宝する。
@@ -141,7 +137,7 @@ sidebarProducts:
 
 毎日アイスコーヒーを飲むなら、1杯あたりのコストは無視できないポイントだ。コンビニやカフェで買うと、どうしても高くなってしまう。水出しコーヒーパックは、<strong>自宅で手軽に本格的な味を楽しめる上に、コスパが良い</strong>のが大きなメリットだ。
 
-大容量パックを選ぶことで、さらに1杯あたりの価格を抑えられることが多い。例えば、30パック入りで150杯分という商品なら、1杯あたり約27.9円とかなり経済的だ。
+大容量パックを選ぶことで、1杯あたりのコストを抑えやすくなる傾向がある。例えば、30パック入りで150杯分という商品なら、まとめ買いによって日常使いしやすい単価に収まりやすい。
 
 ただし、大容量パックは収納スペースを必要とするため、<strong>キッチンの広さやストック場所</strong>も考慮したい。また、開封後は湿気を吸いやすいため、密閉容器に移し替えるなどの工夫も必要になる。
 
@@ -151,11 +147,10 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,271円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 食のこだわり総本舗 食彩館 |
-| レビュー評価 | 4.71 (264件) |
 
-<strong>1杯あたり約27.9円〜</strong>という圧倒的なコスパを誇る、キーコーヒーの大容量パックだ。30パック入りで150杯分の水出しコーヒーが楽しめる。
+30パック入りで150杯分の水出しコーヒーが楽しめる、キーコーヒーの大容量パックだ（最新の販売価格は各ショップで確認）。
 
 ブラジル、コロンビア他を原産国とする本格的なブレンドで、喫茶店のような味わいが自宅で手軽に再現できる。コーヒーを毎日たくさん消費する家庭には、この大容量は非常にありがたい。
 
@@ -168,15 +163,14 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 1,990円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ティーライフshop 健康茶 自然食品 |
-| レビュー評価 | 4.66 (1783件) |
 
 10パック入りで約30杯分の水出し珈琲が楽しめる。ベトナムのロブスタ種とブラジルのアラビカ種をブレンドし、<strong>フルシティローストで焙煎</strong>されている。
 
 これにより、酸味を抑えつつ、コクとビターテイストのバランスが良い「すっきりとした後味」が特徴だ。ミルクや砂糖を入れてもコーヒーの風味をしっかり感じられる設計になっている。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/tea-life-cold-brew-coffee-pack-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ティーライフ水出し珈琲パックの深層：クリアな味わいの秘密と自宅ドリップとの賢い使い分け</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と本音レビュー</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/tea-life-cold-brew-coffee-pack-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ティーライフ水出し珈琲パックの深層：クリアな味わいの秘密と自宅ドリップとの賢い使い分け</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ティーライフ 水出し珈琲</strong></div>
@@ -189,8 +183,8 @@ sidebarProducts:
 | :--- | :--- | :--- | :--- | :--- |
 | 味の特徴 | まろやかなコク、深煎りスペシャルティ | 甘みのあるマイルド、雑味なし | 本格的な水出し珈琲、バランス型 | 後味すっきり、ビターテイスト |
 | 抽出時間目安 | 約8時間 | 約4時間 | 一晩（約8時間） | 一晩（約8時間） |
-| 1バッグで淹れる量 | 約5杯分（600ml） | 250ml～500ml | - | 約3杯分 |
-| 1杯あたりコスト | 約34.2円 | 約94円（500ml基準） | 約27.9円〜 | 約66.3円 |
+| 1パックあたりの抽出回数目安 | 約5杯分（600ml基準） | 約2〜3杯分（250〜500ml） | 最大5杯分×30パック（150杯分） | 約3杯分×10パック（30杯分） |
+| 価格帯・コスパ目安 | 最新価格は各ショップで確認（大容量パック） | 最新価格は各ショップで確認（少〜中容量） | 最新価格は各ショップで確認（<strong>大容量ストック向け</strong>） | 最新価格は各ショップで確認（10パック構成） |
 | おすすめの人 | 毎日の本格的な一杯を求める人 | とにかく早く飲みたい、手軽さ重視の人 | 大量消費する家庭、ストック派の人 | バランスの取れたすっきりした味を求める人 |
 
 ## 水出しコーヒーライフを始めるための最初のステップ
@@ -203,7 +197,7 @@ sidebarProducts:
 
 ただし、水出しコーヒーは手軽に美味しい一杯が楽しめる一方で、<strong>ホットコーヒーのような抽出の儀式を楽しみたい人</strong>には少し物足りないかもしれない。豆の種類を日替わりで変えたり、挽き目を調整したりといった細かなこだわりは、やはりハンドドリップに軍配が上がる。
 
-また、抽出には最低でも4時間はかかるため、<strong>今すぐ熱いコーヒーを飲みたい</strong>という即時性には欠けることも、正直なところだ。
+また、抽出には最低でも4時間はかかるため、<strong>今すぐ熱いコーヒーを飲みたい</strong>という即時性には欠ける点には留意が必要だ。
 
 ## よくある質問
 

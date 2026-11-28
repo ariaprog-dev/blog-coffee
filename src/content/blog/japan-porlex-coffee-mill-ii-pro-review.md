@@ -18,17 +18,14 @@ sidebarProducts:
   - title: 'コーヒーミル・II / プロフェッショナル |ジャパンポーレックス 鹿児島県 |コーヒーミル・2 ポーレックス ミル 珈琲ミル コーヒー豆挽き 手挽き ミル 手動 セラミック刃 アウトドア 日本製 ギフト 贈り物 国産 職人'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00r9tv1.ve2q5135.g00r9tv1.ve2q6507/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frealjapanprojectstore%2F0121r002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frealjapanprojectstore%2Fi%2F10005593%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/realjapanprojectstore/cabinet/porlex/imgrc0114388142.jpg?_ex=600x600'
-    price: 9130
     microCopy: '詳細を見る'
-  - title: '【レビューでクーポン&プレゼント】【1年品質保証付き & 送料無料】 ポーレックスコーヒーミル2 (正規品 ミルII 手挽き セラミック PORLEX コーヒー 手挽きミル アウトドア ジャパン コーヒーミル 手動 日本製 )'
+  - title: '【1年品質保証付き & 送料無料】 ポーレックスコーヒーミル2 (正規品 ミルII 手挽き セラミック PORLEX コーヒー 手挽きミル アウトドア ジャパン コーヒーミル 手動 日本製 )'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00s1zg1.ve2q5745.g00s1zg1.ve2q6364/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fredcabin%2Fpor-200-0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fredcabin%2Fi%2F10001642%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/redcabin/cabinet/item_images6/por-200-0001_1sam.jpg?_ex=600x600'
-    price: 9130
     microCopy: '詳細を見る'
   - title: '【ふるさと納税】＜選べるサイズ＞ポーレックス コーヒーミル2(トール・ミニ)！コーヒーミル 手動 手挽きミル アウトドア 携帯 コーヒー豆挽き 珈琲ミル 正規品 日本 Japan Porlex キャンプ用品 アウトドア用品【ジャパンポーレックス】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t3qr1.ve2q5358.g00t3qr1.ve2q658e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff462187-kirishima%2Fk-014%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff462187-kirishima%2Fi%2F10001277%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f462187-kirishima/cabinet/img02/k-014_smn.jpg?_ex=600x600'
-    price: 30000
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -60,10 +57,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="コーヒーミル-ii-プロフェッショナル" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥9,130</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25AB%2520II%2520%25E3%2583%2597%25E3%2583%25AD%25E3%2583%2595%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%258A%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -118,7 +115,7 @@ sidebarProducts:
 
 日常使いはもちろん、週末のピクニック、本格的な登山やソロキャンプまで。どこへ連れて行っても変わらぬ信頼感で最高の一杯を提供するポーレックス コーヒーミルIIは、長く愛用できる製品として評価されています。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/manual-coffee-grinder-6-level/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">手挽き コーヒーミル 6段階調整で味のブレ解消！本音レビュー</a> ／ <a href="/blog/porlex-coffee-mill-professional/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【本音レビュー】ポーレックス コーヒーミルIIを徹底検証！使って分かったデメリット＆タイムモアとの違い</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/manual-coffee-grinder-6-level/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">手挽き コーヒーミル 6段階調整で味のブレ解消！粒度設定と構造の徹底解説</a> ／ <a href="/blog/porlex-coffee-mill-professional/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ポーレックス コーヒーミルIIの特徴を徹底検証！メリット・注意点＆タイムモアとの違い</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>コーヒーミル II プロフェッショナル</strong></div>

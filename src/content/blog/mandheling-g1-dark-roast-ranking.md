@@ -18,17 +18,14 @@ sidebarProducts:
   - title: 'インドネシア マンデリン G1 深煎り 200g ドリップ 豆　粉 コーヒー豆 珈琲豆 コーヒー粉 珈琲粉 自家焙煎 コーヒー 珈琲 送料無料 人気 ギフト アイスコーヒー おすすめ お試し プレゼント ドリップコーヒー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tf3i1.ve2q51d6.g00tf3i1.ve2q64f2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmellowcoffee%2F052%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmellowcoffee%2Fi%2F10000059%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mellowcoffee/cabinet/07316465/07551229/052_main1.jpg?_ex=600x600'
-    price: 1660
     microCopy: '詳細を見る'
   - title: '送料無料 マンデリン 250g コーヒー豆 森林やハーブのような香り！ インドネシア・スマトラ・マンデリンG1スペシャル 中深煎り メール便 珈琲豆 粉 業務用 内祝い お歳暮コーヒー 孫から お返し お返し グルメ コーヒー粉 クリスマス お歳暮ギフト 御歳暮'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00ql9b1.ve2q5a25.g00ql9b1.ve2q62a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffeebaka%2Fcoffee-s-mandheling-250g%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcoffeebaka%2Fi%2F10000529%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/coffeebaka/cabinet/mandheling/img55722014.jpg?_ex=600x600'
-    price: 6620
     microCopy: '詳細を見る'
   - title: 'マンデリンG1 200g 20杯分 コーヒー豆 送料無料 お試し 珈琲 コーヒー コーヒー豆セット レギュラー レギュラーコーヒー 送料込み 豆 粉 ドリップ エスプレッソ 深煎り インドネシア ジャワ　楽天'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qu9b1.ve2q5b32.g00qu9b1.ve2q687d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakai-coffee%2Fmanderin_200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsakai-coffee%2Fi%2F10001517%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/sakai-coffee/cabinet/03979158/imgrc0071021650.jpg?_ex=600x600'
-    price: 2160
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="インドネシア-マンデリン-g1-深煎り-200g" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥1,660</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2589%25E3%2583%258D%25E3%2582%25B7%25E3%2582%25A2%2520%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2587%25E3%2583%25AA%25E3%2583%25B3%2520G1%2520%25E6%25B7%25B1%25E7%2585%258E%25E3%2582%258A%2520200g" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -104,19 +101,18 @@ sidebarProducts:
 
 一口飲むと、舌にずっしりと乗るような重厚なコクが広がる。苦味はしっかりとしているが、角が立っておらず、後に独特の甘みが残る。これは深煎り豆の魅力が最大限に引き出された証拠だろう。朝の目覚めの一杯にも、食後のリラックスタイムにも、ミルクを加えてカフェオレにするのも抜群に合う。
 
-この豆を初めて淹れた際、抽出方法によっては戸惑うことがある。深煎りであっても、通常の中挽きで淹れると、若干の渋みが残る場合がある。
+深煎りのマンデリンを抽出する際は、挽き目や湯温の設計が仕上がりを左右する。深煎りであっても、細かめの挽き目や高すぎる湯温で淹れると、若干の渋みや雑味が残りやすくなる場合がある。
 
-深煎り豆は細胞壁が脆く、成分が溶け出しやすい性質がある。そこで、次からは挽き目を普段よりワンランク粗めにし、湯温を88℃程度に設定。
+深煎り豆は細胞壁が脆く成分が溶け出しやすい性質があるため、挽き目を普段よりやや粗めに設定し、湯温も88℃前後に抑えるアプローチが適している。
 
-ドリップのお湯もゆっくりと、豆全体を均一に湿らせるように意識すると、雑味のないクリアなコクと香りが引き出せた。このちょっとした工夫で、この豆の真価を味わえるようになったのだ。
+ドリップのお湯もゆっくりと豆全体を均一に湿らせるように注ぐことで、雑味のないクリアなコクと香りが引き出しやすくなる。
 
-デメリットとしては、公式説明に「年により、品質にバラツキがある」と記載がある点だ。しかし、これまでの購入経験から、大きく品質が落ちたと感じることはほとんどない。この価格でこの安定感と風味であれば、文句のつけようがない。
+デメリットとしては、公式説明に「年により、品質にバラツキがある」と記載がある点だ。生豆は農作物であるため収穫年ごとの作柄差は生じやすいものの、自家焙煎店の管理のもとで安定した品質管理が行われている銘柄といえる（最新価格は各ショップで確認）。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 2,350円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | SurpriseCoffee楽天市場店 |
-| レビュー評価 | 4.79 (364件) |
 
 ---
 
@@ -135,7 +131,7 @@ sidebarProducts:
 
 特に夏場の暑い時期や、コーヒーの消費量が少ない週末などには、200gでフレッシュな状態を保ちながら飲み切ることが有効である。
 
-価格は1,660円で、400gパックのグラム単価（約5.88円/g）と比べると、200gパックのグラム単価（約8.3円/g）はやや割高になる。しかし、初めてマンデリン深煎りを試す人や、自宅のコーヒー消費量が少ない人には、この少量パックから始めるのが適している。
+400gパックに比べると200gの少量サイズはグラム単価が高めになりやすいものの、マンデリン深煎りをまずは少量から試したい人や、自宅のコーヒー消費量が少ない人にとっては使い勝手の良い容量といえる（最新価格は各ショップで確認）。
 
 鮮度の良い状態で、マンデリンの魅力を存分に味わえるはずだ。
 
@@ -143,9 +139,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 1,660円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | SurpriseCoffee楽天市場店 |
-| レビュー評価 | 4.61 (28件) |
 
 ---
 
@@ -158,21 +153,20 @@ sidebarProducts:
 
 #### 親切な挽き方アドバイスが魅力、マンデリン初体験にも
 
-自家焙煎コーヒー豆 さかい珈琲店のマンデリンG1は、200gで2,160円と、先ほどの200gパックよりはやや高価だが、その分、初心者への配慮が感じられる銘柄だ。特に、豆の挽き方に関する丁寧な説明は、これから自宅ドリップを始める人には非常に参考になるはずだ。
+自家焙煎コーヒー豆 さかい珈琲店のマンデリンG1は200g入りで、焙煎や挽き目選びへの配慮が感じられる銘柄だ。特に、豆の挽き方に関する丁寧な説明は、これから自宅ドリップを始める人にとって参考になる点が多い（最新価格は各ショップで確認）。
 
 この豆の特徴は、公式説明に「マンデリン・スーパーグレード・シボルガ」とある点だ。マンデリンの中でも特に品質が高いとされるシボルガ地域の豆を使っている点において、豊かな風味設計への期待が高まる。特性としては、深煎りらしい力強さの中に、どこか澄んだ香りが立つと評されている。
 
 抽出したての香りは、やはり大地を思わせる重厚さがある。飲むと、しっかりとした苦味が口の中に広がり、その後に穏やかな甘みが追いかけてくる。後味のキレの良さが特徴である。深煎り特有の重さはあるが、口に残る嫌な余韻がなく、すっきりと飲み干せる。
 
-デメリットとしては、レビュー件数が5件とまだ少ない点だ。品質には確かなものを感じるが、客観的な評価がもう少し増えれば、さらに安心して購入できるはずだ。
+デメリットとしては、小規模自家焙煎店の定番銘柄ゆえに大手メーカー品と比べるとレビュー情報が限られる点だ。公式の解説や挽き方の案内を読み込んだ上で、自身の抽出環境に合うか見極めると安心である。
 
 しかし、挽き方のアドバイスが充実しているのは、自宅の器具に合わせて最適な挽き目を見つける上で非常に役立つ。新しい豆を試す際には、ショップの推奨を参考にし、好みに応じて微調整することが有効である。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 2,160円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 自家焙煎コーヒー豆 さかい珈琲店 |
-| レビュー評価 | 4.8 (5件) |
 
 ---
 
@@ -185,7 +179,7 @@ sidebarProducts:
 
 #### 職人技の焙煎が生む複雑な風味、特別な一杯を求める人に
 
-コーヒーばかの店が提供するマンデリンは、今回紹介する中でも特に「特別感」が強い。250gで6,620円と、他の銘柄と比較して価格が突出しているのは、その品質と焙煎へのこだわりが並々ならぬものであることの証左だろう。
+コーヒーばかの店が提供するマンデリン（250g）は、今回紹介する中でも特に「特別感」が強い。通常の定番商品と比べて高価格帯に位置するのは、原料品質と焙煎へのこだわりを重視したスペシャル仕様であるためだ（最新価格は各ショップで確認）。
 
 公式説明にも「酸味が甘みに変わる、微妙な焙煎ポイントを的確に捉えた“職人技”」とあり、並々ならぬ自信が窺える。
 
@@ -195,18 +189,18 @@ sidebarProducts:
 
 公表されている香味プロファイルを辿ると、他の深煎りマンデリンとは異なる個性が見えてくる。口に含んだ瞬間に広がる香りの複雑さは高く評価されており、酸味は穏やかで、その奥に潜む甘みとクリーンな後味が印象的だとされる。
 
-正直なところ、この価格は普段使いするには少し厳しい。しかし、コーヒー好きが高じて「今日は特別な一杯を味わいたい」「マンデリンの奥深さをとことん追求したい」という時には、非常に魅力的な選択肢となるはずだ。
+プレミアム価格帯の銘柄であるため普段使いとして毎日消費する用途よりも、「特別な一杯を味わいたい」「マンデリンの奥深さをじっくり追求したい」というシーンに向いた選択肢となる。
 
-デメリットは、やはり価格だ。レビュー評価も現時点ではないため、価格に見合った価値があるのかは、個人の判断に委ねられる部分が大きい。しかし、品質への強いこだわりと、他にはない風味体験を求めるなら、一度試す価値は十分にあると思う。
+デメリットは、やはり導入コストの高さにある。レビュー参考数も限られるため価格に見合うかは嗜好にも左右されるが、他にはない繊細な中深煎りマンデリンの風味を求めるなら検討に値する一袋といえる。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 6,620円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | コーヒーばかの店/楽天市場店 |
 
 ---
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/fathers-day-coffee-gift-set-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">父の日 コーヒー ギフト セットおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/brown-gold-dark-roast-coffee-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【深煎りの苦味を極上の甘みに変える】ブラウンゴールド深煎り豆の低温抽出科学！82℃ドリップで雑味を消す技術</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/fathers-day-coffee-gift-set-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】父の日 コーヒー ギフト セットおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/brown-gold-dark-roast-coffee-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【深煎りの苦味を極上の甘みに変える】ブラウンゴールド深煎り豆の低温抽出科学！82℃ドリップで雑味を消す技術</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>マンデリン 250g コーヒー豆</strong></div>

@@ -22,17 +22,14 @@ sidebarProducts:
   - title: 'FELLOW フェロー　ケトル　Stagg Pour-Over Kettle 1リットル (直火・IH用ケトル)　4色からお選びください(Black or White or Polished Steel or Polised Copper)KURASU フェロー ケトル fellow コーヒー ドリップ'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qb281.ve2q5f34.g00qb281.ve2q6e27/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finter-c%2Ffs-pk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finter-c%2Fi%2F10007009%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/inter-c/cabinet/08642320/11403003/fs-pk-main.jpg?_ex=600x600'
-    price: 13750
     microCopy: '詳細を見る'
   - title: '【正規販売店】FELLOW Stagg EKG PRO フェロースタッグ 温度計付き電気ケトル 600ml(0.6L) マットブラック(2026年7月最新仕様)日本仕様(コンセントプラグは日本対応） プロバリスタも使用 メーカー保証2年 KURASU'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qb281.ve2q5f34.g00qb281.ve2q6e27/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finter-c%2Ffs-ekpro06-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finter-c%2Fi%2F10007463%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/inter-c/cabinet/08642320/11403003/fs-ekgp6_tn.jpg?_ex=600x600'
-    price: 27940
     microCopy: '詳細を見る'
   - title: 'FELLOW スタッグ プアオーバーケトル 1.2L 温度計付きケトル 直火・IH対応 フェロー 【送料無料】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00rbhs1.ve2q5f5b.g00rbhs1.ve2q62a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartkitchen%2F10010192%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmartkitchen%2Fi%2F10010192%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/smartkitchen/cabinet/20/s10010192-001.jpg?_ex=600x600'
-    price: 13750
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -54,10 +51,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="fellow-フェロー-ケトル-stagg" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥13,750</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFELLOW%2520%25E3%2583%2595%25E3%2582%25A7%25E3%2583%25AD%25E3%2583%25BC%2520%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%2520Stagg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -102,13 +99,12 @@ EKG PROには、抽出の安定性と効率を高めるための先進機能が�
 
 高精細なフルカラーディスプレイは視認性が高く、操作も直感的。最新モデルではファームウェアアップデートによる機能追加も期待できる。
 
-ただし、これだけの多機能と精密制御ゆえに、価格は<strong>29,700円</strong>と決して安くはない。電源のない場所では使えない点や、水以外の液体を入れて使用できない点は注意が必要だ。
+ただし、これだけの多機能と精密制御ゆえに、一般的な電気ケトルと比べると価格帯は高めに位置づけられる（最新の販売価格は各ショップで確認）。電源のない場所では使えない点や、水以外の液体を入れて使用できない点は注意が必要だ。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 29,700円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | インタークリスティーヌ |
-| レビュー評価 | 4.7 (10件) |
 | 本体サイズ | D282×W172×H196mm |
 | 重さ | 約1250g |
 | 容量 | 0.9L(900ml) |
@@ -141,15 +137,14 @@ EKG PROが約1250gなのに対し、こちらは<strong>約530g</strong>と半�
 
 ハンドルや蓋の取っ手にはナイロン素材が使われており、熱くなりにくい工夫も施されている。カラーバリエーションも豊富で、キッチンカウンターに溶け込むミニマルなデザインは、多くの人に支持されるポイントだろう。
 
-正直なところ、機能面ではEKG PROに軍配が上がる。しかし、この<strong>シンプルな使い勝手と、どこでも使える汎用性</strong>は、デジタル制御に煩わされたくない人にとって大きな魅力だ。
+温度管理や多機能性の面ではEKG PROに軍配が上がる。しかし、この<strong>シンプルな使い勝手と、どこでも使える汎用性</strong>は、デジタル制御に煩わされたくない人にとって大きな魅力だ。
 
-価格は<strong>13,750円</strong>と、EKG PROの約半分で手に入る。
+アナログモデルであるため、EKG PROより導入しやすい価格帯に設定されている（最新の販売価格は各ショップで確認）。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 13,750円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | インタークリスティーヌ |
-| レビュー評価 | 4.8 (5件) |
 | 本体サイズ | 26cm(横)、13cm (直径)、16cm（高さ） |
 | 重さ | 約530g |
 | 容量 | 1.0L (実用容量) |
@@ -173,7 +168,7 @@ FELLOW フェロー ケトル Stagg Pour-Over Kettle 1リットル (楽天)
 | :--- | :--- | :--- |
 | <strong>タイプ</strong> | 電気ケトル | 直火・IH対応ケトル |
 | <strong>容量</strong> | 0.9L (900ml) | 1.0L (実用容量) |
-| <strong>価格</strong> | 29,700円 | 13,750円 |
+| <strong>価格</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 | <strong>温度設定</strong> | 40-100℃ (0.5度単位) / デジタル表示 | 蓋にアナログ温度計付き（目安） |
 | <strong>熱源</strong> | 電源（100V） | 直火、IH、電気コンロ |
 | <strong>重さ</strong> | 約1250g | 約530g |
@@ -212,7 +207,7 @@ A1: グースネックケトルは、注ぎ口が細くS字にカーブしてい
 一般的なやかんではお湯が広範囲に落ちやすく、狙った抽出が難しい。
 
 <strong>Q2: ケトルのお手入れで注意すべき点は？</strong>
-A2: どちらのケトルも食洗機は使用不可で、柔らかいスポンジと食器用洗剤で優しく手洗いする必要がある。特にEKG PROは電気部品が内蔵されているため、本体を水につけたり、台座を濡らしたりすることは絶対に避けるべきだ。
+A2: どちらのケトルも食洗機は使用不可で、柔らかいスポンジと食器用洗剤で優しく手洗いする必要がある。特にEKG PROは電気部品が内蔵されているため、故障や感電を防ぐためにも本体を水につけたり、台座を濡らしたりしないよう注意が必要だ。
 
 水垢が気になる場合は、クエン酸溶液などで時々つけ置き洗いをすると良い。
 

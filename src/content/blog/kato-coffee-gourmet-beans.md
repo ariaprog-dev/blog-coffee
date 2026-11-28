@@ -1,6 +1,6 @@
 ---
-title: '加藤珈琲店でコーヒーが格段に美味しく！もう豆選びに迷わない本音'
-description: 'グルメコーヒー豆専門 加藤珈琲店のブレンド2種飲み比べセット。深煎り「しゃちブレンド」など、異なる焙煎度合いのコーヒー豆を気分で選べます。Amazonで2480円とコスパも優秀。日々の自宅コーヒーに変化と深みを求める方にぴったりの定番商品です。'
+title: '加藤珈琲店で楽しむ本格コーヒー！もう豆選びに迷わない徹底ガイド'
+description: 'グルメコーヒー豆専門 加藤珈琲店のブレンド2種飲み比べセット。深煎り「しゃちブレンド」など、異なる焙煎度合いのコーヒー豆を気分で選べます。日々の自宅コーヒーに変化と深みを求める方にぴったりの定番商品です。'
 pubDate: '2026-09-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/2600/2630-10w.jpg?_ex=600x600'
 genre: 'coffee'
@@ -18,7 +18,6 @@ sidebarProducts:
   - title: '加藤珈琲店 1kg ゴールデンブレンドセット 500g×2袋 珈琲豆'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pl5f1.ve2q5fd0.g00pl5f1.ve2q6f99/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgourmetcoffee%2F2630-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgourmetcoffee%2Fi%2F10006798%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/2600/2630-10w.jpg?_ex=600x600'
-    price: 3599
     microCopy: '詳細を見る'
 ---
 > 💡 **PR/Notice**: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -40,10 +39,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="加藤珈琲店-1kg-ゴールデンブレンドセット" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥3,599</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%258A%25A0%25E8%2597%25A4%25E7%258F%2588%25E7%2590%25B2%25E5%25BA%2597%25201kg%2520%25E3%2582%25B4%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2587%25E3%2583%25B3%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -120,11 +119,11 @@ sidebarProducts:
 
 自宅でコーヒーを淹れる習慣の持続性には、「手軽さ」と「経済性」が大きく関わります。グルメコーヒー豆専門 加藤珈琲店のブレンド飲み比べセットは、これらの要素を高いレベルで満たす製品です。
 
-まず、価格と内容量について。このセットは、500g×2種類、合計1kgのコーヒー豆が提供されるため、コストパフォーマンスに優れると考えられます。
+まず、価格と内容量について。このセットは、500g×2種類、合計1kgのコーヒー豆が提供されるため、大容量ならではのコストパフォーマンスが期待できます。
 
-一杯あたり15gの豆を使用した場合、1kgで約66杯分のコーヒーが淹れられる計算になります。これを価格で割ると、1杯あたりのコストは約37.5円です。
+一杯あたり15gの豆を使用した場合、1kgで約66杯分、10g換算なら約100杯分のコーヒーが淹れられる計算になります（最新の販売価格は各ショップで確認できます）。
 
-コンビニコーヒーが100円前後、カフェのドリップコーヒーが300円から500円以上であることを考慮すると、その経済性は明確です。この価格帯でこの品質の豆が提供されることは、日常的に自宅でコーヒーを飲む利用者にとって利点となります。
+日常的にコンビニやカフェで購入する場合と比較しても、1kg単位の大容量豆を自宅で抽出する形式はランニングコストを抑えやすく、毎日コーヒーを飲む人にとって継続しやすい選択肢となります。
 
 次に実用性ですが、このセットは「豆のまま」か「挽き方選択可」を選べる点が利便性の高い点です。もし自宅にコーヒーグラインダーがない場合でも、初めから豆を挽いた状態で届けてもらえるため、すぐにドリップを始められます。
 
@@ -247,7 +246,7 @@ sidebarProducts:
 
 自分だけのコーヒー道を極めたいと願うなら、この加藤珈琲店の飲み比べセットから、その一歩を踏み出してみるのも良い選択肢でしょう。新たなコーヒー体験のきっかけとなることを期待します。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kato-coffee-shachi-blend-2/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">加藤珈琲店 しゃちブレンド2種。豆のまま挽く悦び、違いを楽しむ大人の珈琲時間</a> ／ <a href="/blog/hawaii-kona-extra-fancy-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー豆 ハワイ コナ エクストラファンシー 200g vs ハワイコナコーヒー レガリア 200g 徹底比較</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kato-coffee-shachi-blend-2/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">加藤珈琲店 しゃちブレンド2種。豆のまま挽く悦び、違いを楽しむ大人の珈琲時間</a> ／ <a href="/blog/hawaii-kona-extra-fancy-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー豆 ハワイ コナ エクストラファンシー 200g vs ハワイコナコーヒー レガリア 200g 徹底比較！どっちを選ぶべき？</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>加藤珈琲店 1kg ゴールデンブレンドセット</strong></div>

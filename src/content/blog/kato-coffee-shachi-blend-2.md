@@ -18,7 +18,6 @@ sidebarProducts:
 - title: 加藤珈琲店 しゃちブレンド2種 豆のまま挽く悦び
   url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8A%A0%E8%97%A4%E7%8F%88%E7%90%B2%E5%BA%97%20%E3%81%97%E3%82%83%E3%81%A1%E3%83%96%E3%83%AC%E3%83%B3%E3%83%892%E7%A8%AE%20%E8%B1%86%E3%81%AE%E3%81%BE%E3%81%BE%E6%8C%BD%E3%81%8F%E6%82%A6%E3%81%B3%2F
   imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/f231002-nagoya/cabinet/frp_goods/frp036/24058954.jpg?_ex=600x600
-  price: 2980
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -40,10 +39,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="加藤珈琲店-しゃちブレンド2種-豆のまま挽く悦び" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 0.95rem; font-weight: 700; color: #334155;">価格・在庫は各ショップで確認</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%258A%25A0%25E8%2597%25A4%25E7%258F%2588%25E7%2590%25B2%25E5%25BA%2597%2520%25E3%2581%2597%25E3%2582%2583%25E3%2581%25A1%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%25892%25E7%25A8%25AE%2520%25E8%25B1%2586%25E3%2581%25AE%25E3%2581%25BE%25E3%2581%25BE%25E6%258C%25BD%25E3%2581%258F%25E6%2582%25A6%25E3%2581%25B3" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -282,7 +281,7 @@ sidebarProducts:
 
 自宅でのコーヒーライフを、もっと豊かに、もっと手軽に、そしてもっと美味しくしたい。そのような願いを持つ読者の期待に、加藤珈琲店は応えることが期待される。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kato-coffee-gourmet-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">加藤珈琲店でコーヒーが格段に美味しく！もう豆選びに迷わない本音</a> ／ <a href="/blog/maruyama-coffee-single-origin-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">丸山珈琲 シングルオリジンの選び方ガイド｜産地別の香り特性とおすすめ抽出法</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kato-coffee-gourmet-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">加藤珈琲店で楽しむ本格コーヒー！もう豆選びに迷わない徹底ガイド</a> ／ <a href="/blog/maruyama-coffee-single-origin-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">丸山珈琲 シングルオリジンの選び方ガイド｜産地別の香り特性とおすすめ抽出法</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>加藤珈琲店 しゃちブレンド2種 豆のまま挽く悦び</strong></div>

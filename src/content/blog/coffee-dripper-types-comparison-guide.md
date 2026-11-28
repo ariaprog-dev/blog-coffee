@@ -18,22 +18,18 @@ sidebarProducts:
   - title: 'HARIO V60 透過ドリッパー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pwd71.ve2q5f14.g00pwd71.ve2q6007/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftonya%2F335798%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftonya%2Fi%2F10036175%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tonya/cabinet/photo/2022/335798-1.jpg?_ex=600x600'
-    price: 528
     microCopy: '詳細を見る'
   - title: 'カリタ 陶器製ロト ドリッパー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qmn01.ve2q50dd.g00qmn01.ve2q6ae2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Freceno%2Fka-rt-m%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Freceno%2Fi%2F10015173%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/receno/cabinet/coffeedripper2/ka-rt/img/0000040161020.jpg?_ex=600x600'
-    price: 2200
     microCopy: '詳細を見る'
   - title: 'コレス ゴールドフィルター'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00rrql1.ve2q5d48.g00rrql1.ve2q6465/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaguzaku%2Fcores-c246bk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaguzaku%2Fi%2F10007255%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/kaguzaku/cabinet/01023319k/02707641k/07856574/cores-c246bk_top01k.jpg?_ex=600x600'
-    price: 4400
     microCopy: '詳細を見る'
   - title: 'HARIO ドリップポット ウッドネック (ネル)'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00r8mv1.ve2q52e6.g00r8mv1.ve2q6687/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4977642331730%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F10885473%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000263/4977642331730_1.jpg?_ex=600x600'
-    price: 2600
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -49,10 +45,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="hario-v60-透過ドリッパー" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥528</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DHARIO%2520V60%2520%25E9%2580%258F%25E9%2581%258E%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2591%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -81,7 +77,7 @@ sidebarProducts:
 
 ペーパーフィルターがコーヒーオイル（油分）や微粉を強力に吸着してくれる。そのため、雑味がなく、スッキリとした透明感のある味わいに仕上がる。特に、酸味や果実味のあるスペシャルティコーヒーでは、その繊細なキャラクターがクリアに引き立つのが魅力だ。
 
-手入れの簡単さは、他の追随を許さない。抽出が終わったら、フィルターごとそのままゴミ箱へ捨てるだけ。ドリッパー本体もサッと水洗いすれば事足りる。忙しい朝でもサッと一杯を淹れられる手軽さは、日常使いに最強のドリッパーと言える。
+手入れの簡単さは、トップクラスといえる。抽出が終わったら、フィルターごとそのままゴミ箱へ捨てるだけ。ドリッパー本体もサッと水洗いすれば事足りる。忙しい朝でもサッと一杯を淹れられる手軽さは、日常使いに頼れるドリッパーと言える。
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ペーパードリップ</strong></div>
@@ -151,7 +147,7 @@ V60は、日々のコンディションや豆に合わせて注ぎ方を変え�
 
 抽出技術を磨く楽しさも、V60が与えてくれる大きな魅力の一つはずだ。最初は難しく感じるかもしれないが、何度か試せば自分好みの淹れ方を見つけられるはずだ。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/hario-v60-drip-in-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハリオV60ドリップイン本音レビュー。円すい形スパイラルリブの抽出科学と失敗しない淹れ方</a> ／ <a href="/blog/coffee-server-heatproof-glass-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒーサーバー 耐熱ガラスおすすめ人気ランキング4選を徹底比較！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/hario-v60-drip-in-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハリオV60ドリップイン徹底解説。円すい形スパイラルリブの抽出科学と失敗しない淹れ方</a> ／ <a href="/blog/coffee-server-heatproof-glass-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】コーヒーサーバー 耐熱ガラスおすすめ人気ランキング4選を徹底比較！</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>HARIO V60</strong></div>

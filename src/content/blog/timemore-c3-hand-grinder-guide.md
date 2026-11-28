@@ -12,21 +12,19 @@ tags:
   - 'timemore'
 faq:
   - question: 'タイムモアC3は水洗いできますか？お手入れの方法は？'
-    answer: 'タイムモアC3シリーズは**絶対に水洗いしてはいけません**。内部のベアリング（軸受）や高炭素ステンレス臼刃（SUS420）が錆びる原因になり、回転のスムーズさが失われます。日常のお手入れは付属の専用ブラシとブロアー（エアダスター）で微粉をサッと払うだけで十分です。数ヶ月に一度、底面の調整ダイヤルを緩めて臼刃を分解し、乾いた布やブラシで内部の微粉を取り除くだけで新品同様の切れ味が持続します。'
+    answer: 'タイムモアC3シリーズは**水洗いが厳禁**です。内部のベアリング（軸受）や高炭素ステンレス臼刃（SUS420）が錆びる原因になり、回転のスムーズさが失われます。日常のお手入れは付属の専用ブラシとブロアー（エアダスター）で微粉をサッと払うだけで十分です。数ヶ月に一度、底面の調整ダイヤルを緩めて臼刃を分解し、乾いた布やブラシで内部の微粉を取り除くだけで新品同様の切れ味が持続します。'
   - question: '旧型の「タイムモアC2」や安価なセラミック刃ミルと何が違うのですか？'
     answer: '最大の進化は心臓部の刃です。旧型C2が一般的な五軸刃だったのに対し、C3は上位機種譲りの「S2C660臼刃（Spike to Cut）」を採用しています。豆をすり潰すのではなく、まず鋭利な突起で突き刺し、次に均一に切り刻む二段階粉砕により、雑味やエグ味の原因となる「微粉（極小の粉）」の発生量が劇的に減少しました。また、100均や安価なセラミック刃と比べると、約1/3の軽い力かつ約半分の時間（20gが約25〜30秒）でサクサク挽き終わります。'
   - question: 'ペーパードリップで淹れる場合、何クリックに合わせればいいですか？'
     answer: 'ハリオV60やカリタウェーブなどの標準的なペーパードリップ（中挽き〜中細挽き）であれば、**ダイヤルを一番右（時計回り）に止まるまで締めた「原点（0点）」から反時計回りに「14〜16クリック」**戻した位置が黄金比です。酸味をクリアに出したい浅煎り豆なら13〜14クリック、苦味とコクを引き出したい深煎り豆なら15〜16クリックを目安に微調整することで、誰でもプロのハンドドリップの味を再現できます。'
 sidebarProducts:
-  - title: '【クーポン特典付】正規販売店 TIMEMORE コーヒーグラインダー C3S MLB231BK ブラック （手挽きコーヒーミル ハンドミル コーヒーグラインダー 手動ミル 豆挽き 挽きやすい おすすめ タイムモア 一年保証 正規品 ハンドミル コンパクト 安心の国内対応）【送料無料】'
+  - title: '正規販売店 TIMEMORE コーヒーグラインダー C3S MLB231BK ブラック （手挽きコーヒーミル ハンドミル コーヒーグラインダー 手動ミル 豆挽き 挽きやすい おすすめ タイムモア 一年保証 正規品 ハンドミル コンパクト 安心の国内対応）【送料無料】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00rbhs1.ve2q5f5b.g00rbhs1.ve2q62a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartkitchen%2F10011927%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmartkitchen%2Fi%2F10011928%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/smartkitchen/cabinet/25/s10011927-001.jpg?_ex=600x600'
-    price: 13090
     microCopy: '詳細を見る'
   - title: '正規販売店 TIMEMORE MLB231RE コーヒーグラインダー C3S レッド （タイムモア 手挽きコーヒーミル 一年保証 正規品 粗さ調節可能 手回し式 ハンドミル コンパクト）【送料無料】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00rbhs1.ve2q5f5b.g00rbhs1.ve2q62a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartkitchen%2F10013003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmartkitchen%2Fi%2F10013172%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/smartkitchen/cabinet/29/s10013003-001.jpg?_ex=600x600'
-    price: 13090
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -37,7 +35,7 @@ sidebarProducts:
 
 一般的な安価な手挽きミル（セラミック刃）やプロペラ式電動ミルは、硬いコーヒー豆を刃先ですり潰したり叩き割ったりするため、大きな粒と砂埃のような微粉が混ざり合ってしまいます。その結果、お湯を注いだ瞬間に微粉だけが過抽出を起こし、不快なエグ味をカップに溶け出させてしまうのです。
 
-この問題を劇的に解決し、世界中のコーヒー愛好家から「1万円前後で買える世界最高の手挽きミル」と絶賛されているのが、TIMEMORE（タイムモア）の<strong>「C3 / C3Sシリーズ」</strong>です。
+この問題の対策として、多くのコーヒー愛好家から手挽きミルの定番として高く評価されているのが、TIMEMORE（タイムモア）の<strong>「C3 / C3Sシリーズ」</strong>です。
 
 なぜC3はこれほどまでに粒度が揃うのか？ 旧型C2や他社ミルと何が違うのか？ 抽出器具別の推奨クリック数から日々のメンテナンスまで、失敗しない選び方を徹底解説します。
 
@@ -54,10 +52,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="正規販売店-timemore-コーヒーグラインダー" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥13,090</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25AD%25A3%25E8%25A6%258F%25E8%25B2%25A9%25E5%25A3%25B2%25E5%25BA%2597%2520TIMEMORE%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -74,7 +72,7 @@ sidebarProducts:
 
 ## 1. なぜTIMEMORE C3は失敗知らずなのか？ 特許「S2C660臼刃」の粉砕科学
 
-TIMEMORE C3シリーズが他の追随を許さない最大の秘密は、心臓部に搭載された特許技術<strong>「S2C660臼刃（Spike to Cut）」</strong>にあります。
+TIMEMORE C3シリーズが高い粒度精度を実現している最大の秘密は、心臓部に搭載された特許技術<strong>「S2C660臼刃（Spike to Cut）」</strong>にあります。
 
 材質には、手術用メスや高級包丁にも採用される高硬度・高炭素ステンレス鋼（SUS420）を採用。CNC高精度切削加工によって生み出された刃は、指で触れると吸い付くような鋭利なエッジを持っています。
 
@@ -118,7 +116,7 @@ TIMEMORE C3シリーズが他の追随を許さない最大の秘密は、心臓
 | <strong>20gの挽き時間</strong> | <strong>約25〜30秒（超高速）</strong> | 約30〜40秒 | 約70〜100秒（力が必要） | 約10〜15秒（自動） |
 | <strong>水洗いの可否</strong> | <strong>不可（ブラシ清掃のみ）</strong> | 不可（ブラシ清掃のみ） | <strong>可能（丸洗いOK）</strong> | 不可（ブラシ清掃のみ） |
 | <strong>本体重量</strong> | 約540g（金属削り出し） | 約430g | 約250〜300g（軽量） | 約700g〜1kg |
-| <strong>価格帯の目安</strong> | 約12,000〜13,000円 | 約8,000〜9,000円 | 約6,000〜8,000円 | 約3,000〜5,000円 |
+| <strong>価格帯の目安</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 
 ---
 
@@ -144,14 +142,14 @@ TIMEMORE C3シリーズが他の追随を許さない最大の秘密は、心臓
 
 タイムモアC3の使用において、初心者が注意すべき点を解説する。
 
-1. <strong>絶対に「水洗い」してはいけない</strong>:
+1. <strong>「水洗い」は厳禁（ブラシ清掃のみ）</strong>:
    最も多い失敗が「コーヒーオイルで汚れたから」と水没洗浄してしまうことです。内部のベアリングに水が入ると、数日で内部から赤錆が発生し、回転が重くなって異音が出ます。お手入れは付属の毛足の長いブラシで粉をサッと払うだけで十分です。
 2. <strong>0クリック以下への締め込み禁止</strong>:
    原点（0点）を探す際、工具などを使って無理な力で時計回りに締め込むと、高精度の刃が噛み合って欠けたり破損する危険があります。指の力で「カチッと止まった位置」が0点です。また、7クリック以下での豆挽きは臼刃同士が干渉するため避けてください。
 
 ---
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/porlex-coffee-mill-professional/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【本音レビュー】ポーレックス コーヒーミルIIを徹底検証！使って分かったデメリット＆タイムモアとの違い</a> ／ <a href="/blog/stainless-coffee-mill-ceramic-manual/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ステンレスコーヒーミルは本当に買い？手挽きなのに味が安定する理由を検証！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/porlex-coffee-mill-professional/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ポーレックス コーヒーミルIIの特徴を徹底検証！メリット・注意点＆タイムモアとの違い</a> ／ <a href="/blog/stainless-coffee-mill-ceramic-manual/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ステンレスコーヒーミルは本当に買い？手挽きなのに味が安定する理由を検証！</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>正規販売店 TIMEMORE コーヒーグラインダー</strong></div>
@@ -161,7 +159,7 @@ TIMEMORE C3シリーズが他の追随を許さない最大の秘密は、心臓
 ### よくある質問（Q&A 3問）
 
 <strong>Q1: タイムモアC3は水洗いできますか？お手入れの方法は？</strong>  
-A1: 絶対に水洗いしてはいけません。ベアリングやステンレス刃の錆の原因になります。日常のお手入れは付属の専用ブラシとエアブロアーで粉を払うだけで十分です。数ヶ月に一度分解して乾拭きするだけで長年愛用できます。
+A1: 水洗いは厳禁です。ベアリングやステンレス刃の錆の原因になります。日常のお手入れは付属の専用ブラシとエアブロアーで粉を払うだけで十分です。数ヶ月に一度分解して乾拭きするだけで長年愛用できます。
 
 <strong>Q2: 旧型の「タイムモアC2」や安価なセラミック刃ミルと何が違うのですか？</strong>  
 A2: 心臓部の「S2C660臼刃」が豆を切り刻むため、エグ味の元となる微粉が劇的に減少します。またデュアルベアリングにより、セラミック刃の約半分の時間（20gが約25秒）かつ軽い力でサクサク挽き終わります。

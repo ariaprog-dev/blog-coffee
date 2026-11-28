@@ -19,20 +19,17 @@ faq:
   - question: '父がコーヒーにこだわりがある場合、どのギフトを選べば良いですか？'
     answer: 'コーヒーにこだわりがある人には、今回のランキングで言えば、第1位の「マイセン コーヒー ドリップバッグコーヒーセット（30袋入）」が最も適しています。特に、希少価値の高いブルーマウンテンブレンドが含まれており、その風味のバランスの良さや上質さが評価されるでしょう。また、第2位の「OCEAN ＆ TERRE Speciality Coffee セットC」も、12種類のスペシャルティコーヒーを通して新しい味を試すことができるため、コーヒーの探求心がある人には有効です。'
 sidebarProducts:
-  - title: '【本日限定★ポイント10倍＆20％OFFクーポン】【マイセン公式/日本総代理店】 マイセン コーヒー ドリップバッグコーヒーセット (20袋入)結婚祝い 高級 ブランド コーヒーギフト 父の日 記念品 プレゼント お返し 贈り物'
+  - title: '【マイセン公式/日本総代理店】 マイセン コーヒー ドリップバッグコーヒーセット (20袋入)結婚祝い 高級 ブランド コーヒーギフト 父の日 記念品 プレゼント お返し 贈り物'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t87v1.ve2q5f3b.g00t87v1.ve2q6c76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmeissen%2Fmcof_gift_20dp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmeissen%2Fi%2F10000475%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/meissen/cabinet/meissencoffee/mcof_gift_20dp_1.jpg?_ex=600x600'
-    price: 6156
     microCopy: '詳細を見る'
-  - title: '【本日限定★ポイント10倍＆20％OFFクーポン】【マイセン公式/日本総代理店】 マイセン コーヒー ドリップバッグコーヒーセット(30袋入) 結婚祝い ブランド 高級 コーヒーギフト 父の日 記念品 プレゼント 贈り物'
+  - title: '【マイセン公式/日本総代理店】 マイセン コーヒー ドリップバッグコーヒーセット(30袋入) 結婚祝い ブランド 高級 コーヒーギフト 父の日 記念品 プレゼント 贈り物'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t87v1.ve2q5f3b.g00t87v1.ve2q6c76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmeissen%2Fmcof_gift_30dp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmeissen%2Fi%2F10000420%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/meissen/cabinet/meissencoffee/30dp_new_1.jpg?_ex=600x600'
-    price: 9396
     microCopy: '詳細を見る'
   - title: '熨斗対応 INIC Coffee イニックコーヒー PEANUTS coffee Powder ギフトセット 2本セット コーヒーギフト スヌーピー カフェオレ キャラメル ナッツ 父の日 2026 プレゼント ギフト 花以外 実用的 メッセージカード'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00ta1l1.ve2q5848.g00ta1l1.ve2q61e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturobe%2Fnr-09812%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturobe%2Fi%2F10000507%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/naturobe/cabinet/item/item0003/mnr-0355.jpg?_ex=600x600'
-    price: 5659
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -54,10 +51,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="マイセン-コーヒー-ドリップバッグコーヒーセット" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥6,156</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25BB%25E3%2583%25B3%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%2520%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2597%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -97,14 +94,13 @@ sidebarProducts:
 *   <strong>豊かな内容量:</strong> 30袋入りで、約1ヶ月間、贅沢なコーヒータイムが持続する。
 
 <strong>デメリット:</strong>
-*   <strong>高価な価格帯:</strong> 9,396円という価格は、他のドリップバッグと比較しても高価な部類に入る。
+*   <strong>高価な価格帯:</strong> 名窯ブランドと30袋入りのギフトセットであるため、一般的な日常用ドリップバッグと比較すると高価格帯の部類に入る（最新価格は各ショップで確認）。
 *   <strong>フレーバーの多様性:</strong> 3種類のブレンドに限定されるため、さまざまな産地の味を試したい人には物足りないかもしれない。
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 9,396円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | マイセン磁器 日本総代理店 |
-| レビュー評価 | 4.82 (159件) |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>マイセン コーヒー ドリップバッグコーヒーセット（30袋入）</strong></div>
@@ -137,9 +133,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 3,240円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | natu & robe ナチュアンドローブ |
-| レビュー評価 | 4.57 (87件) |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>OCEAN ＆ TERRE Speciality Coffee</strong></div>
@@ -172,9 +167,8 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 6,156円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | マイセン磁器 日本総代理店 |
-| レビュー評価 | 4.79 (344件) |
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>マイセン コーヒー ドリップバッグコーヒーセット（20袋入）</strong></div>
@@ -210,11 +204,10 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 5,659円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | natu & robe ナチュアンドローブ |
-| レビュー評価 | 4.66 (111件) |
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/mandheling-g1-dark-roast-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">マンデリン G1 深煎りおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用焙煎機 自家焙煎おすすめ人気ランキング2選を徹底比較！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/mandheling-g1-dark-roast-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】マンデリン G1 深煎りおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】家庭用焙煎機 自家焙煎おすすめ人気ランキング2選を徹底比較！</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>INIC Coffee PEANUTS coffee Powder</strong></div>

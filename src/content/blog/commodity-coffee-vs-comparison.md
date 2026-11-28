@@ -22,17 +22,14 @@ sidebarProducts:
   - title: '【送料無料】大容量 コーヒー豆 2kg 業務用 ブラジルNO.2 SC17/18 シティロースト(中深煎り) 500g × 4袋 ＊業務卸 カフェ・喫茶店・レストラン・シングルオリジン・ブレンド原料に最適！＊'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tysw1.ve2q59e0.g00tysw1.ve2q6d49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falphasynodia%2Fcoffee_brazil_no2_500gx4_cr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falphasynodia%2Fi%2F10000092%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alphasynodia/cabinet/07891189/wholesale_coffee/ws_br_no2_sc1718cr.jpg?_ex=600x600'
-    price: 5616
     microCopy: '詳細を見る'
   - title: '【送料無料】大容量 コーヒー豆 2kg 業務用 ブラジルNO.2 SC17/18 ミディアムロースト(浅煎り) 500g × 4袋 ＊業務卸 カフェ・喫茶店・レストラン・シングルオリジン・ブレンド原料に最適！＊'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tysw1.ve2q59e0.g00tysw1.ve2q6d49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falphasynodia%2Fcoffee_brazil_no2_500gx4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falphasynodia%2Fi%2F10000091%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alphasynodia/cabinet/07891189/wholesale_coffee/ws_br_no2_sc1718mr.jpg?_ex=600x600'
-    price: 5616
     microCopy: '詳細を見る'
   - title: '【クリックポスト】生豆　ブラジル　No2　18M　900g｜ アサヒコーヒー　自家焙煎　旭コーヒー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tg8v1.ve2q5671.g00tg8v1.ve2q693e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasahicoffee%2F10000116%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasahicoffee%2Fi%2F10000118%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/asahicoffee/cabinet/spblend/namamame/07102423/imgrc0078144776.jpg?_ex=600x600'
-    price: 3000
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -56,10 +53,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="大容量-コーヒー豆-2kg-業務用-ブラジルno-2" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥5,616</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25A4%25A7%25E5%25AE%25B9%25E9%2587%258F%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25202kg%2520%25E6%25A5%25AD%25E5%258B%2599%25E7%2594%25A8%2520%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25ABNO%25202" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -94,9 +91,8 @@ sidebarProducts:
 
 | 項目         | 詳細                                                   |
 | :----------- | :----------------------------------------------------- |
-| 価格         | <strong>6,264円</strong>                                            |
+| 価格         | 最新価格は各ショップで確認 |
 | 販売ショップ | 旭珈琲 楽天市場店                                      |
-| レビュー評価 | 4.33 (3件)                                             |
 | 内容         | 生豆 300g × 5銘柄 (計1.5kg) ※銘柄は在庫状況で変動する |
 | 特徴         | 自家焙煎用、飲み比べ、多様な産地を体験                  |
 
@@ -115,15 +111,14 @@ sidebarProducts:
 
 | 項目         | 詳細                                                                 |
 | :----------- | :------------------------------------------------------------------- |
-| 価格         | <strong>5,616円</strong>                                                          |
+| 価格         | 最新価格は各ショップで確認 |
 | 販売ショップ | ヴィディヤコーヒーロースターズ                                       |
-| レビュー評価 | 4.31 (16件)                                                          |
 | 内容         | 焙煎豆 500g × 4袋 (計2kg)                                            |
 | 生豆生産国   | ブラジル                                                             |
 | 焙煎度合い   | シティロースト (中深煎り)                                            |
 | 特徴         | 大容量、業務用にも、安定した品質、まろやかな風味                     |
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/green-coffee-beans-roast-1kg-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性</a> ／ <a href="/blog/hawaii-kona-extra-fancy-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー豆 ハワイ コナ エクストラファンシー 200g vs ハワイコナコーヒー レガリア 200g 徹底比較</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/green-coffee-beans-roast-1kg-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性</a> ／ <a href="/blog/hawaii-kona-extra-fancy-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー豆 ハワイ コナ エクストラファンシー 200g vs ハワイコナコーヒー レガリア 200g 徹底比較！どっちを選ぶべき？</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ヴィディヤコーヒーロースターズ 大容量ブラジルNO.2</strong></div>
@@ -158,22 +153,22 @@ sidebarProducts:
 
 ブラジルNo.2は、そのまろやかさと<strong>ビターチョコレートのようなフレーバー</strong>が特徴で、低酸味かつコクがあるため、多くの人にとって飲みやすい安定した味わいを提供してくれる。この安定感は、ブレンドのベースとしても非常に優秀だ。
 
-## 「内容量とコスパ」のリアルな計算
+## 「内容量とコスパ」の見極め方
 
-コモディティコーヒーを選ぶ上で、コストパフォーマンスは非常に重要な要素だ。1杯あたりの単価を計算し、具体的な消費イメージを掴んでみよう。
+コモディティコーヒーを選ぶ上で、コストパフォーマンスは非常に重要な要素だ。内容量と形態の違いから、1杯あたりのコスパ傾向を整理してみよう。
 
-### 100gあたりの単価と1杯あたりのコスト
+### グラム単価と消費イメージの違い
 
-| 商品名                                  | 総量 (Kg) | 価格 (円) | 100gあたりの価格 (円) | 1杯あたりの価格 (円) (※10g/杯計算) |
-| :-------------------------------------- | :-------- | :-------- | :-------------------- | :---------------------------------- |
-| アサヒコーヒー 生豆セット               | 1.5       | 6,264     | <strong>417.6</strong>             | 約41.8 (焙煎後の目減り考慮なし)      |
-| ヴィディヤコーヒー 大容量ブラジルNO.2 | 2.0       | 5,616     | <strong>280.8</strong>             | 約28.1                              |
+| 商品名 | 総量 (Kg) | 形態 | 容量と単価の傾向（価格は各ショップで確認） |
+| :--- | :--- | :--- | :--- |
+| アサヒコーヒー 生豆セット | 1.5 | 生豆 | 少量多銘柄（焙煎後の目減りあり） |
+| ヴィディヤコーヒー 大容量ブラジルNO.2 | 2.0 | 焙煎済み | <strong>大容量パックで1杯単価を抑えやすい</strong> |
 
-上記の比較を見ると、ヴィディヤコーヒーのブラジルNo.2の方が、圧倒的に100gあたり、そして1杯あたりのコストが低いことが分かる。これは、生豆と焙煎豆という形態の違いに加え、<strong>「業務用」を謳う大容量パックのスケールメリット</strong>が大きく影響している。
+上記の比較を見ると、ヴィディヤコーヒーのブラジルNo.2の方が大容量かつ焙煎済みであるため、1杯あたりのコストを抑えやすい傾向が分かる。これは、生豆と焙煎豆という形態の違いに加え、<strong>「業務用」を謳う大容量パックのスケールメリット</strong>が大きく影響している。
 
 生豆は焙煎時に約15〜20%の水分が失われ、重量が減少する。そのため、アサヒコーヒーの生豆1.5kgから得られる焙煎豆は実質1.2〜1.27kg程度になる。
 
-これを考慮すると、1杯あたりのコストはさらに高くなるが、それでも<strong>自分で焙煎する手間賃や体験価値</strong>を考えれば、十分納得できる価格帯だ。
+これを考慮すると、焙煎後の重量ベースでは割高になりやすいが、それでも<strong>自分で焙煎する体験価値や鮮度管理の自由度</strong>を重視する人にとっては魅力がある構成だ。
 
 ### 消費ペースと鮮度維持の工夫
 
@@ -211,9 +206,7 @@ sidebarProducts:
 | :--------------- | :---------------------------------------- | :------------------------------------ |
 | <strong>豆の形態</strong>     | 生豆                                      | 焙煎済み (中深煎り)                   |
 | <strong>内容量</strong>       | 1.5kg (300g×5銘柄)                       | 2.0kg (500g×4袋)                       |
-| <strong>価格</strong>         | 6,264円                                   | 5,616円                               |
-| <strong>100gあたり</strong>   | 約418円                                   | <strong>約281円</strong>                           |
-| <strong>1杯あたり</strong>    | 約42円 (焙煎目減り考慮せず)               | <strong>約28円</strong>                            |
+| <strong>価格・単価感</strong> | 最新価格は各ショップで確認（多銘柄お試し向け） | 最新価格は各ショップで確認（<strong>大容量で1杯コストを抑えやすい</strong>） |
 | <strong>体験</strong>         | 自家焙煎の探求、豆ごとの味の違いを発見    | プロの味を安定して手軽に楽しむ        |
 | <strong>風味の多様性</strong> | 5銘柄の飲み比べが可能                     | ブラジルNo.2の単一フレーバー          |
 | <strong>鮮度</strong>         | 飲む直前焙煎で常にフレッシュを保てる      | 開封後の鮮度維持に工夫が必要          |

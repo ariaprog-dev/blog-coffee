@@ -18,17 +18,14 @@ sidebarProducts:
   - title: 'コーヒー豆 モカ ゲイシャ G1 ナチュラル Qグレード フルーティー 浅煎り 華やか Qグレード 高級 希少 DripTrip 送料無料 自家焙煎 受注焙煎 焙煎度が選べる 珈琲豆 豆 粉 大容量 業務用 生豆 ドリップバッグコーヒー ドリップコーヒー 水出しコーヒー #409'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tsao1.ve2q59ec.g00tsao1.ve2q65f8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-409-r400g%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaisen-coffee%2Fi%2F10001863%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/daisen-coffee/cabinet/items/09268149/11585518/409-00.jpg?_ex=600x600'
-    price: 1000
     microCopy: '詳細を見る'
   - title: 'ドリップバッグ 12g×6杯分 送料無料 エチオピア ゲイシャ・モカ ゲシャビレッジ農園 【個包装】 （自家焙煎） 中煎り ゲイシャ ドリップパック ドリップコーヒー コーヒー豆 珈琲豆 珈琲 人気 ギフト プレゼント メール便 楽天 銀河コーヒー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u3kv1.ve2q50c4.g00u3kv1.ve2q65ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgingacoffee%2Fcoffee-gcd051c-6b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgingacoffee%2Fi%2F10000067%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gingacoffee/cabinet/shouhin/drip001/gcd051c-m-06b.jpg?_ex=600x600'
-    price: 2980
     microCopy: '詳細を見る'
   - title: 'コーヒー豆 粉 送料無料 エチオピア ゲイシャ・モカ ゲシャビレッジ農園 150g 【焙煎したて直送】 中煎り ゲイシャ 珈琲豆 珈琲 豆のまま 中挽き 挽きたて 人気 おしゃれ 香り アロマ コク おすすめ メール便 楽天 銀河コーヒー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u3kv1.ve2q50c4.g00u3kv1.ve2q65ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgingacoffee%2Fcoffee-gcb013a-100g%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgingacoffee%2Fi%2F10000011%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gingacoffee/cabinet/shouhin/roast001/gcb013a-m-150g.jpg?_ex=600x600'
-    price: 2880
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="コーヒー豆-モカ-ゲイシャ-g1-ナチュラル-qグレード" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥1,000</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%2520%25E3%2583%25A2%25E3%2582%25AB%2520%25E3%2582%25B2%25E3%2582%25A4%25E3%2582%25B7%25E3%2583%25A3%2520G1%2520%25E3%2583%258A%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25A9%25E3%2583%25AB%2520Q%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%2589" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -87,7 +84,6 @@ sidebarProducts:
 | 価格（400g） | 最新の販売価格は商品カードおよび公式ショップでご確認ください |
 | 100gあたりの価格 | 最新の販売価格は商品カードおよび公式ショップでご確認ください |
 | 販売ショップ | コーヒー&パン専門店DripTrip |
-| レビュー評価 | 4.66 (167件) |
 
 日々のコーヒータイムにゲイシャの魅力を気軽に体験したい場合に、このG3ナチュラルは検討に適した製品です。
 
@@ -111,7 +107,6 @@ sidebarProducts:
 | 価格（200g） | 最新の販売価格は商品カードおよび公式ショップでご確認ください |
 | 100gあたりの価格 | 最新の販売価格は商品カードおよび公式ショップでご確認ください |
 | 販売ショップ | コーヒー&パン専門店DripTrip |
-| レビュー評価 | 4.88 (8件) |
 
 週末の朝や、大切な来客時など、特別な一杯を提供したい場合に、このG1ナチュラル Qグレードは検討に適した製品です。
 
@@ -152,7 +147,7 @@ G1は一口ごとに異なる風味の表情が感じられ、香りの余韻も
 | 農園名 | ゲレナ農園 | ゴビ・ゲイシャ・コーヒー農園 |
 | 標高 | 1,350〜1,600m | 1,400〜1,700m |
 | 主要な風味 | フローラル、甘酸っぱい香り、柑橘系の後味 | ベルガモット、ハチミツ、柑橘、トロピカルフルーツ、ジューシーな甘さ |
-| レビュー評価 | 4.66 (167件) | 4.88 (8件) |
+| レビュー評価 | 各ショップで確認 | 各ショップで確認 |
 
 ## どんな人に適している？選び方のポイント
 

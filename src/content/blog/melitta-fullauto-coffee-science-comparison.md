@@ -4,7 +4,7 @@ description: 'メリタ全自動コーヒーメーカー「アロマフレッシ
 pubDate: '2026-09-22'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/homeshop/cabinet/kadenb28/s5406-mel-9123_1.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'grinder'
+mediaType: 'machine'
 tags:
   - 'angle:comparison'
 faq:
@@ -18,7 +18,6 @@ sidebarProducts:
   - title: 'メリタ ミル付き AFT1022-1B アロマフレッシュ 全自動 コーヒーメーカー'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pssb1.ve2q5288.g00pssb1.ve2q60f7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhomeshop%2Fs5406-mel-9123%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhomeshop%2Fi%2F10340320%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/homeshop/cabinet/kadenb28/s5406-mel-9123_1.jpg?_ex=600x600'
-    price: 34800
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -40,10 +39,10 @@ Melitta 全自動コーヒーメーカーは、豆の挽きから抽出、保温
 
 <div class="live-price-box" data-product-key="メリタ-ミル付き-aft1022-1b-アロマフレッシュ" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥34,800</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%25A1%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%259F%25E3%2583%25AB%25E4%25BB%2598%25E3%2581%258D%2520AFT1022-1B%2520%25E3%2582%25A2%25E3%2583%25AD%25E3%2583%259E%25E3%2583%2595%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -58,7 +57,7 @@ Melitta 全自動コーヒーメーカーは、豆の挽きから抽出、保温
 <div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
 </div>
 
-## なぜ毎朝、安定して「僕好みの味」が楽しめるのか？メリタの設計思想を深掘り
+## なぜ毎朝、安定して「理想の味」が楽しめるのか？メリタの設計思想を深掘り
 
 自宅で安定した味を再現するのは難しい。その最大の要因は抽出のバラつきにある。Melitta 全自動コーヒーメーカーが「いつもの味」を高い精度で提供できるのは、メリタ独自の抽出設計思想が貫かれているからだ。
 
@@ -72,7 +71,7 @@ Melitta 全自動コーヒーメーカーは、豆の挽きから抽出、保温
 
 抽出温度もコーヒーに適した約90℃前後で安定供給されるため、誰でも最適な条件でコーヒーを淹れられるのだ。
 
-## 忙しい朝の救世主？手軽さと驚きのコスパ
+## 忙しい朝を支える設計：手軽さとコスパの考え方
 
 Melitta 全自動コーヒーメーカーの導入により、朝のルーティンに変化が生じる。その手軽さが主な利点である。
 
@@ -88,7 +87,7 @@ Melitta 全自動コーヒーメーカーの導入により、朝のルーティ
 
 つまり、1杯あたり約100円で挽きたての本格的なコーヒーが自宅で楽しめるのだ。これはコンビニコーヒーと比べても同等かそれ以下の費用で、喫茶店で飲むことを考えれば半額以下。
 
-初期投資の約29,800円は決して安くないが、長期的に見れば日々のコーヒー代を大幅に節約できる。
+全自動ミル付きモデル相応の初期投資は必要だが（最新の販売価格は各ショップで確認）、長期的に見れば日々のコーヒー代をコントロールしやすい。
 
 ## 注意点と、使いこなすための工夫
 
@@ -112,7 +111,7 @@ Melitta 全自動コーヒーメーカーは利便性の高い製品だが、使
 
 同価格帯の全自動コーヒーメーカーには、様々なモデルが存在する。特に、ミル部分にコニカル刃を採用し、より多くの挽き目調整段階を持つ製品もある。
 
-コニカル刃は均一な粒度を得やすい一方で、構造上、高速回転時に摩擦熱が発生しやすく、豆の風味が飛んでしまうリスクも指摘されることがある。Melittaはフラットカッターに近い方式を採用しており、摩擦熱の影響を抑えつつ、メリタ式の抽出に適した安定した粒度を確保していると感じる。
+コニカル刃は均一な粒度を得やすい一方で、構造上、高速回転時に摩擦熱が発生しやすく、豆の風味が飛んでしまうリスクも指摘されることがある。Melittaはフラットカッターに近い方式を採用しており、摩擦熱の影響を抑えつつ、メリタ式の抽出に適した安定した粒度を確保しやすい設計となっている。
 
 これは、味の安定性を重視するメリタの設計思想の表れだろう。
 
@@ -124,15 +123,15 @@ Melitta 全自動コーヒーメーカーのドリッパー部分はプラスチ
 
 全自動で一貫した品質を目指す上で、この素材選択は非常に合理的だ。
 
-また、最大容量1.25L（2〜10杯分）というのも、家庭用としては十分すぎるスペックだ。家族で飲む場合や、来客時にも一度に大量のコーヒーを用意できるのは大きなメリットだ。
+また、最大容量1.4L（2〜10杯分）というのも、家庭用としては十分すぎるスペックだ。家族で飲む場合や、来客時にも一度に大量のコーヒーを用意できるのは大きなメリットだ。
 
 ステンレス製真空二重構造のポットは、一般的なガラスポットに比べて保温性に優れ、かつ保温プレートによる煮詰まりを防げるため、淹れたての風味を長時間保てる。割れる心配も少なく、日常使いでの安心感は高い。
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 29,800円 |
+| 価格 | 最新価格は各ショップで確認 |
 | メーカー | Melitta (メリタ) |
-| 型番/仕様 | AFT1021-1B、最大容量1.25L (2〜10杯分)、ステンレス製真空二重構造ポット、ミル3段階調整 |
+| 型番/仕様 | AFT1022-1B、最大容量1.4L (2〜10杯分)、ステンレス製真空二重構造ポット、ミル3段階調整 |
 | 主な特徴 | 豆挽きから抽出まで全自動、保温性の高いステンレスポット、挽き目調節機能、タイマー機能付き |
 
 ## 毎日の一杯を「最高の体験」に変えるために
@@ -141,7 +140,7 @@ Melitta 全自動コーヒーメーカーは、自宅でのコーヒー体験に
 
 忙しい朝でも挽きたての香りを楽しみたい人、何度も手ドリップに失敗して安定した味に諦めかけていた人、そして何より、毎日飲むコーヒーを特別な一杯にしたいと考える人に、この全自動コーヒーメーカーはきっと寄り添ってくれるはずだ。これは、単なる家電製品ではなく、日々の生活を豊かに彩るパートナーとなるはずだ。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/milk-pitcher-stainless-latte-art-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自宅ラテアートが劇的に変わる？ミルクピッチャーの素材と形状に隠された泡立ちの科学</a> ／ <a href="/blog/soto-portable-coffee-maker/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">SOTO ポータブルコーヒーメーカーはこんな人におすすめ！「味のブレ」解決なるか？</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/milk-pitcher-stainless-latte-art-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自宅ラテアートが劇的に変わる？ミルクピッチャーの素材と形状に隠された泡立ちの科学</a> ／ <a href="/blog/soto-portable-coffee-maker/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">SOTO ポータブルコーヒーメーカーの特徴と選び方！「味のブレ」解決なるか？</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>メリタ ミル付き AFT1022-1B アロマフレッシュ</strong></div>

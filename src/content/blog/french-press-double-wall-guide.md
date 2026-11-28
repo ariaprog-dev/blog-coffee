@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '【正規品】 BODUM ボダム BODUM COLUMBIA フレンチプレスコーヒーメーカー ダブルウォール 0.35L 1303-16'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pwn71.ve2q5f75.g00pwn71.ve2q678c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhrc%2F0727015322506%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhrc%2Fi%2F10136888%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hrc/cabinet/tkg11/0727015322506_1.jpg?_ex=600x600'
-    price: 8360
     microCopy: '詳細を見る'
   - title: 'コーヒーメーカー フレンチプレス カフェティエール ステンレス製 ダブルウォール'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00uqir1.ve2q5035.g00uqir1.ve2q67b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsaisonlife%2Fpp210022371449060%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsaisonlife%2Fi%2F10002306%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/saisonlife/cabinet/pp21008831/p210022371449_1.jpg?_ex=600x600'
-    price: 3580
     microCopy: '詳細を見る'
   - title: '【ステンレス製フレンチプレス 350ml】ダブルウォール構造 コーヒーメーカー 紅茶抽出器具 保温ポット エスプレッソ対応 耐熱構造 ギフト プレゼント おしゃれ ステンレスコーヒープレス シルバー U字型注ぎ口 家庭用 簡単分解＆清掃 高耐久性'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tpd21.ve2q5a53.g00tpd21.ve2q62d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fxandw%2Fchy1126%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fxandw%2Fi%2F10004382%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/xandw/cabinet/chy/chy1126-1.jpg?_ex=600x600'
-    price: 4743
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="bodum-ボダム-bodum-columbia" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥8,360</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DBODUM%2520%25E3%2583%259C%25E3%2583%2580%25E3%2583%25A0%2520BODUM%2520COLUMBIA" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -128,13 +125,13 @@ sidebarProducts:
 
 ## フレンチプレス ダブルウォール おすすめ3選
 
-フレンチプレスのダブルウォールタイプは、各社から様々な製品がリリースされている。ここでは、使用経験や情報収集に基づき、特に評価の高い製品を厳選して紹介する。
+フレンチプレスのダブルウォールタイプは、各社から様々な製品がリリースされている。ここでは、材質や構造、使い勝手の違いを比較しつつ代表的な製品を紹介する。
 
 #### 迷ったらコレ！信頼と実績の老舗「ボダム COLUMBIA」
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 9,350円（500mlモデル） |
+| 価格 | 最新価格は各ショップで確認 |
 | 容量 | 350ml、500ml、1000ml |
 | サイズ（500ml） | 奥行き 9.8cm・幅 17.2cm・高さ 14.0cm |
 | 素材 | ステンレス鋼、ポリアセタール、ポリプロピレン、シリコンゴム |
@@ -155,12 +152,12 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 3,580円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 容量 | 参考商品データには明記なし（写真から複数杯分を抽出可能なサイズと推測される） |
 | 素材 | 18/8ステンレス |
 | 機能 | 断熱二重構造、精密フィルター |
 
-ボダムはちょっと予算オーバー、でもダブルウォールの保温性は欲しいという人には、SAISONのステンレス製フレンチプレスも検討に値する。3,580円という手頃な価格ながら、高品質な18/8ステンレス製で、断熱二重構造による保温性も確保されている。
+ボダムはやや予算をオーバーしやすいがダブルウォールの保温性は確保したいという人には、SAISONのステンレス製フレンチプレスも検討に値する。手頃な価格帯でありながら（最新の販売価格は各ショップで確認）、高品質な18/8ステンレス製で、断熱二重構造による保温性も確保されている。
 
 公式サイトの説明によれば、ガラス製や単壁構造より保温時間が60分長いと謳われている。
 
@@ -175,7 +172,7 @@ sidebarProducts:
 
 | 項目 | 詳細 |
 | :--- | :--- |
-| 価格 | 4,743円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 容量 | 350ml |
 | サイズ | 直径：8cm、高さ：16.5cm |
 | 素材 | ステンレス鋼 |

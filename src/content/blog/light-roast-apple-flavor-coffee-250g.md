@@ -1,5 +1,5 @@
 ---
-title: 浅煎り「アメリカンブレンド」で失敗しない！お湯の温度で味が変わる本音レビュー
+title: 浅煎り「アメリカンブレンド」で失敗しない！お湯の温度と抽出のポイント解説
 description: 浅煎りコーヒー抽出の失敗を解決！お湯の温度で味が変わる「浅煎り で失敗しない」豆を徹底解説。適切な温度で、アップル香る透明感ある酸味と甘さを両立。の価値を検証。
 pubDate: '2026-07-26'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f072036-koriyama/cabinet/d_202610/59021250_01_web_s.jpg?_ex=600x600
@@ -18,7 +18,6 @@ sidebarProducts:
 - title: アメリカンブレンド
   url: https://hb.afl.rakuten.co.jp/hgc/g00tgzw1.ve2q58d0.g00tgzw1.ve2q614d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff072036-koriyama%2F59021250%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff072036-koriyama%2Fi%2F10001038%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
   imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/f072036-koriyama/cabinet/d_202610/59021250_01_web_s.jpg?_ex=600x600
-  price: 2980
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -40,10 +39,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="アメリカンブレンド" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 0.95rem; font-weight: 700; color: #334155;">価格・在庫は各ショップで確認</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A2%25E3%2583%25A1%25E3%2583%25AA%25E3%2582%25AB%25E3%2583%25B3%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -198,7 +197,7 @@ sidebarProducts:
 
 自宅でスペシャルティコーヒーの魅力を最大限に引き出し、浅煎り豆のポテンシャルを解放したい場合、この「お湯の温度で味が変わる」という特性は、自宅でのコーヒー抽出の品質向上に貢献するでしょう。これにより、毎日のコーヒータイムが、より深い探求の時間となる可能性を秘めています。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/tanzania-aa-light-roast-coffee-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">浅煎りタンザニアAA、正直レビュー！お湯の温度で香りが全然違う？</a> ／ <a href="/blog/coffee-beans-light-roast-sampler/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【浅煎りコーヒー福袋】エチオピア、キリマンジャロ…飲み比べで好みの味を見つける！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/tanzania-aa-light-roast-coffee-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">浅煎りタンザニアAA徹底解説！お湯の温度で香りはどう変わる？</a> ／ <a href="/blog/coffee-beans-light-roast-sampler/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【浅煎りコーヒー福袋】エチオピア、キリマンジャロ…飲み比べで好みの味を見つける！</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>アメリカンブレンド</strong></div>

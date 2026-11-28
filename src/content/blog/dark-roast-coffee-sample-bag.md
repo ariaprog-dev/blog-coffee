@@ -18,7 +18,6 @@ sidebarProducts:
   - title: '澤井珈琲 焙煎したて コーヒー豆 1.2kg 福袋 飲み比べセット'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00powb1.ve2q5783.g00powb1.ve2q6ef7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2F3daiwinterset%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005354%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/thum/new1t/autumn3set_t.jpg?_ex=600x600'
-    price: 4480
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -42,10 +41,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="澤井珈琲-焙煎したて-コーヒー豆-1-2kg" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥4,480</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25BE%25A4%25E4%25BA%2595%25E7%258F%2588%25E7%2590%25B2%2520%25E7%2584%2599%25E7%2585%258E%25E3%2581%2597%25E3%2581%259F%25E3%2581%25A6%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25201%25202kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -78,7 +77,7 @@ sidebarProducts:
 
 そしてコロンビアは、寒暖差の激しい高標高地で育つため糖度が高く、深煎りにしても焦げ臭にならず、黒蜜やドライフルーツのような甘やかなコクがしっかりと持続します。
 
-## お試しアソートだからこそ見つかる「自分史上最高の一杯」
+## お試しアソートだからこそ見つかる「自分好みの一杯」
 
 コーヒー豆をいきなり1kg単位で購入してしまうと、万が一自分の口に合わなかったときに飲み切るのが大変です。
 
@@ -103,7 +102,7 @@ A3: ボディの軽い方から重い方へと順にテイスティングする�
 
 同じ深煎りでも、ブラジルの香ばしいキレ、マンデリンの濃厚でエキゾチックな余韻、コロンビアの甘やかなボディと、産地によって味わいの個性は驚くほど異なります。少量ずつ新鮮な状態で飲み比べられるお試し福袋なら、時間帯や気分にぴったりの「自分だけの定番豆」を失敗なく見つけられます。ぜひ産地の違いを味わいながら、理想の一杯に出会ってみてください。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/mandheling-g1-dark-roast-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">マンデリン G1 深煎りおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/brown-gold-dark-roast-coffee-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【深煎りの苦味を極上の甘みに変える】ブラウンゴールド深煎り豆の低温抽出科学！82℃ドリップで雑味を消す技術</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/mandheling-g1-dark-roast-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】マンデリン G1 深煎りおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/brown-gold-dark-roast-coffee-beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【深煎りの苦味を極上の甘みに変える】ブラウンゴールド深煎り豆の低温抽出科学！82℃ドリップで雑味を消す技術</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>澤井珈琲 焙煎したて コーヒー豆 1 2kg</strong></div>

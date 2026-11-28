@@ -4,7 +4,7 @@ description: '家庭用焙煎機 自家焙煎の選び方・おすすめ比較�
 pubDate: '2026-09-15'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/sandboxsmart/cabinet/listing/r2/listing_01.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'beans'
+mediaType: 'machine'
 tags:
   - 'angle:ranking'
 faq:
@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '正規品 送料無料 コーヒー焙煎機 SANDBOX SMART R2 コーヒーロースター R2 珈琲焙煎機 コーヒー豆 焙煎器 生豆 コーヒー 自家焙煎 家庭用焙煎機'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00ujmt1.ve2q5d99.g00ujmt1.ve2q6b70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsandboxsmart%2Fr2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsandboxsmart%2Fi%2F10000000%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/sandboxsmart/cabinet/listing/r2/listing_01.jpg?_ex=600x600'
-    price: 337000
     microCopy: '詳細を見る'
-  - title: '【家電の日SALE20%OFFクーポン配布】家庭用コーヒー焙煎機 THE ROASTER 自宅で簡単ロースト・自家焙煎入門モデル ボルテックス熱風式 ウィーロースト 挽きたて コーヒー 珈琲 生豆 コーヒーロースター コーヒー焙煎機'
+  - title: '家庭用コーヒー焙煎機 THE ROASTER 自宅で簡単ロースト・自家焙煎入門モデル ボルテックス熱風式 ウィーロースト 挽きたて コーヒー 珈琲 生豆 コーヒーロースター コーヒー焙煎機'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u2tg1.ve2q5221.g00u2tg1.ve2q6010/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsunagu-marche%2Fweroas-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsunagu-marche%2Fi%2F10000165%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tsunagu-marche/cabinet/rakuup/rakuup1/r1706_0914_0003.jpg?_ex=600x600'
-    price: 24800
     microCopy: '詳細を見る'
   - title: '【中古】【未使用】コーヒー焙煎機 SANDBOX SMART R2 コーヒーロースター R2 珈琲焙煎機 コーヒー豆 焙煎器 生豆 コーヒー 自家焙煎 家庭用焙煎機'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00tywq1.ve2q50f4.g00tywq1.ve2q643b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajimura4861%2Fsb0b49jvgyz%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajimura4861%2Fi%2F12823328%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ajimura4861/cabinet/20220401-1/b0b49jvgyz.jpg?_ex=600x600'
-    price: 808560
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -44,10 +41,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="正規品-コーヒー焙煎機-sandbox-smart-r2" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥337,000</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25AD%25A3%25E8%25A6%258F%25E5%2593%2581%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E6%25A9%259F%2520SANDBOX%2520SMART%2520R2" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -115,7 +112,7 @@ sidebarProducts:
 
 Lite版は上位モデルから一部機能をシンプル化し、メーカー1年保証やサンプル生豆を省くことで価格を抑えています。そのため、保証は初期不良のみの対応となる点には注意が必要です。しかし、この価格帯で自家焙煎の世界への扉を開けると考えれば、検討に適した選択肢です。コンパクトなデザインは、キッチンの限られたスペースにも設置しやすいでしょう。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由</a> ／ <a href="/blog/fathers-day-coffee-gift-set-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">父の日 コーヒー ギフト セットおすすめ人気ランキング4選を徹底比較！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由</a> ／ <a href="/blog/fathers-day-coffee-gift-set-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】父の日 コーヒー ギフト セットおすすめ人気ランキング4選を徹底比較！</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>家庭用コーヒー焙煎機 THE ROASTER</strong></div>

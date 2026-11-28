@@ -4,7 +4,7 @@ description: '自宅で安定した美味しいアイスコーヒーを淹れる
 pubDate: '2026-09-17'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/komi-coffee/cabinet/03480701/10000296-top.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'grinder'
+mediaType: 'beans'
 tags:
   - 'angle:comparison'
 faq:
@@ -18,17 +18,14 @@ sidebarProducts:
   - title: '敬老の日【選べる2テイスト】コーヒー ギフト アイスコーヒー 500ml 2本 1L 無糖 瓶詰 リキッド アイスコーヒーギフト ラッピング 珈琲 ギフト コーヒーギフト 高級 香福屋 夏ギフト 残暑見舞い おしゃれ ご挨拶 内祝い 出産祝い 誕生日 感謝'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qpk51.ve2q5d69.g00qpk51.ve2q6723/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkomi-coffee%2F10000296%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkomi-coffee%2Fi%2F10000296%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/komi-coffee/cabinet/03480701/10000296-top.jpg?_ex=600x600'
-    price: 4536
     microCopy: '詳細を見る'
   - title: 'プレミアム 高級 コーヒーギフト ｜高級 アイスコーヒー カフェオレベース 羊羹 ドリップバッグ ｜ 送料無料 プレゼント 飲み物 のし 熨斗 コーヒー 珈琲 珈琲ギフト 無添加 ブラック 無糖 微糖 希釈 ドリップコーヒー 贈答 スイーツ セット おしゃれ 人気 お祝い 御礼'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t3561.ve2q56bf.g00t3561.ve2q6108/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frokumei-coffee%2Frcgf-rg-016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frokumei-coffee%2Fi%2F10000020%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rokumei-coffee/cabinet/item01/imgrc0081499155.jpg?_ex=600x600'
-    price: 10270
     microCopy: '詳細を見る'
   - title: 'アイスコーヒー 敬老の日 コーヒーギフト 高級 アイスコーヒー 無糖 3本｜ロクメイコーヒー 焙煎日本一 スペシャルティコーヒー ギフトセット｜送料無料 のし 名入れ プレゼント｜お誕生日 お祝い コーヒー好き おしゃれ おすすめ ｜お返し 香典返し 飲み物 贈り物'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t3561.ve2q56bf.g00t3561.ve2q6108/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frokumei-coffee%2Frcgf-rg-009%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frokumei-coffee%2Fi%2F10000013%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rokumei-coffee/cabinet/08418234/rcgf-rg-009/rcgf-rg-009_n.jpg?_ex=600x600'
-    price: 4990
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -50,10 +47,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="敬老の日-コーヒー-ギフト-アイスコーヒー-500ml" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥4,536</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%2595%25AC%25E8%2580%2581%25E3%2581%25AE%25E6%2597%25A5%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%2520%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%2520500ml" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -94,15 +91,11 @@ sidebarProducts:
 
 コーヒー器具の準備や、使用後のドリッパーやサーバー、ミルなどの洗浄も一切不要。グラスを洗うだけで済むのは、日々の手間を考えれば本当にありがたい。
 
-コストパフォーマンスも気になる点だ。このセットは500mlボトルが2本で4,536円。
+コストパフォーマンスの面では、500mlボトルが2本（計1,000ml）のギフト向け高級リキッドセットであるため（最新の販売価格は各ショップで確認）、1杯（約150ml目安）あたりで換算すると専門店やカフェでスペシャルティのアイスコーヒーを注文する場合に近い位置づけとなる。しかも、自宅で好きなタイミングでゆっくりと楽しめるのが強みだ。
 
-仮に1杯を氷を含めて150mlと考えると、1本で約3杯分、2本で約6〜7杯分となる。つまり、1杯あたりの価格は約650〜750円ほどになる計算だ。
+「コーヒー豆1.6倍」という濃厚さを考えれば、牛乳で割ってアイスカフェオレにするのも良い。そうすれば、1本でさらに多くの量を賄えるため、一杯あたりの実質コストも抑えやすい。
 
-これは決して安価ではないが、カフェのスペシャルティコーヒーをテイクアウトするのと同程度、あるいはそれよりも手頃な価格帯だ。しかも、自宅でゆっくりと楽しめる。
-
-「コーヒー豆1.6倍」という濃厚さを考えれば、牛乳で割ってアイスカフェオレにするのも良い。そうすれば、1本でさらに多くの量を賄えるため、一杯あたりのコストはさらに下がるはずだ。
-
-自分でスペシャルティコーヒー豆を買い、ハンドドリップで淹れる場合の1杯約100〜200円というコストと比較すると割高だが、その差額は「プロの抽出技術」と「圧倒的な手軽さ」への対価だと考えれば納得がいく。
+自分で豆を買ってハンドドリップする場合に比べれば材料費は高くなるが、その差額は「プロの抽出技術」と「圧倒的な手軽さ」への対価と捉えやすい。
 
 ## 自分で淹れる楽しさとの違い：リキッドコーヒーを選ぶ際の正直な視点
 
@@ -134,13 +127,12 @@ sidebarProducts:
 
 販売ショップである香福屋は「日本中心部にある岐阜の小さなコーヒー豆通販屋さん」でありながら、「おうちの珈琲が一番の心地よいカフェになるよう応援」という理念を持っている。その信念が、ギフトとしても自宅用としても、満足度の高い商品を生み出しているのだ。
 
-実際、レビュー評価4.59（136件）という高い数字が、多くの人がその品質に納得している証拠だ。
+素材の選定から水質・無添加製法にいたるまで、贈答品としても自宅用としても選びやすい品質を備えている点が特徴だ。
 
 | 項目 | 詳細 |
 | --- | --- |
-| 価格 | 4,536円 |
+| 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | コーヒー通販 香福屋 |
-| レビュー評価 | 4.59 (136件) |
 
 ## 自宅で味わう贅沢な時間：香福屋アイスコーヒーがもたらす価値
 

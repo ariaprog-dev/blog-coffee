@@ -22,17 +22,14 @@ sidebarProducts:
   - title: 'カリタKalitaウェーブフィルター185 2〜4人用100枚入ホワイト22230'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qrnl1.ve2q59eb.g00qrnl1.ve2q66dd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhoonkichin%2F22212%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhoonkichin%2Fi%2F10006524%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hoonkichin/cabinet/karita/kwf-185-100-main1.jpg?_ex=600x600'
-    price: 719
     microCopy: '詳細を見る'
   - title: 'カリタ ウェーブフィルター KWF-185 ホワイト 100枚×4個セット'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pwd71.ve2q5f14.g00pwd71.ve2q6007/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftonya%2F303197%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftonya%2Fi%2F10021834%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tonya/cabinet/photo2/303197-201.jpg?_ex=600x600'
-    price: 2960
     microCopy: '詳細を見る'
   - title: 'Kalita ウェーブフィルター185（2〜4杯用）100枚入りホワイト ウェーブドリッパー185専用ロシサードウェーブコーヒーの抽出にもお勧めカリタ ペーパーフィルター KWF-185（#22212）coffee paper filter wave 185'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pxzh1.ve2q5efb.g00pxzh1.ve2q638c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsujimoto%2Ftk-22199%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsujimoto%2Fi%2F10000798%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tsujimoto/cabinet/00579628/imgrc0065094303.jpg?_ex=600x600'
-    price: 935
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -52,10 +49,10 @@ sidebarProducts:
 
 <div class="live-price-box" data-product-key="カリタkalitaウェーブフィルター185" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥719</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BFKalita%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2596%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%25E3%2582%25BF%25E3%2583%25BC185" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -115,10 +112,10 @@ sidebarProducts:
 【表の見方のポイント】
 まとめ買いパックは、一度の購入費用は高くなるものの、<strong>1枚あたりの単価が安くなる</strong>傾向がある。毎日コーヒーを淹れるヘビーユーザーであれば、断然まとめ買いがお得だ。ただし、保管場所の確保も考慮に入れる必要があるだろう。
 
-| 項目         | 100枚入りの目安価格 | 1枚あたりの単価目安（100枚あたり） |
+| 項目         | 数量区分 | 単価の傾向（最新価格は各ショップで確認） |
 | :----------- | :------------------ | :--------------------------------- |
-| 単品（100枚） | 700円〜900円程度    | 7円〜9円程度                       |
-| まとめ買い   | 2,900円〜3,500円程度 | 7.2円〜8.75円程度（100枚×4個の場合） |
+| 単品（100枚） | 1箱（100枚）    | 標準単価（お試し・少頻度向け）                       |
+| まとめ買い   | 400枚（100枚×4個） | 1枚あたりの単価を抑えやすい（毎日抽出向け） |
 
 まとめ買いと単品の1枚あたりの単価は、店舗やキャンペーンによって変動する。しかし、長期的な視点で見ると、まとめ買いは<strong>買い物の手間を省き、単価を抑える</strong>賢い選択肢になる。
 
@@ -134,9 +131,8 @@ sidebarProducts:
 
 | 項目         | 詳細                       |
 | :----------- | :------------------------- |
-| 価格         | 719円                      |
+| 価格         | 最新価格は各ショップで確認 |
 | 販売ショップ | ホーオンキッチン           |
-| レビュー評価 | 5.0 (1件)                  |
 
 ### ヘビーユーザーに最適！まとめ買いで賢くストック
 
@@ -146,9 +142,8 @@ sidebarProducts:
 
 | 項目         | 詳細                               |
 | :----------- | :--------------------------------- |
-| 価格         | 2,960円                            |
+| 価格         | 最新価格は各ショップで確認 |
 | 販売ショップ | FRESH ROASTER珈琲問屋 楽天市場店 |
-| レビュー評価 | 5.0 (6件)                          |
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kalita-nice-cut-g-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較</a> ／ <a href="/blog/cofil-paperless-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">波佐見焼COFILで深める、コーヒーの愉しみ。ペーパーレスが叶える至福の味覚体験</a></p>
 

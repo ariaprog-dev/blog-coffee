@@ -15,20 +15,17 @@ faq:
   - question: '持ち運びの際に注意すべき点はありますか？'
     answer: 'Outin Nanoは約670gと軽量ですが、落下や衝撃から保護するために、付属の専用ケースやクッション性のあるポーチに入れるのが効果的です。また、長時間外出する際は、バッテリー残量を確認し、必要に応じてUSB-C対応のモバイルバッテリーを持参すると安心です。 抽出直後は本体が熱くなるため、冷めてから収納するようにしましょう。'
 sidebarProducts:
-  - title: '【15%OFFクーポン 9/18〜9/25】 エスプレッソマシン 小型 持ち運び コードレス アウティン ナノ コーヒーメーカー 専用ケースセット カフェスタンドセット プレゼント ポータブル エスプレッソメーカー コーヒーマシン OutIn nano 【着後レビューで300円クーポン】 DA0918'
+  - title: ' エスプレッソマシン 小型 持ち運び コードレス アウティン ナノ コーヒーメーカー 専用ケースセット カフェスタンドセット プレゼント ポータブル エスプレッソメーカー コーヒーマシン OutIn nano  DA0918'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00pjxl1.ve2q5c8f.g00pjxl1.ve2q69e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fesports%2F6000000144016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fesports%2Fi%2F11594365%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/esports/cabinet/6000-196/6000000144016.jpg?_ex=600x600'
-    price: 23980
     microCopy: '詳細を見る'
   - title: '【在庫あり】加熱式ポータブルエスプレッソメーカー コーヒーメーカー エスプレッソ コーヒー粉 コーヒーカプセル 充電式 茶谷産業 131-GC-CP020【KK9N0D18P】'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00qbcc1.ve2q53c3.g00qbcc1.ve2q61b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-gion%2F131-gc-cp020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-gion%2Fi%2F10233496%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/auc-gion/cabinet/shopping244/131-gc-cp020.jpg?_ex=600x600'
-    price: 12700
     microCopy: '詳細を見る'
   - title: 'コーヒーマシン コーヒーメーカー 電動コーヒーメーカー ポータブルエスプレッソマシン 充電式　ポータブルエスプレッソメーカー エスプレッソメーカー アウトドア ネスプレッソカプセル対応'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u4i71.ve2q58cd.g00u4i71.ve2q61c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmnrtepo21%2Fhl230791%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmnrtepo21%2Fi%2F10001682%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mnrtepo21/cabinet/09018921/11185221/hl230791.jpg?_ex=600x600'
-    price: 9980
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -48,10 +45,10 @@ Outin Nanoは、携帯性と本格的な抽出性能を両立している点が�
 
 <div class="live-price-box" data-product-key="エスプレッソマシン-小型-持ち運び-コードレス" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">価格帯目安</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">参考価格: ¥23,980</span>
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
 </div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※表示価格・在庫は調査時点のものです。最新情報は各ストアでご確認ください。</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
 <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2582%25B9%25E3%2583%2597%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25BD%25E3%2583%259E%25E3%2582%25B7%25E3%2583%25B3%2520%25E5%25B0%258F%25E5%259E%258B%2520%25E6%258C%2581%25E3%2581%25A1%25E9%2581%258B%25E3%2581%25B3%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
@@ -134,7 +131,6 @@ Outin Nanoは、大型マシンほどの究極の品質を追求するもので�
 | :--- | :--- |
 | 価格 | 最新の販売価格は商品カードおよび公式ショップでご確認ください |
 | 販売ショップ | YOCABITO 楽天市場店 |
-| レビュー評価 | 4.77 (13件) |
 
 ## 毎日のコーヒー体験をワンランク引き上げるための選択肢
 Outin Nanoは、家庭で大型のエスプレッソマシンを設置するスペースが限られている方や、アウトドアやオフィスで本格的なエスプレッソを楽しみたいと考える方にとって、非常に魅力的な選択肢となります。単に「コーヒーが飲める」だけでなく、カフェで味わうような深いコクと香りのエスプレッソが、いつでもどこでも手軽に手に入る喜びは、日々の生活の質を向上させる可能性があります。
@@ -143,7 +139,7 @@ Outin Nanoは、家庭で大型のエスプレッソマシンを設置するス�
 
 Outin Nano エスプレッソマシンは、コーヒーライフに新たな価値と自由をもたらす、有力な選択肢となりえます。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/delonghi-espresso-machine-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">デロンギ エスプレッソマシンおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/knock-box-espresso-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ノックボックス エスプレッソ用おすすめ人気ランキング4選を徹底比較！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/delonghi-espresso-machine-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】デロンギ エスプレッソマシンおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/knock-box-espresso-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】ノックボックス エスプレッソ用おすすめ人気ランキング4選を徹底比較！</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>エスプレッソマシン 小型 持ち運び コードレス</strong></div>
