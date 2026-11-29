@@ -2,7 +2,7 @@
 title: PostCoffee（ポストコーヒー）の特徴と評判を徹底検証！無料コーヒー診断から届く定期便ガイド
 description: 国内外30店以上の有名ロースターから好みに合わせて届くPostCoffee（ポストコーヒー）。無料AIコーヒー診断の仕組み、届く豆の特徴、他社サブスクとの違いや解約条件の比較表まで詳しく解説します。
 pubDate: '2026-07-21'
-heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f182052-ono/cabinet/08895561/09348161/imgrc0106328782.jpg?_ex=600x600
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/karuizawa_selection9.jpg?_ex=600x600
 genre: coffee
 mediaType: beans
 featured: true
@@ -19,8 +19,8 @@ faq:
   answer: 注文時やコーヒー診断時に、「豆のまま」「ハンドドリップ用（中挽き）」「フレンチプレス用（粗挽き）」「エアロプレス用（中細挽き）」「水出し用」など、手持ちの抽出器具に合わせた挽き目を自由に指定可能です。さらにドリップバッグ形式を選択することもできるため、ミルをお持ちでない初心者からこだわり派まで柔軟に対応しています。
 sidebarProducts:
 - title: PostCoffee スペシャルティコーヒー定期便
-  url: https://hb.afl.rakuten.co.jp/hgc/g00t6gm1.ve2q59eb.g00t6gm1.ve2q62dd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff182052-ono%2Fa-032010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff182052-ono%2Fi%2F10000692%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
-  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/f182052-ono/cabinet/08895561/09348161/imgrc0106328782.jpg?_ex=600x600
+  url: https://hb.afl.rakuten.co.jp/hgc/g00ty7i1.ve2q5f57.g00ty7i1.ve2q6719/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruyamacoffee%2Fmost020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruyamacoffee%2Fi%2F10000222%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/karuizawa_selection9.jpg?_ex=600x600
   microCopy: 診断して自分好みの豆を試す
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -42,7 +42,7 @@ sidebarProducts:
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/f182052-ono/cabinet/08895561/09348161/imgrc0106328782.jpg?_ex=600x600" alt="PostCoffee スペシャルティコーヒー定期便" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/karuizawa_selection9.jpg?_ex=600x600" alt="PostCoffee スペシャルティコーヒー定期便" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">☕ 専門エディター厳選</span><span style="color: #64748b; font-size: 0.75rem;">雑味ゼロ・高精度抽出</span></div>

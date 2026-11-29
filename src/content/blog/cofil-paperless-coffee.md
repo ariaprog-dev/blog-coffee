@@ -2,7 +2,7 @@
 title: 波佐見焼COFILで深める、コーヒーの愉しみ。ペーパーレスが叶える至福の味覚体験
 description: 波佐見焼COFILのセラミックフィルターが、コーヒーの雑味を吸着し、豆本来のクリアな味わいとまろやかなコクを引き出します。ペーパー不要で紙臭さもゼロ。公式仕様やユーザーレビュー、スペックを徹底解説。
 pubDate: '2026-07-09'
-heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/hario/5701-30034959-01.jpg?_ex=600x600
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/imaritogei/cabinet/07150405/08790323/imgrc0125411876.jpg?_ex=600x600
 genre: coffee
 mediaType: dripper
 tags:
@@ -16,8 +16,8 @@ faq:
   answer: 確かにペーパーフィルターに比べると抽出速度はゆっくりである。これはセラミックの多孔質構造をコーヒー液がゆっくりと通過するためだが、この特性が豆の成分をじっくりと引き出し、結果としてまろやかで深みのある味わいを生み出す。忙しい朝には不向きかもしれないが、ゆとりのある時間帯にコーヒーと向き合う贅沢な体験として捉えるのが良い。挽き目をわずかに粗めに調整することで、抽出時間をわずかに短縮することも可能である。
 sidebarProducts:
 - title: 波佐見焼COFIL
-  url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%B3%A2%E4%BD%90%E8%A6%8B%E7%84%BCCOFIL%2F
-  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/hario/5701-30034959-01.jpg?_ex=600x600
+  url: https://hb.afl.rakuten.co.jp/hgc/g00t7qf1.ve2q54fe.g00t7qf1.ve2q62b1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimaritogei%2F13904002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimaritogei%2Fi%2F10000062%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/imaritogei/cabinet/07150405/08790323/imgrc0125411876.jpg?_ex=600x600
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -31,7 +31,7 @@ sidebarProducts:
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/hario/5701-30034959-01.jpg?_ex=600x600" alt="波佐見焼COFIL" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/imaritogei/cabinet/07150405/08790323/imgrc0125411876.jpg?_ex=600x600" alt="波佐見焼COFIL" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">☕ 専門エディター厳選</span><span style="color: #64748b; font-size: 0.75rem;">雑味ゼロ・高精度抽出</span></div>
