@@ -108,7 +108,7 @@ TIMEMORE C3シリーズが高い粒度精度を実現している最大の秘密
 
 **【表の見方のポイント】** 特に2行目の「刃の材質・構造（S2C660 vs セラミック刃）」と4行目の「20gあたりの粉砕時間」を比較してほしい。セラミック刃ミルが豆をすり潰すのに90秒以上かかりエグ味の原因となる微粉を多く出すのに対し、C3Sはわずか25秒で均一な多面体に切り刻むという圧倒的な性能差が一目で把握できる。
 
-| 比較項目 | ① TIMEMORE C3S | ② TIMEMORE C2（旧型） | ③ セラミック刃ミル（ポーレックス等） | ④ プロペラ式電動ミル |
+| 比較項目 | ① <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C3S" target="_blank" rel="noopener noreferrer sponsored">TIMEMORE C3S</a> | ② <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C2" target="_blank" rel="noopener noreferrer sponsored">TIMEMORE C2</a>（旧型） | ③ セラミック刃ミル（ポーレックス等） | ④ プロペラ式電動ミル |
 | :--- | :--- | :--- | :--- | :--- |
 | <strong>刃の材質・構造</strong> | <strong>高炭素ステンレス S2C660臼刃</strong> | ステンレス五軸臼刃 | セラミック製コニカル刃 | ステンレス回転プロペラ刃 |
 | <strong>粉砕方式</strong> | <strong>二段階スライスカット</strong> | 標準的切削 | すり潰し粉砕 | 叩き割り粉砕（ブレード） |
@@ -116,7 +116,7 @@ TIMEMORE C3シリーズが高い粒度精度を実現している最大の秘密
 | <strong>20gの挽き時間</strong> | <strong>約25〜30秒（超高速）</strong> | 約30〜40秒 | 約70〜100秒（力が必要） | 約10〜15秒（自動） |
 | <strong>水洗いの可否</strong> | <strong>不可（ブラシ清掃のみ）</strong> | 不可（ブラシ清掃のみ） | <strong>可能（丸洗いOK）</strong> | 不可（ブラシ清掃のみ） |
 | <strong>本体重量</strong> | 約540g（金属削り出し） | 約430g | 約250〜300g（軽量） | 約700g〜1kg |
-| <strong>価格帯の目安</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
+| <strong>価格帯の目安</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C3S" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00rbhs1.ve2q5f5b.g00rbhs1.ve2q62a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartkitchen%2F10011927%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmartkitchen%2Fi%2F10011928%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C2" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FTIMEMORE%20C2%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
 
 ---
 

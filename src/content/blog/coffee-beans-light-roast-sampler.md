@@ -103,13 +103,13 @@ sidebarProducts:
 
 ### 浅煎りコーヒー飲み比べセットの比較表
 
-| 特徴 | エチオピア | キリマンジャロ | 浅煎りコーヒー福袋 (セット全体) |
+| 特徴 | [エチオピア](/blog/coffeecarrot-ethiopia-light-roast/) | [キリマンジャロ](/blog/tanzania-aa-light-roast-coffee-beans/) | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25B5%2585%25E7%2585%258E%25E3%2582%258A%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored">浅煎りコーヒー福袋</a> (セット全体) |
 | :--- | :--- | :--- | :--- |
 | 焙煎度 | 浅煎り | 中煎り | 浅煎り中心 |
 | 風味の特徴 | 華やか、フルーティー、フローラルな酸味 | バランス、コク、穏やかな酸味と苦味 | 多様な浅煎り豆の飲み比べ |
 | 推奨抽出温度 | 90-92℃ | 88-90℃ | 豆により調整 |
 | 適したシーン | 朝、気分転換 | 午後、リラックス | 気分やシーンに合わせて |
-| 価格 | 公式ショップで確認 | 公式ショップで確認 | 最新の販売価格は商品カードおよび公式ショップでご確認ください |
+| 価格 | 公式ショップで確認 | 公式ショップで確認 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25B5%2585%25E7%2585%258E%25E3%2582%258A%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%B5%85%E7%85%8E%E3%82%8A%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
 
 ## 日常への溶け込み方：少量を味わうメリットとコストパフォーマンス
 

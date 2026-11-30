@@ -89,13 +89,13 @@ sidebarProducts:
 
 ## 製品比較：ブラジル深煎り豆と関連商品
 
-| 項目         | 本記事で紹介のブラジル深煎り豆 | ブラジル サントス 400g 中深煎り 珈琲豆 コーヒー豆 | 一般的な中煎りブレンド豆 |
+| 項目         | 本記事で紹介のブラジル深煎り豆 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2582%25B5%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25B9%2520400g%2520%25E4%25B8%25AD%25E6%25B7%25B1%25E7%2585%258E%25E3%2582%258A" target="_blank" rel="noopener noreferrer sponsored">ブラジル サントス 400g 中深煎り 珈琲豆 コーヒー豆</a> | 一般的な中煎りブレンド豆 |
 | :----------- | :----------------------------- | :------------------------------------------------ | :----------------------- |
 | 焙煎度       | 深煎り                         | 中深煎り                                          | 中煎り                   |
 | 内容量       | 400g                           | 400g                                              | 200g〜500g程度           |
 | 主な風味特徴 | ビターチョコ、ナッツ、重厚なコク | ナッツ、チョコレート、バランスの取れた風味      | フルーティー、酸味、マイルドな苦味 |
 | 主な用途     | カフェオレ、急冷アイスコーヒー | ブラックコーヒー、ホットコーヒー、ミルク割りも可  | ブラックコーヒー、ドリップコーヒー |
-| 価格         | 最新の販売価格は商品カードおよび公式ショップでご確認ください | 最新価格は各ショップで確認 | 公式ショップで確認       |
+| 価格         | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E6%25B7%25B1%25E7%2585%258E%25E3%2582%258A%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%2520400g" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%96%E3%83%A9%E3%82%B8%E3%83%AB%20%E6%B7%B1%E7%85%8E%E3%82%8A%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E8%B1%86%20400g%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2582%25B5%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25B9%2520400g%2520%25E4%25B8%25AD%25E6%25B7%25B1%25E7%2585%258E%25E3%2582%258A" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00tl781.ve2q5962.g00tl781.ve2q66b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fandushcoffee%2Fbrazilsantos400nekopos%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fandushcoffee%2Fi%2F10000433%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 公式ショップで確認       |
 
 ### よくある質問
 

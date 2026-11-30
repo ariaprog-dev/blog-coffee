@@ -98,7 +98,7 @@ PostCoffeeでは注文後、コンパクトなオリジナルボックスで自�
 
 **【表の見方のポイント】** 「価格帯・コスパ感」と「豆の選定方法・パーソナライズ度」を照らし合わせて比較してください。量販店の粉より単価は上がりますが、国内外のトップロースターによるスペシャルティ豆が診断に合わせてポスト投函される利便性を踏まえると、カフェで1杯ずつ購入するより手頃に専門店の味を取り入れやすい構成です。
 
-| 比較項目 | ① PostCoffee（定期便） | ② ブルーボトル定期便 | ③ ネスプレッソ（カプセル） | ④ 近隣の自家焙煎珈琲店 |
+| 比較項目 | ① <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DPostCoffee" target="_blank" rel="noopener noreferrer sponsored">PostCoffee</a>（定期便） | ② <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%259C%25E3%2583%2588%25E3%2583%25AB%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored">ブルーボトル</a>定期便 | ③ <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%258D%25E3%2582%25B9%25E3%2583%2597%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25BD%2520%25E3%2582%25AB%25E3%2583%2597%25E3%2582%25BB%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored">ネスプレッソ（カプセル）</a> | ④ 近隣の自家焙煎珈琲店 |
 | :--- | :--- | :--- | :--- | :--- |
 | <strong>豆のグレード</strong> | <strong>スペシャルティ100%</strong> | スペシャルティブレンド | 専用アルミカプセル | 店舗の仕入れによる |
 | <strong>ラインナップ</strong> | <strong>国内外30店・300種以上</strong> | 自社ロースター豆 | 約30種類の専用ブレンド | 店舗の在庫（約5〜15種） |

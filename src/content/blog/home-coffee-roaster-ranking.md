@@ -121,9 +121,9 @@ Lite版は上位モデルから一部機能をシンプル化し、メーカー1
 
 ## 家庭用コーヒー焙煎機 比較表
 
-| 項目 | SANDBOX SMART R2 コーヒーロースター | 家庭用コーヒー焙煎機 THE ROASTER |
+| 項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSANDBOX%2520SMART%2520R2" target="_blank" rel="noopener noreferrer sponsored">SANDBOX SMART R2 コーヒーロースター</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTHE%2520ROASTER%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E6%25A9%259F" target="_blank" rel="noopener noreferrer sponsored">家庭用コーヒー焙煎機 THE ROASTER</a> |
 | :--- | :--- | :--- |
-| **価格** | 最新の販売価格は商品カードおよび公式ショップでご確認ください | 最新の販売価格は商品カードおよび公式ショップでご確認ください |
+| **価格** | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSANDBOX%2520SMART%2520R2" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00ujmt1.ve2q5d99.g00ujmt1.ve2q6b70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsandboxsmart%2Fr2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsandboxsmart%2Fi%2F10000000%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTHE%2520ROASTER%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E6%25A9%259F" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00u2tg1.ve2q5221.g00u2tg1.ve2q6010/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsunagu-marche%2Fweroas-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsunagu-marche%2Fi%2F10000165%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
 | **加熱方式** | 電熱直火式 (石英ヒーター、遠赤外線) | 熱風式 |
 | **最大焙煎量** | 550g | 公式ショップで確認 |
 | **操作性** | アプリ連携 (プロファイル設定)、マニュアル調整 | タイマー設定のみ (シンプル操作) |

@@ -99,7 +99,7 @@ sidebarProducts:
 
 **【表の見方のポイント】** 表の2行目「刃の構造と回転数」は、各モデルの特性を理解する上で重要です。ナイスカットGの主要な特徴である「毎分400回転の低速カッティング平刃」は、豆に摩擦熱を与えず均一に裁断することで、ネクストG2のセラミック平刃やみるっこのカット臼とは異なる、透明感のあるシャープな切れ味を生み出す設計です。
 
-| 比較項目 | ① カリタ ナイスカットG | ② カリタ ネクストG2 | ③ 富士ローヤル みるっこ R-220 |
+| 比較項目 | ① [カリタ ナイスカットG](/blog/kalita-coffee-grinder-nice-cut-g/) | ② <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%258D%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%2588G2" target="_blank" rel="noopener noreferrer sponsored">カリタ ネクストG2</a> | ③ <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AF%258C%25E5%25A3%25AB%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%25AB%2520%25E3%2581%25BF%25E3%2582%258B%25E3%2581%25A3%25E3%2581%2593%2520R-220" target="_blank" rel="noopener noreferrer sponsored">富士ローヤル みるっこ R-220</a> |
 | :--- | :--- | :--- | :--- |
 | **刃の材質・形状** | **特殊鋼 カッティング刃（平刃）** | セラミック製平刃 | 特殊鋼 グラインド臼刃 |
 | **回転数（分）** | 約400回転（低速） | 約300回転（超低速） | **約1,800回転（高速強力）** |
@@ -108,7 +108,7 @@ sidebarProducts:
 | **10gの挽き時間** | **約5〜8秒（スムーズ）** | 約15〜20秒（ゆっくり） | **約3〜5秒（一瞬）** |
 | **本体サイズ（幅）** | **約12.0cm（最スリム）** | 約12.3cm | 約16.5cm（やや大柄） |
 | **本体重量** | 約2.3kg（適度な重量） | 約3.2kg | 約5.0kg（超重量鋳物） |
-| **価格帯の目安** | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
+| **価格帯の目安** | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588G" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qs0i1.ve2q5c67.g00qs0i1.ve2q6701/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2F61119%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmitenekakakubamboo%2Fi%2F10015115%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%258D%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%2588G2" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AB%E3%83%AA%E3%82%BF%20%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88G2%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AF%258C%25E5%25A3%25AB%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%25AB%2520%25E3%2581%25BF%25E3%2582%258B%25E3%2581%25A3%25E3%2581%2593%2520R-220" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AF%8C%E5%A3%AB%E3%83%AD%E3%83%BC%E3%83%A4%E3%83%AB%20%E3%81%BF%E3%82%8B%E3%81%A3%E3%81%93%20R-220%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
 
 ---
 

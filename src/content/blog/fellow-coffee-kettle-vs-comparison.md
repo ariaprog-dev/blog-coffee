@@ -164,11 +164,11 @@ FELLOW フェロー ケトル Stagg Pour-Over Kettle 1リットル (楽天)
 
 ここまで見てきた2つのケトルの特徴を、以下の表にまとめる。
 
-| 比較項目 | Fellow Stagg EKG PRO | Fellow Stagg Pour-Over Kettle |
+| 比較項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520EKG%2520PRO" target="_blank" rel="noopener noreferrer sponsored">Fellow Stagg EKG PRO</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520Pour-Over%2520Kettle" target="_blank" rel="noopener noreferrer sponsored">Fellow Stagg Pour-Over Kettle</a> |
 | :--- | :--- | :--- |
 | <strong>タイプ</strong> | 電気ケトル | 直火・IH対応ケトル |
 | <strong>容量</strong> | 0.9L (900ml) | 1.0L (実用容量) |
-| <strong>価格</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
+| <strong>価格</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520EKG%2520PRO" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qb281.ve2q5f34.g00qb281.ve2q6e27/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finter-c%2Ffs-ekpro06-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finter-c%2Fi%2F10007463%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520Pour-Over%2520Kettle" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qb281.ve2q5f34.g00qb281.ve2q6e27/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finter-c%2Ffs-pk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finter-c%2Fi%2F10007009%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
 | <strong>温度設定</strong> | 40-100℃ (0.5度単位) / デジタル表示 | 蓋にアナログ温度計付き（目安） |
 | <strong>熱源</strong> | 電源（100V） | 直火、IH、電気コンロ |
 | <strong>重さ</strong> | 約1250g | 約530g |
