@@ -137,6 +137,12 @@ sidebarProducts:
 
 さらに、正確な抽出には「デジタルスケール」の使用が有効です。コーヒー豆の量、お湯の量を正確に計ることで、毎回同じ味を再現できるようになります。慣れてくれば感覚で淹れることもできますが、最初はレシピ通りに試すのが安定した抽出のコツです。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
+<p class="official-ad-desc">V60ドリッパーや耐熱ガラス器具のラインナップ・公式限定セットを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36B8XE+4XPI+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">HARIO公式ストアを見る</a>
+</div>
+
 ## まとめ
 
 エアロプレスは、コーヒー抽出の複雑さを軽減し、安定して美味しいコーヒーを淹れることを可能にする器具です。その独自の空気圧抽出は、短時間で雑味の少ないクリアな味わいを引き出し、豆本来の風味を存分に楽しめます。

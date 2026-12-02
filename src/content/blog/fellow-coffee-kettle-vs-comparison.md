@@ -216,6 +216,12 @@ A3: ケトル自体の価格差は大きいが、電気代やガス代といっ�
 
 高品質な豆を使っていても、抽出が不安定ではそのポテンシャルを発揮しきれないため、結果として<strong>満足度が下がり「もったいない」と感じるコスト</strong>になる可能性がある。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">EPEIOS 公式オンラインストア</span></div>
+<p class="official-ad-desc">温度調節ドリップケトルやグラインダーの最新モデル・公式保証条件を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36WOJ6+5T0G+5YJRM" target="_blank" rel="sponsored noopener noreferrer">EPEIOS公式ストアを見る</a>
+</div>
+
 ## まとめ：あなたのコーヒーライフに寄り添う一台を
 
 フェローのケトルは、単なる湯沸かし器ではない。それは、<strong>一杯のコーヒーを最高に美味しくするための、緻密に計算された道具</strong>だ。

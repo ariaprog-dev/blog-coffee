@@ -199,6 +199,12 @@ A3: 今回紹介した「デディカ アルテ」と「スティローザ」は
 
 ---
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">EPEIOS 公式オンラインストア</span></div>
+<p class="official-ad-desc">温度調節ドリップケトルやグラインダーの最新モデル・公式保証条件を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36WOJ6+5T0G+5YJRM" target="_blank" rel="sponsored noopener noreferrer">EPEIOS公式ストアを見る</a>
+</div>
+
 ## まとめ：あなたに最適なデロンギの選び方
 
 デロンギのエスプレッソマシンは、どのモデルもイタリアのコーヒー文化への深い敬意と、最高の品質を家庭に届けたいという情熱が込められていると感じる。

@@ -117,6 +117,12 @@ sidebarProducts:
 | 対応抽出方式 | ペーパーハンドドリップ式 |
 | 電源 | 不要（手動抽出） |
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
+<p class="official-ad-desc">V60ドリッパーや耐熱ガラス器具のラインナップ・公式限定セットを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36B8XE+4XPI+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">HARIO公式ストアを見る</a>
+</div>
+
 ## まとめ：汎用性の高い1〜3杯用ドリッパーとして
 
 「コーヒードリッパー (1〜3杯用・円すい/台形フィルター対応)」は、自宅でのハンドドリップを手軽に、そして安定して続けたい人に向いた実用的なドリッパーです。

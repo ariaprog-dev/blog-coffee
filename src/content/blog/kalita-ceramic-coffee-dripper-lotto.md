@@ -106,6 +106,12 @@ A2: プラスチック製は軽くて割れず予熱なしで手軽ですが、�
 **Q3: 陶器の予熱はどのようにおこなうのがベストですか？**
 A3: ペーパーフィルターをセットする前に、ケトルの熱湯をドリッパーの内側全体に回しかけ、下のサーバーに落とします。ドリッパーの外側を手で触って「じんわり熱い」と感じるまで温まったら、サーバーのお湯を捨ててからペーパーと粉をセットしてください。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
+<p class="official-ad-desc">V60ドリッパーや耐熱ガラス器具のラインナップ・公式限定セットを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36B8XE+4XPI+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">HARIO公式ストアを見る</a>
+</div>
+
 ## まとめ：カリタ陶器ロトによる安定したコーヒー抽出
 
 高い蓄熱性と3つ穴構造によるスムーズな透過を兼ね備えたカリタの陶器製ドリッパー「ロト」は、抽出前の丁寧な湯通し（予熱）を行うことで、安定した味わいのコーヒー抽出をサポートします。淹れる杯数に合わせた適切なサイズ（101または102）を選び、陶器ならではの質感とともに、ハンドドリップの時間を充実させることが可能です。

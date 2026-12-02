@@ -180,6 +180,12 @@ V60は、日々のコンディションや豆に合わせて注ぎ方を変え�
 
 大切なのは、自分のライフスタイルと求める味わいに合ったドリッパーを見つけることだ。一つに決めず、複数持ちして気分や豆によって使い分けるのも、また楽しいコーヒーライフの醍醐味である。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
+<p class="official-ad-desc">V60ドリッパーや耐熱ガラス器具のラインナップ・公式限定セットを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36B8XE+4XPI+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">HARIO公式ストアを見る</a>
+</div>
+
 ### よくある質問
 
 <strong>Q1: ドリッパーの素材（プラスチック、ガラス、陶器）で味は変わりますか？</strong>

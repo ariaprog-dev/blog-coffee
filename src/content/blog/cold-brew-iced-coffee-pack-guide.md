@@ -199,6 +199,12 @@ sidebarProducts:
 
 また、抽出には最低でも4時間はかかるため、<strong>今すぐ熱いコーヒーを飲みたい</strong>という即時性には欠ける点には留意が必要だ。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
+<p class="official-ad-desc">V60ドリッパーや耐熱ガラス器具のラインナップ・公式限定セットを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36B8XE+4XPI+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">HARIO公式ストアを見る</a>
+</div>
+
 ## よくある質問
 
 <strong>Q1: 水出しコーヒーはカフェインが少ないって本当？</strong>

@@ -110,6 +110,12 @@ sidebarProducts:
 | 抽出時間目安 | 約1〜2時間 |
 | 主な特徴 | コック調整不要のシンプル滴下構造、雑味を抑えたクリアな水出し抽出 |
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
+<p class="official-ad-desc">V60ドリッパーや耐熱ガラス器具のラインナップ・公式限定セットを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36B8XE+4XPI+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">HARIO公式ストアを見る</a>
+</div>
+
 ## まとめ：クリアで甘い本格水出しを自宅で楽しむために
 
 HARIO スロードリップブリューワー 雫（SBS-5B）は、難しい湯量コントロールやコック調整に悩まされることなく、自宅で透明感のある本格的な滴下式水出しコーヒーを楽しめる器具です。

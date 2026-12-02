@@ -224,6 +224,12 @@ A3: ホウケイ酸ガラスは一般的なガラスより衝撃に強いです�
 
 食洗機や電子レンジ、オーブンには対応していますが、<strong>急激な温度変化を伴う衝撃や、硬いブラシでの洗浄は避ける</strong>のが賢明です。優しく丁寧に扱うことで、長く愛用できるでしょう。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">ブルーボトルコーヒー 公式通販</span></div>
+<p class="official-ad-desc">シングルオリジン豆・ギフトセット・定期便の最新ラインナップを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+2Q8JLE+5UFU+5YJRM" target="_blank" rel="sponsored noopener noreferrer">公式ストアで詳細を見る</a>
+</div>
+
 ## まとめ
 
 ボダムのBISTROとCANTEEN、どちらのダブルウォールマグも、優れた保温保冷機能と洗練されたデザインで、日常のドリンクタイムを格上げしてくれる逸品だ。

@@ -222,6 +222,12 @@ Morrow珈琲の定期便は、選べるプランによっては<strong>200gの�
 
 あなたのコーヒーライフに、最適な選択をしてほしい。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">ブルーボトルコーヒー 公式通販</span></div>
+<p class="official-ad-desc">シングルオリジン豆・ギフトセット・定期便の最新ラインナップを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+2Q8JLE+5UFU+5YJRM" target="_blank" rel="sponsored noopener noreferrer">公式ストアで詳細を見る</a>
+</div>
+
 ### よくある質問
 
 <strong>Q1: ふるさと納税のコーヒー定期便は、通常の購入と比べて本当にお得ですか？</strong>

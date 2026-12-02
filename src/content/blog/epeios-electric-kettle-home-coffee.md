@@ -191,6 +191,12 @@ EPEIOSの正確な湯沸かし能力と温度保持機能は、ハンドドリ�
 
 これらのポイントを把握して手入れを行えば、長く愛用できる道具として安定したパフォーマンスを発揮しやすい。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">EPEIOS 公式オンラインストア</span></div>
+<p class="official-ad-desc">温度調節ドリップケトルやグラインダーの最新モデル・公式保証条件を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36WOJ6+5T0G+5YJRM" target="_blank" rel="sponsored noopener noreferrer">EPEIOS公式ストアを見る</a>
+</div>
+
 ## まとめ：抽出を安定させたい人のための選択肢
 
 EPEIOSの精密な温度管理と安定した注湯性能は、自宅でのハンドドリップにおける「味のブレ」を抑え、豆の産地や焙煎度に合わせた抽出を再現しやすくする。

@@ -226,6 +226,12 @@ A2: 高級とされるコーヒー豆は、産地の厳選、栽培方法、精�
 <strong>Q3: 贈る相手がコーヒー初心者でも、高級コーヒー豆の良さは伝わるのか。</strong>
 A3: 伝わる。特に「バランスの取れた味わい」とされるブルーマウンテンのような銘柄は、初心者でもそのクリアさや上品な香りに気づきやすい。また、希少なコピ・ルアクのような銘柄は、その背景にあるストーリー性や、一度試す価値のあるものとして評価される。贈る際に、豆の背景や特徴を説明するメッセージを添えると、より深く楽しむことができる。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">ブルーボトルコーヒー 公式通販</span></div>
+<p class="official-ad-desc">シングルオリジン豆・ギフトセット・定期便の最新ラインナップを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+2Q8JLE+5UFU+5YJRM" target="_blank" rel="sponsored noopener noreferrer">公式ストアで詳細を見る</a>
+</div>
+
 ## まとめ
 
 高級コーヒー豆のギフト選びは、単に高価なものを選ぶことではない。相手の顔を思い浮かべ、「どんな一杯を届けたいか」を考えることが何よりも大切だ。

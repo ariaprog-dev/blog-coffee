@@ -183,6 +183,12 @@ MUKU工房の製品は詳細スペックが不明なため断言はできない�
 *   <strong>シンプルさとコスパバランスを重視するなら「MUKU工房製スタンド」</strong>
     *   同じウォールナット材を使いながら、装飾を排したミニマルなデザインと控えめな価格帯が魅力だ（最新の販売価格は各ショップで確認）。どんなインテリアにも自然に馴染み、機能美を追求して<strong>余計な要素を削ぎ落とした道具</strong>を好む人には、MUKU工房製が向いている。ただし、詳しいスペックが不明なため、購入時はショップへの問い合わせや商品詳細で情報を補完するのが賢明だ。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
+<p class="official-ad-desc">V60ドリッパーや耐熱ガラス器具のラインナップ・公式限定セットを確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36B8XE+4XPI+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">HARIO公式ストアを見る</a>
+</div>
+
 ## まとめ
 
 ドリップスタンドは、コーヒーを淹れる道具であると同時に、あなたのコーヒータイムを彩るインテリアの一部でもある。金属製やプラスチック製にはない、木製スタンドならではの温かみと質感が、毎日のコーヒーをより豊かな時間に変えてくれるはずだ。
