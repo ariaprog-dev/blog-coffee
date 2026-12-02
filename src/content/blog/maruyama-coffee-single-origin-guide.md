@@ -2,6 +2,7 @@
 title: '丸山珈琲 シングルオリジンの選び方ガイド｜産地別の香り特性とおすすめ抽出法'
 description: '軽井沢の名門・丸山珈琲シングルオリジンの楽しみ方を解説。産地や精製方法による風味の違いから、自宅ドリップで個性を引き出す湯温・挽き目まで紹介します。'
 pubDate: '2026-09-07'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/most/st3870-1.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

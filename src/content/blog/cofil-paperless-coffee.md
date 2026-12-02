@@ -2,6 +2,7 @@
 title: 波佐見焼COFILで深める、コーヒーの愉しみ。ペーパーレスが叶える至福の味覚体験
 description: 波佐見焼COFILのセラミックフィルターが、コーヒーの雑味を吸着し、豆本来のクリアな味わいとまろやかなコクを引き出します。ペーパー不要で紙臭さもゼロ。公式仕様やユーザーレビュー、スペックを徹底解説。
 pubDate: '2026-07-09'
+updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/imaritogei/cabinet/07150405/08790323/imgrc0125411876.jpg?_ex=600x600
 genre: coffee
 mediaType: dripper

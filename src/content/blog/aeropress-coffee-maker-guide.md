@@ -2,6 +2,7 @@
 title: 'エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準'
 description: 'エアロプレス オリジナル・クリア・ゴーの違いを圧力抽出構造と持ち運び性の観点から整理。紙フィルターと金属フィルターの風味差までモデル別に比較解説します。'
 pubDate: '2026-10-05'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/oc-shop/cabinet/item/09710650/imgrc0102524767.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

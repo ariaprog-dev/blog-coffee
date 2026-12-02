@@ -2,6 +2,7 @@
 title: 加藤珈琲店 しゃちブレンド2種。豆のまま挽く悦び、違いを楽しむ大人の珈琲時間
 description: 加藤珈琲店のコーヒー豆を徹底レビュー。自宅で「いつ淹れても美味しい」安定したドリップコーヒーを淹れたい方へ。高品質とコスパを両立し、手軽に楽しめる魅力を解説します。
 pubDate: '2026-07-06'
+updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f231002-nagoya/cabinet/frp_goods/frp036/24058954.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

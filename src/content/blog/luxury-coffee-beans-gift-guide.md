@@ -2,6 +2,7 @@
 title: '高級コーヒー豆ギフトの選び方ガイド｜銘柄（ブルーマウンテン・ゲイシャ）と贈る相手別基準'
 description: '木箱入りブルーマウンテンやコピ・ルアクなど高級コーヒー豆ギフトの選定ポイントを解説。相手の抽出器具の有無に応じた豆/粉/ドリップバッグの選び方を整理します。'
 pubDate: '2026-09-12'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/yorozuya462/cabinet/compass1776424658.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

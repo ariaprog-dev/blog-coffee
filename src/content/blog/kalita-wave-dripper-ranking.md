@@ -2,6 +2,7 @@
 title: '【2026年最新】カリタ ウェーブドリッパーおすすめ人気ランキング4選を徹底比較！'
 description: 'カリタ ウェーブドリッパーの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-14'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/shopworld/cabinet/05902777/05932121/114360_main.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'dripper'

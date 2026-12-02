@@ -2,6 +2,7 @@
 title: PostCoffee（ポストコーヒー）の特徴と評判を徹底検証！無料コーヒー診断から届く定期便ガイド
 description: 国内外30店以上の有名ロースターから好みに合わせて届くPostCoffee（ポストコーヒー）。無料AIコーヒー診断の仕組み、届く豆の特徴、他社サブスクとの違いや解約条件の比較表まで詳しく解説します。
 pubDate: '2026-07-21'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/karuizawa_selection9.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

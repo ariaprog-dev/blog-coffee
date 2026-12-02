@@ -2,6 +2,7 @@
 title: '【カフェオレ＆急冷アイス特化】ブラジル深煎り400gの真価！ミルクに負けない濃厚コクと抽出黄金比'
 description: 'ブラジル深煎り自家焙煎コーヒー豆400gを徹底レビュー！牛乳と1:1で割っても負けないビターチョコレートのような重厚なコク、氷に直接落とす急冷アイスコーヒーの黄金レシピを詳しく解説します。'
 pubDate: '2026-07-15'
+updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/andushcoffee/cabinet/202210/001_brazil400.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

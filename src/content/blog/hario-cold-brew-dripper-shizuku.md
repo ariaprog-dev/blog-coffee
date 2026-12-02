@@ -2,6 +2,7 @@
 title: HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説
 description: HARIO「スロードリップブリューワー 雫（SBS-5B）」の仕組みと魅力を詳しく解説。冷水を一滴ずつ落として抽出する滴下式（ダッチコーヒー）の特徴、まろやかな甘みが引き出される理由、お手入れ方法やメリット・注意点を整理しました。
 pubDate: '2026-07-30'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/i3/5701-43016-01.jpg?_ex=600x600
 genre: coffee
 mediaType: dripper

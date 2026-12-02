@@ -2,6 +2,7 @@
 title: ゴールドブレンドプレミアムの香りと味わい。毎朝の一杯を格上げする特徴解説
 description: 「ネスカフェ ゴールドブレンド プレミアムシリーズ」の特徴とスペックを徹底解説。忙しい日常でも手軽に本格的なコーヒーが楽しめるメリット・デメリットを検証。その特長に見合う価値があるか、実用性も詳しく解説します。
 pubDate: '2026-07-05'
+updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/sakuracl/cabinet/syokuhin/09253289/11693701/imgrc0108700668.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

@@ -2,6 +2,7 @@
 title: '【サイズ比較＆素材選び】カリタ陶器ロトの選び分け！101 vs 102の杯数差と予熱の保温テクニック'
 description: 'カリタ陶器製ドリッパー「ロト」の完全選び分けガイド！1〜2人用（101）と2〜4人用（102）の粉面高・抽出効率の差、プラスチック製との保温性比較、陶器の割れを防ぐ扱い方まで徹底解説。'
 pubDate: '2026-07-28'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/cocopla/cabinet/item/005/cxy0120e0001_a001.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'dripper'

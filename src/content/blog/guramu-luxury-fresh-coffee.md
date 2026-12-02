@@ -2,6 +2,7 @@
 title: GURAMUで毎日淹れたてを味わう贅沢。香りとコクがコーヒー生活を豊かにする理由
 description: 香り高い鮮度重視のブレンド豆を中心に、毎日淹れたてを楽しむ贅沢な自宅コーヒー習慣を徹底解説。抽出のポイントや鮮度管理、大容量・まとめ買いでコスパよく続けるコツまで分かりやすくまとめています。
 pubDate: '2026-07-05'
+updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/thum/thum4/pb40_t_00_2.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

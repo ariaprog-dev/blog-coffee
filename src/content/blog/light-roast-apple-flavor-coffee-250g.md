@@ -2,6 +2,7 @@
 title: 浅煎り「アメリカンブレンド」で失敗しない！お湯の温度と抽出のポイント解説
 description: 浅煎りコーヒー抽出の失敗を解決！お湯の温度で味が変わる「浅煎り で失敗しない」豆を徹底解説。適切な温度で、アップル香る透明感ある酸味と甘さを両立。の価値を検証。
 pubDate: '2026-07-26'
+updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f072036-koriyama/cabinet/d_202610/59021250_01_web_s.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

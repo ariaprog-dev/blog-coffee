@@ -2,6 +2,7 @@
 title: 多くのコーヒー愛好家が唸る！ステンレスドリッパーが紡ぐ、ペーパーレスな至福の香り
 description: 自宅ドリップを格上げ！のステンレス製ペーパーレスドリッパーを徹底レビュー。紙臭さを解消し、コーヒーオイルを最大限に抽出する極細メッシュで、クリアかつ深みのある豊かなコクと香りを実現。コーヒー愛好家の悩みを解決します。
 pubDate: '2026-07-06'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/longlife-global/cabinet/biiino/award/cd2176c621e31bd1.jpg?_ex=600x600
 genre: coffee
 mediaType: dripper

@@ -2,6 +2,7 @@
 title: 'ハリオV60ドリップイン徹底解説。円すい形スパイラルリブの抽出科学と失敗しない淹れ方'
 description: 'ハリオV60ドリップイン（VDIR-02-B）を徹底検証。スパイラルリブと大きな1つ穴が生む流速制御のメカニズム、台形ドリッパーとの客観比較、抽出レシピ早見表、正直なデメリットまで詳しく解説。'
 pubDate: '2026-09-25'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/296/4977642143296.jpg?_ex=600x600'
 genre: 'coffee'
 featured: true

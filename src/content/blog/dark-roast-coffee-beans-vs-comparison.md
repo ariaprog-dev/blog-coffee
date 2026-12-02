@@ -2,6 +2,7 @@
 title: 'コーヒー豆 ブレンドコーヒー 500g 深煎り 中煎り vs 深煎りコーヒー豆 リバティブレンド 200g 豆でも粉でも可 徹底比較！どっちを選ぶべき？'
 description: '深煎りコーヒー豆の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-21'
+updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/auc-koten/cabinet/co-koten-001_1_01.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

@@ -2,6 +2,7 @@
 title: 'ポーレックス コーヒーミルIIの特徴を徹底検証！メリット・注意点＆タイムモアとの違い'
 description: '手挽きミルの名機「ポーレックス コーヒーミルII」を徹底レビュー！全パーツ丸洗いの清潔さや1クリック37ミクロンの粒度調整の強みから、浅煎りでの挽き心地や容量30gの注意点、ライバル機タイムモアとの徹底比較まで、購入前に知るべき事実を包み隠さず解説します。'
 pubDate: '2026-07-17'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f462187-kirishima/cabinet/nt01/k-199_nt.jpg?_ex=600x600'
 genre: 'coffee'
 featured: true

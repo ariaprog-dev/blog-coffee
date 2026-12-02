@@ -2,6 +2,7 @@
 title: 'カリタ ウェーブフィルター185の選び方ガイド｜20のひだ構造とサイズ互換性'
 description: 'Kalitaウェーブドリッパー185用フィルターが抽出ムラを抑える構造を解説。155サイズや他社台形・円錐ペーパーとの違い、純正品選びの注意点をまとめました。'
 pubDate: '2026-10-24'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hoonkichin/cabinet/karita/kwf-185-100-main1.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'dripper'

@@ -2,6 +2,7 @@
 title: 挽きムラでコーヒーが不味いなら。カリタ ナイスカットGで「安定した美味さ」を手に入れた話
 description: 挽きムラでコーヒーが不味いとお悩みの方へ。カリタのグラインダーは均一な挽き目で雑味のない、安定した一杯を実現します。自宅コーヒーの質を劇的に向上させる高コスパモデル。美味しいコーヒーを始めましょう。
 pubDate: '2026-08-14'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/gbft-ltd/cabinet/image11/ve-sz60-t120_1.jpg?_ex=600x600
 genre: coffee
 mediaType: grinder

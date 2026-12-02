@@ -2,6 +2,7 @@
 title: EPEIOS 電気ケトルで淹れる一杯。香りが日常を彩る、自宅の至福コーヒー術
 description: EPEIOS電気ケトルの特徴と使い方を解説！自宅でのハンドドリップコーヒーを安定させる精密な湯温管理と細口ノズルを掘り下げ、スペックやメリット・デメリットを紹介します。
 pubDate: '2026-07-13'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mpowjapan/cabinet/cp004/sp/cp004.jpg?_ex=600x600
 genre: coffee
 mediaType: kettle

@@ -2,6 +2,7 @@
 title: 'コモディティ生豆 vs 大容量ブラジル業務用コーヒー豆 徹底比較！どっちを選ぶべき？'
 description: 'コモディティコーヒーの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-18'
+updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alphasynodia/cabinet/07891189/wholesale_coffee/ws_br_no2_sc1718cr.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

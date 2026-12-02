@@ -2,6 +2,7 @@
 title: 'コーヒー豆 ハワイ コナ エクストラファンシー 200g vs ハワイコナコーヒー レガリア 200g 徹底比較！どっちを選ぶべき？'
 description: 'ハワイコナ エクストラファンシーの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-23'
+updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/keycomr/cabinet/item/06994934/tc122000.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

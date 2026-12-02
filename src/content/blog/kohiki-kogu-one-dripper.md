@@ -2,6 +2,7 @@
 title: 一杯の贅沢。珈琲考具 ワンドリッパーでゆっくり味わう、豊かなコーヒー暮らし
 description: 「珈琲考具 ワンドリッパー」で自宅コーヒーの抽出を安定させ、毎日クリアな味わいを実現。日々の抽出の課題解決、手入れのしやすさ、コスパまで、具体的なメリットとスペックを解説します。
 pubDate: '2026-07-12'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_gold/simomura-kihan/minikuru/42158.png?_ex=600x600
 genre: coffee
 mediaType: dripper

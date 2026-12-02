@@ -2,6 +2,7 @@
 title: '「浅煎り苦手」が激変！珈琲きゃろっと エチオピアで毎日の朝が変わる'
 description: '珈琲きゃろっとの浅煎りコーヒー豆 エチオピア イルガチェフェは、華やかなフローラル香と柑橘系の酸味、フルーティーな甘みが魅力。自宅で本格的なスペシャルティコーヒーを、冷めても美味しいクリーンな味わいで楽しめます。'
 pubDate: '2026-08-30'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mellowcoffee/cabinet/07316465/07551229/043_main1.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

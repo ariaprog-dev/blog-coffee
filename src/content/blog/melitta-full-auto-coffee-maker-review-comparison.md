@@ -2,6 +2,7 @@
 title: 'メリタ全自動コーヒーメーカー：台形ドリッパーが導く「安定クリア」な一杯の秘密'
 description: 'メリタ全自動コーヒーメーカーの特徴と抽出構造を徹底解説。なぜその形状と機能で味がブレないのか？抽出メカニズムと日々の使い勝手、競合比較から価値ある選択のポイントを整理する。'
 pubDate: '2026-09-19'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/melittajapan/cabinet/biiino/item/new-main-image/imgrc0131909646.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'machine'

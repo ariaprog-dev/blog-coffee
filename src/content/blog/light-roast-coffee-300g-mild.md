@@ -2,6 +2,7 @@
 title: 浅煎りコーヒー豆は酸っぱくない？苦味を抑えて甘みを引き出す抽出ガイド
 description: 「浅煎りコーヒー豆は酸っぱい」という誤解を解消！商品名「浅煎りコーヒー豆は酸っぱくない」のレビューとスペックを徹底解説。Amazonから購入可能。フルーティーな酸味と複雑な甘みが織りなす、あなたの新しいコーヒー体験がここから始まります。
 pubDate: '2026-08-12'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/coffeebaka/cabinet/2019/imgrc0082131311.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

@@ -2,6 +2,7 @@
 title: 'タイムモア C3 手挽きミル選び方ガイド｜S2C660臼刃の特徴とC2・セラミック刃比較'
 description: '世界的大ヒット手挽きミル「TIMEMORE（タイムモア）C3 / C3S」完全選び方ガイド！特許S2C660臼刃の粉砕メカニズム、セラミック刃や旧型C2との微粉量・挽き心地比較表、抽出器具別クリック数早見表から水洗い厳禁の分解メンテまで徹底解説。'
 pubDate: '2026-09-29'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/smartkitchen/cabinet/25/s10011927-001.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'grinder'

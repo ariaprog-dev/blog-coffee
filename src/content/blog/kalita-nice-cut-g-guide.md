@@ -2,6 +2,7 @@
 title: 'カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較'
 description: '家庭用電動コーヒーミルの最高峰「カリタ（Kalita）ナイスカットG」完全選び方ガイド！業務用直系の鋭利なカッティング刃、毎分400回転の低速グラインドによる摩擦熱防止、ネクストGやみるっことの徹底比較表、静電気対策から日常メンテナンスまで完全解説。'
 pubDate: '2026-10-09'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mitenekakakubamboo/cabinet/03168880/03952843/04062394/61119.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'grinder'

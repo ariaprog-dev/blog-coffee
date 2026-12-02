@@ -2,6 +2,7 @@
 title: 「ブレンドコーヒー500g」を細挽きで淹れる！温度と挽き目で味が激変するってホント？
 description: 「自家焙煎 ブレンドコーヒー 500g（豆・中細挽き）」は、自宅で濃厚なコクと深い甘みを追求する方に適したコーヒー豆です。細挽きドリップの特性を活かすこのブレンドの選び方、メリット・デメリットについて客観的に解説します。
 pubDate: '2026-08-03'
+updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/liberty55/cabinet/biiino/item/main-image/20260724123324_1.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

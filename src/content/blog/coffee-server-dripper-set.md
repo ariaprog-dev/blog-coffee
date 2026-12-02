@@ -2,6 +2,7 @@
 title: コーヒードリップセットで味がブレる？初心者でも失敗しない淹れ方ガイド
 description: 自宅ドリップコーヒーの味、安定しない？「コーヒードリップセット（耐熱ガラスサーバー＆ドリッパー）」は、抽出の不安定さを解消し、毎日安定した味わいを再現。その仕組みと実力を徹底レビュー。
 pubDate: '2026-08-08'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/daysunny/cabinet/13460032/imgrc0128595442.jpg?_ex=600x600
 genre: coffee
 mediaType: dripper

@@ -2,6 +2,7 @@
 title: '水出しアイスコーヒーパックの選び方ガイド｜焙煎度・浸漬時間・1杯単価を比較'
 description: '冷蔵庫に入れるだけで楽しめる水出しアイスコーヒーバッグの選定基準を解説。雑味を抑える焙煎度・推奨浸漬時間・大容量パックのコスパを比較します。'
 pubDate: '2026-10-12'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1200/1202-4r.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

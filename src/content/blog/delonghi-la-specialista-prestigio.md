@@ -2,6 +2,7 @@
 title: デロンギ ラ・スペシャリスタ・プレスティージオで。豆から香る、至福カフェ時間
 description: 「自宅コーヒーの味が安定しない」「温度管理が面倒」そんな悩みに。デロンギ ラ・スペシャリスタ・プレスティージオは、豆から挽けるグラインダー付きで安定抽出を実現します。本格エスプレッソやカフェラテ、ラテアートも自宅で簡単に。その魅力を徹底解説。
 pubDate: '2026-07-09'
+updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/delonghi/cabinet/06618479/item/ec9155j/0132126088.jpg?_ex=600x600'
 genre: エスプレッソ・マシン
 sidebarProducts:

@@ -2,6 +2,7 @@
 title: 【浅煎りコーヒー福袋】エチオピア、キリマンジャロ…飲み比べで好みの味を見つける！
 description: 「自分好みのコーヒーが見つからない」そんな悩みを解決！エチオピアやキリマンジャロなど人気銘柄の飲み比べセットの特徴を比較解説。香りや味の違いを比較し、あなただけの「好みの一杯」を見つけ出す具体的なメリットを解説します。
 pubDate: '2026-07-22'
+updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/speciltycoffeesoh/cabinet/asa/asa-niga-1.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

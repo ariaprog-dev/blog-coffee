@@ -2,6 +2,7 @@
 title: IGURAMUリッチブレンド2kg徹底解説。日常使いのコスパとコクを検証
 description: IGURAMUリッチブレンド2kgはレビューで価格以上の真価を徹底解説！バランスの取れた深煎り味わい、安定抽出、深みとコクが毎日のコーヒー体験を格上げ。大容量で高品質を求める方に最適です。
 pubDate: '2026-07-21'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/chimoto-coffee/cabinet/09411363/10923117/oiri-1-2set/oiri_1-2set_01.jpg?_ex=600x600
 genre: coffee
 mediaType: beans

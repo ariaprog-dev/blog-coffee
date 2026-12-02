@@ -2,6 +2,7 @@
 title: 'スタバ コーヒー豆の選び方ガイド｜ハウスブレンド・エスプレッソ等の特徴比較'
 description: 'スターバックス（スタバ）家庭用コーヒー豆の味わいマップを整理。ハウスブレンドやパイクプレイス・深煎りエスプレッソのロースト別特性を比較解説します。'
 pubDate: '2026-10-08'
+updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/baby-alice/cabinet/kirk-esp-2.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'
