@@ -2,6 +2,7 @@
 title: '自宅ラテアートが劇的に変わる？ミルクピッチャーの素材と形状に隠された泡立ちの科学'
 description: '自宅でカフェのようなラテアートを楽しみたい人へ。このステンレス製ミルクピッチャーがなぜキメ細かいフォームミルクを作れるのか、素材や注ぎ口の設計思想から深掘り。初心者でも失敗しにくいコツと選び方を解説する。'
 pubDate: '2026-09-20'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/unibuyoutdoor/cabinet/compass1742340912.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'grinder'
@@ -34,7 +35,7 @@ sidebarProducts:
 
 このピッチャーを使用することで、ミルクの泡立ちが安定する。特に注目すべきは、その素材と形状に隠された泡立ちの科学と、繊細なラテアートを可能にする注ぎ口の設計にある。
 
-手軽に本格的なラテアートを楽しむための第一歩として、ミルクピッチャー350ml 600ml 900mlが強力な味方となるだろう。
+手軽に本格的なラテアートを楽しむための第一歩として、ミルクピッチャー350ml 600ml 900mlが強力な味方となるだろう。（※350mlと600mlの容量サイズ選びに特化した比較は「[ミルクピッチャー 350ml vs 600ml 徹底比較](/blog/milk-pitcher-latte-art-350ml-vs-comparison/)」、本記事では素材と注ぎ口形状による泡立ちの違いを中心に解説します）
 
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">

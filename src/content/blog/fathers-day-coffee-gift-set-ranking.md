@@ -1,7 +1,8 @@
 ---
-title: '【2026年最新】父の日 コーヒー ギフト セットおすすめ人気ランキング4選を徹底比較！'
+title: '父の日コーヒーギフトセット4選比較｜ドリップバッグ・豆・飲み比べの選び方'
 description: '父の日 コーヒー ギフト セットの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-06'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/meissen/cabinet/meissencoffee/mcof_gift_20dp_1.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'

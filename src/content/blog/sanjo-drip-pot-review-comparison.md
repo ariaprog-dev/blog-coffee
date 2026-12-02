@@ -24,10 +24,6 @@ sidebarProducts:
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u4bj1.ve2q5131.g00u4bj1.ve2q6a6e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff152137-tsubame%2F10001936%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff152137-tsubame%2Fi%2F10002002%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f152137-tsubame/cabinet/12425458/tb378-10001936-s-r.jpg?_ex=600x600'
     microCopy: '詳細を見る'
-  - title: '【ふるさと納税】HARIO 点滴式水出しコーヒー器具「スロードリップブリューワーハリオ 雫」［SBS-5B］｜ハリオ 耐熱 ガラス キッチン 日用品 キッチン用品 日本製 おしゃれ かわいい 点滴式 水出し コーヒー お茶 ギフト プレゼント お祝 _BE40'
-    url: 'https://hb.afl.rakuten.co.jp/hgc/g00s6nv1.ve2q5786.g00s6nv1.ve2q6d3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082040-koga%2F5701-30043016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082040-koga%2Fi%2F10000848%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
-    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/i3/5701-43016-01.jpg?_ex=600x600'
-    microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
 
