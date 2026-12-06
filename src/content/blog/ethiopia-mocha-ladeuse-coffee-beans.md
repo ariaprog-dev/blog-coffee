@@ -4,6 +4,7 @@ description: 自宅コーヒーの悩みを「エチオピアモカ」で解決�
 pubDate: '2026-07-27'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/0600/0647-15r.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:roast-origin

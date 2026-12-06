@@ -5,6 +5,7 @@ pubDate: '2026-07-28'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/cocopla/cabinet/item/005/cxy0120e0001_a001.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'dripper'
 tags:
   - 'angle:comparison'

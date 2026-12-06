@@ -4,6 +4,7 @@ description: '自家焙煎コーヒー豆1kgの大容量セットを無駄なく
 pubDate: '2026-10-19'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06805952/1bn106.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/mamekohboh/cabinet/mame_gazou/06805952/1bn106.jpg?_ex=600x600'

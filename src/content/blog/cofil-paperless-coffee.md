@@ -5,6 +5,7 @@ pubDate: '2026-07-09'
 updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/imaritogei/cabinet/07150405/08790323/imgrc0125411876.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: dripper
 tags:
 - angle:brewing-science

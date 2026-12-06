@@ -4,6 +4,7 @@ description: 毎日のコーヒーのマンネリ打破に役立つ大容量2kg�
 pubDate: '2026-07-19'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f282260-awaji/cabinet/kakou2/at14003s01.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:flavor-daily

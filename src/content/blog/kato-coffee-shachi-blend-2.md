@@ -5,6 +5,7 @@ pubDate: '2026-07-06'
 updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f231002-nagoya/cabinet/frp_goods/frp036/24058954.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:roast-origin

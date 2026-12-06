@@ -4,6 +4,7 @@ description: 'グルメコーヒー豆専門 加藤珈琲店のブレンド2種�
 pubDate: '2026-09-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/2600/2630-10w.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 tags:
   - 'angle:review'

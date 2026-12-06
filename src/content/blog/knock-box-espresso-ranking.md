@@ -5,6 +5,7 @@ pubDate: '2026-10-03'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alphaespace-usa/cabinet/img25/2009024.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:ranking'

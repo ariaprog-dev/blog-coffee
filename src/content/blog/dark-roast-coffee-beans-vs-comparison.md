@@ -5,6 +5,7 @@ pubDate: '2026-10-21'
 updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/auc-koten/cabinet/co-koten-001_1_01.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/auc-koten/cabinet/co-koten-001_1_01.jpg?_ex=600x600'

@@ -5,6 +5,7 @@ pubDate: '2026-09-07'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/most/st3870-1.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 tags:
   - 'angle:beginner'

@@ -4,6 +4,7 @@ description: 'KONOサイフォンのランプ芯は、安定した抽出温度�
 pubDate: '2026-09-10'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tobidasu-baisenjo/cabinet/shouhin01/07871280/09325562/imgrc0150793912.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 tags:
   - 'angle:brewing-science'

@@ -5,6 +5,7 @@ pubDate: '2026-10-18'
 updatedDate: '2026-11-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alphasynodia/cabinet/07891189/wholesale_coffee/ws_br_no2_sc1718cr.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/alphasynodia/cabinet/07891189/wholesale_coffee/ws_br_no2_sc1718cr.jpg?_ex=600x600'

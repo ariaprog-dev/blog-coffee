@@ -5,6 +5,7 @@ pubDate: '2026-09-09'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/daisen-coffee/cabinet/items/09268149/11585518/409-00.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 tags:
   - 'angle:comparison'

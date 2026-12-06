@@ -5,6 +5,7 @@ pubDate: '2026-07-26'
 updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f072036-koriyama/cabinet/d_202610/59021250_01_web_s.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:roast-origin

@@ -14,7 +14,7 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	readingTime?: number;
 };
 
-const { title, description, pubDate, updatedDate, heroImage, genre, sidebarProducts, faq, rating, headings = [], readingTime } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, genre, noindex, sidebarProducts, faq, rating, headings = [], readingTime } = Astro.props;
 
 // 本文中にFAQ（よくある質問）見出しが存在する場合はアコーディオンとの二重表示を防止
 const hasBodyFaq = (headings || []).some((h) => /よくある質問|FAQ|Frequently Asked/i.test(h.text || ''));
@@ -53,10 +53,10 @@ const products = rawProducts.map((p, idx) => ({
 	imageUrl: p.imageUrl || (idx === 0 ? heroImage : defaultProducts[idx % defaultProducts.length]?.imageUrl)
 }));
 
-// 過去の投稿（最新記事・今見ている記事を除く10件）を取得
-const allPosts = (await getCollection('blog')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+// 過去の投稿（最新記事・今見ている記事・noindex記事を除く10件）を取得
+const allPosts = (await getCollection('blog'))
+	.filter((post) => !post.data.noindex)
+	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const currentId = Astro.url.pathname.split('/').filter(Boolean).pop();
 const normalizedPathname = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 const isBlogArticle = /^\/blog\/[^/]+/.test(Astro.url.pathname);
@@ -142,7 +142,7 @@ const relatedPosts = Array.from(
 
 <html lang="ja">
 	<head>
-		<BaseHead title={title} description={description} heroImage={heroImage} pubDate={pubDate} updatedDate={updatedDate} faq={faq} rating={rating} products={products} />
+		<BaseHead title={title} description={description} heroImage={heroImage} pubDate={pubDate} updatedDate={updatedDate} noindex={noindex} faq={faq} rating={rating} products={products} />
 		<style>
 			main {
 				width: 100%;

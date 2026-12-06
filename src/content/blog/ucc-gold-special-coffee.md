@@ -4,6 +4,7 @@ description: 'UCC上島珈琲ゴールドスペシャルは、芳醇な香りと
 pubDate: '2026-08-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/cocodecow/cabinet/271/664055.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 tags:
   - 'angle:comparison'

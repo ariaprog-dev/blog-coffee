@@ -5,6 +5,7 @@ pubDate: '2026-07-21'
 updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/chimoto-coffee/cabinet/09411363/10923117/oiri-1-2set/oiri_1-2set_01.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:flavor-daily

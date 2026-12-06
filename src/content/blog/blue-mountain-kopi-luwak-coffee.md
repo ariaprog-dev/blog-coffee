@@ -4,6 +4,7 @@ description: 「ブルーマウンテン＆コピ・ルアク 高級コーヒー
 pubDate: '2026-08-11'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/komi-coffee/cabinet/03865770/imgrc0115435796.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:roast-origin

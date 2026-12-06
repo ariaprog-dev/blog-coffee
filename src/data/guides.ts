@@ -333,6 +333,7 @@ export function filterPostsForGuide(
 	limit = 6
 ): CollectionEntry<'blog'>[] {
 	const scored = posts
+		.filter((post) => !post.data.noindex)
 		.map((post) => {
 			const text = `${post.id} ${post.data.title}`.toLowerCase();
 			const mediaType = post.data.mediaType || '';

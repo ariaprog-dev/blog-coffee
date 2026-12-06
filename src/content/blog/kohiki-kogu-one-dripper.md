@@ -5,6 +5,7 @@ pubDate: '2026-07-12'
 updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_gold/simomura-kihan/minikuru/42158.png?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: dripper
 tags:
 - angle:flavor-daily

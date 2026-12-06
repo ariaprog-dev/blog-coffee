@@ -4,6 +4,7 @@ description: 「プレミアム高級コーヒー豆16種飲み比べセット�
 pubDate: '2026-07-23'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/0400/0403-20r.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:comparison

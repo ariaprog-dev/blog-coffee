@@ -4,6 +4,7 @@ description: 'メリタ全自動コーヒーメーカー「アロマフレッシ
 pubDate: '2026-09-22'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/homeshop/cabinet/kadenb28/s5406-mel-9123_1.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:comparison'

@@ -5,6 +5,7 @@ pubDate: '2026-10-24'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hoonkichin/cabinet/karita/kwf-185-100-main1.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'dripper'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/hoonkichin/cabinet/karita/kwf-185-100-main1.jpg?_ex=600x600'

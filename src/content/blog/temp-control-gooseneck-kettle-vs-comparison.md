@@ -5,6 +5,7 @@ pubDate: '2026-10-13'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/015/main-77678.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'kettle'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/015/main-77678.jpg?_ex=600x600'

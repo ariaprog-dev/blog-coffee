@@ -4,6 +4,7 @@ description: '「深煎り＝苦いだけ」ではない！深煎りお試し福
 pubDate: '2026-07-28'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/thum/new1t/autumn3set_t.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 tags:
   - 'angle:comparison'

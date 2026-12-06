@@ -4,6 +4,7 @@ description: '自宅やアウトドアで本格エスプレッソを楽しみた
 pubDate: '2026-09-24'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/esports/cabinet/6000-196/6000000144016.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:comparison'

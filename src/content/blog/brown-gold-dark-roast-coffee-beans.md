@@ -4,6 +4,7 @@ description: '深煎りコーヒー豆の「苦すぎる」「エグみが出る
 pubDate: '2026-07-28'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/dripcoffee/cabinet/it01/0400003329496_ne2.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 tags:
   - 'angle:roast-origin'

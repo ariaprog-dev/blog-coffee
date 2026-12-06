@@ -4,6 +4,7 @@ description: 「コーヒー豆1 5kg福袋」でいつもの味が劇的に変�
 pubDate: '2026-08-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/coffeeyasan/cabinet/b/09467470/shiru-new2309.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:comparison

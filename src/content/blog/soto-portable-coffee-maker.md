@@ -4,6 +4,7 @@ description: 'SOTO ポータブルコーヒーメーカーST-930を詳しく解�
 pubDate: '2026-08-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/002/main-26862.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'dripper'
 tags:
   - 'angle:beginner'

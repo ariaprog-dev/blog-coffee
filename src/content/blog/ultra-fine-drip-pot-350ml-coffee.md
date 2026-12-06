@@ -4,6 +4,7 @@ description: 極細3 4mmノズル ドリップポットで、ハンドドリッ�
 pubDate: '2026-07-29'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f152137-tsubame/cabinet/henreihin4/10002610_m.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: kettle
 tags:
 - angle:brewing-science

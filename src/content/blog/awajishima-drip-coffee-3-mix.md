@@ -4,6 +4,7 @@ description: ドリップコーヒーファクトリー淡路島アソートは�
 pubDate: '2026-07-06'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/longlife-global/cabinet/08208996/08211510/imgrc0113115449.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:flavor-daily

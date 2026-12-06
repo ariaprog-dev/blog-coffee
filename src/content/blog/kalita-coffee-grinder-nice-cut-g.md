@@ -5,6 +5,7 @@ pubDate: '2026-08-14'
 updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/gbft-ltd/cabinet/image11/ve-sz60-t120_1.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: grinder
 tags:
 - angle:review

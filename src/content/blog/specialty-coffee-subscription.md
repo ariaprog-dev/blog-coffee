@@ -3,10 +3,10 @@ title: PostCoffee（ポストコーヒー）の特徴と評判を徹底検証！
 description: 国内外30店以上の有名ロースターから好みに合わせて届くPostCoffee（ポストコーヒー）。無料AIコーヒー診断の仕組み、届く豆の特徴、他社サブスクとの違いや解約条件の比較表まで詳しく解説します。
 pubDate: '2026-07-21'
 updatedDate: '2026-12-02'
-heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/karuizawa_selection9.jpg?_ex=600x600
+heroImage: /ogp-default.png
 genre: coffee
 mediaType: beans
-featured: true
+noindex: true
 tags:
 - angle:flavor-daily
 - coffee-beans
@@ -20,8 +20,8 @@ faq:
   answer: 注文時やコーヒー診断時に、「豆のまま」「ハンドドリップ用（中挽き）」「フレンチプレス用（粗挽き）」「エアロプレス用（中細挽き）」「水出し用」など、手持ちの抽出器具に合わせた挽き目を自由に指定可能です。さらにドリップバッグ形式を選択することもできるため、ミルをお持ちでない初心者からこだわり派まで柔軟に対応しています。
 sidebarProducts:
 - title: PostCoffee スペシャルティコーヒー定期便
-  url: https://hb.afl.rakuten.co.jp/hgc/g00ty7i1.ve2q5f57.g00ty7i1.ve2q6719/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruyamacoffee%2Fmost020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruyamacoffee%2Fi%2F10000222%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
-  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/karuizawa_selection9.jpg?_ex=600x600
+  url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPostCoffee%20%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%86%E3%82%A3%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E5%AE%9A%E6%9C%9F%E4%BE%BF%2F
+  imageUrl: /ogp-default.png
   microCopy: 診断して自分好みの豆を試す
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -43,7 +43,7 @@ sidebarProducts:
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/maruyamacoffee/cabinet/item/karuizawa_selection9.jpg?_ex=600x600" alt="PostCoffee スペシャルティコーヒー定期便" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="/ogp-default.png" alt="PostCoffee スペシャルティコーヒー定期便" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">☕ 専門エディター厳選</span><span style="color: #64748b; font-size: 0.75rem;">雑味ゼロ・高精度抽出</span></div>
@@ -137,7 +137,7 @@ PostCoffeeは、飲む量や抽出器具に合わせて分量を柔軟に調整�
 
 ---
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/postcoffee-subscription-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ブルーマウンテン選べる定期便 vs くるりカフェオリジナルドリップ 徹底比較！どっちを選ぶべき？</a> ／ <a href="/blog/french-press-double-wall-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">フレンチプレス ダブルウォールの選び方ガイド｜保温力・微粉対策・おすすめ3選</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/guide/beans/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー豆の基礎知識（品種・産地・精製法・グレード）</a> ／ <a href="/blog/french-press-double-wall-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">フレンチプレス ダブルウォールの選び方ガイド｜保温力・微粉対策・おすすめ3選</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>PostCoffee スペシャルティコーヒー定期便</strong></div>

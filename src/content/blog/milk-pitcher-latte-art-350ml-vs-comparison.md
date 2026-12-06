@@ -5,6 +5,7 @@ pubDate: '2026-09-28'
 updatedDate: '2026-12-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/happylab/cabinet/item/05979376/compass1664347853.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:comparison'

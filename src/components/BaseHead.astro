@@ -15,6 +15,7 @@ interface Props {
 	type?: 'website' | 'article';
 	pubDate?: Date;
 	updatedDate?: Date;
+	noindex?: boolean;
 	faq?: Array<{ question: string; answer: string }>;
 	rating?: { score: number; count: number };
 	products?: Array<{ title: string; url: string; imageUrl?: string; price?: number }>;
@@ -28,7 +29,6 @@ const isAbout = normalizedPath === '/about/';
 const isArchive = normalizedPath === '/archive/';
 const isGuideHub = normalizedPath === '/guide/';
 const isGuideSubpage = normalizedPath.startsWith('/guide/') && !isGuideHub;
-const isNoindex = isArchive || normalizedPath.startsWith('/404');
 
 const { 
 	title, 
@@ -38,10 +38,13 @@ const {
 	type = Astro.url.pathname.includes('/blog/') || isGuideSubpage ? 'article' : 'website',
 	pubDate, 
 	updatedDate,
+	noindex = false,
 	faq,
 	rating,
 	products
 } = Astro.props;
+
+const isNoindex = Boolean(noindex) || isArchive || normalizedPath.startsWith('/404');
 
 const resolvedImageUrl = heroImage
 	? new URL(heroImage, Astro.site || Astro.url).toString()
@@ -277,7 +280,6 @@ if (isHome) {
 )}
 <meta name="google-site-verification" content="aj3MDKAk2rGfFa3kIAgTPxsHvkBmoJy45c0Z-NJkMbc" />
 <meta name="robots" content={isNoindex ? 'noindex, follow' : 'max-image-preview:large'} />
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5244593798922699" crossorigin="anonymous"></script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <link rel="icon" type="image/png" href="/favicon.png" />

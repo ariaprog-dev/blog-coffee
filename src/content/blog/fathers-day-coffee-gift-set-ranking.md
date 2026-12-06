@@ -5,6 +5,7 @@ pubDate: '2026-10-06'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/meissen/cabinet/meissencoffee/mcof_gift_20dp_1.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/meissen/cabinet/meissencoffee/mcof_gift_20dp_1.jpg?_ex=600x600'

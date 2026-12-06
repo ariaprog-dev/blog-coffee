@@ -4,6 +4,7 @@ description: 自宅で「コーヒー豆 珈琲豆は温度で味が変わる」
 pubDate: '2026-08-05'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mellowcoffee/cabinet/07316465/07434623/010_main1.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:brewing-science

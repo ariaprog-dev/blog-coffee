@@ -7,9 +7,9 @@ import FormattedDate from '../components/FormattedDate.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 import { GUIDE_PAGES } from '../data/guides';
 
-const posts = (await getCollection('blog')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+const posts = (await getCollection('blog'))
+	.filter((post) => !post.data.noindex)
+	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 // 編集部厳選の看板キラー記事（featured: true の記事を featuredOrder 順に取得）
 const featuredPosts = posts
@@ -21,11 +21,11 @@ const gridPosts = posts;
 
 const genres = [
 	{ id: 'all', label: 'すべて' },
-	{ id: 'コーヒー豆・粉', label: '☕ コーヒー豆・粉' },
-	{ id: 'ミル・グラインダー', label: '⚙ ミル・グラインダー' },
-	{ id: 'ドリッパー・器具', label: '🫗 ドリッパー・器具' },
-	{ id: 'ケトル・ポット', label: '🫖 ケトル・ポット' },
-	{ id: 'エスプレッソ・マシン', label: '☕️ エスプレッソ・マシン' },
+	{ id: 'beans', label: '☕ コーヒー豆・粉' },
+	{ id: 'grinder', label: '⚙ ミル・グラインダー' },
+	{ id: 'dripper', label: '🫗 ドリッパー・器具' },
+	{ id: 'kettle', label: '🫖 ケトル・ポット' },
+	{ id: 'machine', label: '☕️ エスプレッソ・マシン' },
 ];
 
 const mediaBadgeMap: Record<string, { label: string; icon: string }> = {
@@ -603,7 +603,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 						<div class="featured-header">
 							<div class="featured-header-top">
 								<h2 class="featured-heading">👑 編集部厳選の決定版ガイド</h2>
-								<span class="swipe-hint">スワイプで全6件 ➔</span>
+								<span class="swipe-hint">スワイプで全{featuredPosts.length}件 ➔</span>
 							</div>
 							<p class="featured-subheading">初めての一杯から極上の抽出器具まで。珈琲暮らし編集部が自信を持って推す必読レビュー</p>
 						</div>
@@ -619,7 +619,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 											class="featured-card-item"
 											data-title={post.data.title}
 											data-description={post.data.description}
-											data-genre={post.data.genre || ''}
+											data-genre={post.data.mediaType || post.data.genre || ''}
 										>
 											<div class="featured-ribbon">
 												{ribbonLabel}
@@ -680,7 +680,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 									class="post-card article-item"
 									data-title={post.data.title}
 									data-description={post.data.description}
-									data-genre={post.data.genre || ''}
+									data-genre={post.data.mediaType || post.data.genre || ''}
 								>
 									<div class="card-img-wrap">
 										{post.data.heroImage && (

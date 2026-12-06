@@ -5,6 +5,7 @@ pubDate: '2026-07-13'
 updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mpowjapan/cabinet/cp004/sp/cp004.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: kettle
 tags:
 - angle:review

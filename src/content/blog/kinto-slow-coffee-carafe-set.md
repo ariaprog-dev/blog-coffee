@@ -4,6 +4,7 @@ description: 'KINTO SLOW COFFEE STYLE コーヒーカラフェセット 300mlは
 pubDate: '2026-08-30'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/e-goods/cabinet/th/ry1104900_th.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'dripper'
 tags:
   - 'angle:flavor-daily'

@@ -4,6 +4,7 @@ description: Amazonで2kg大容量コスパコーヒー豆を徹底レビュー�
 pubDate: '2026-08-13'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/dripcoffee/cabinet/it01/4571621611730_a.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:comparison

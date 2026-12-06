@@ -5,6 +5,7 @@ pubDate: '2026-08-08'
 updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/daysunny/cabinet/13460032/imgrc0128595442.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: dripper
 tags:
 - angle:beginner

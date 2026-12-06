@@ -5,6 +5,7 @@ pubDate: '2026-09-30'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f152048-sanjo/cabinet/sanjof/10000_4/imgrc0103201400.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'kettle'
 tags:
   - 'angle:comparison'

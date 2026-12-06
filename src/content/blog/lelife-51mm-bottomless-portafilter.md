@@ -4,6 +4,7 @@ description: デロンギEC0680に対応する51mmボトムレスポルタフィ
 pubDate: '2026-08-31'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gerbera-global/cabinet/08976190/ger0270.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:brewing-science'

@@ -5,6 +5,7 @@ pubDate: '2026-07-05'
 updatedDate: '2026-11-30'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/sakuracl/cabinet/syokuhin/09253289/11693701/imgrc0108700668.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: beans
 tags:
 - angle:flavor-daily

@@ -5,6 +5,7 @@ pubDate: '2026-10-17'
 updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f453838-aya/cabinet/krr/19-20_01.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'beans'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/f453838-aya/cabinet/krr/19-20_01.jpg?_ex=600x600'

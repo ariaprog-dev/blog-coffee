@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 const _blogDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'src/content/blog');
 const _postLastmodMap = new Map();
+const _noindexPaths = new Set();
 let _latestLastmodMs = 0;
 
 function _toIsoDate(raw) {
@@ -33,12 +34,16 @@ function _collectBlogDates(dir, prefix = '') {
 		const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
 		if (!fmMatch) continue;
 		const fm = fmMatch[1];
+		const slug = `${prefix}${entry.name.replace(/\.(md|mdx)$/i, '')}`;
+		if (/^noindex:\s*true\b/m.test(fm)) {
+			_noindexPaths.add(`/blog/${slug}/`);
+			_noindexPaths.add(`/blog/${slug.toLowerCase()}/`);
+		}
 		const updatedMatch = fm.match(/^updatedDate:\s*(.+)$/m);
 		const pubMatch = fm.match(/^pubDate:\s*(.+)$/m);
 		const chosen = _toIsoDate(updatedMatch?.[1]) || _toIsoDate(pubMatch?.[1]);
 		if (!chosen) continue;
 		if (chosen.ms > _latestLastmodMs) _latestLastmodMs = chosen.ms;
-		const slug = `${prefix}${entry.name.replace(/\.(md|mdx)$/i, '')}`;
 		_postLastmodMap.set(`/blog/${slug}/`, chosen.iso);
 		_postLastmodMap.set(`/blog/${slug.toLowerCase()}/`, chosen.iso);
 	}
@@ -81,7 +86,19 @@ const _fallbackLastmodIso = _latestLastmodMs > 0 ? new Date(_latestLastmodMs).to
 export default defineConfig({
 	site: 'https://coffeegurasi.ariawriter.com',
 	integrations: [mdx(), sitemap({
-		filter: (page) => !page.includes('/archive/') && !page.includes('/404') && !page.includes('/contact/') && !page.includes('/privacy/') && !page.includes('/disclaimer/'),
+		filter: (page) => {
+			if (page.includes('/archive/') || page.includes('/404') || page.includes('/contact/') || page.includes('/privacy/') || page.includes('/disclaimer/')) {
+				return false;
+			}
+			try {
+				let pathname = decodeURIComponent(new URL(page).pathname);
+				if (!pathname.endsWith('/')) pathname += '/';
+				if (_noindexPaths.has(pathname) || _noindexPaths.has(pathname.toLowerCase())) {
+					return false;
+				}
+			} catch {}
+			return true;
+		},
 		serialize(item) {
 			let _pathname = new URL(item.url).pathname;
 			try { _pathname = decodeURIComponent(_pathname); } catch {}

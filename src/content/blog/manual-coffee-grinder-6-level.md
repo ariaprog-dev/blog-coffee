@@ -5,6 +5,7 @@ pubDate: '2026-08-07'
 updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/3ushop/cabinet/z001-z999/z001-z999-04/lt0813052ec13.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: grinder
 tags:
 - angle:brewing-science

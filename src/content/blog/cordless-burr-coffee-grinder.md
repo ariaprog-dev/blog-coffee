@@ -5,6 +5,7 @@ pubDate: '2026-07-11'
 updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/superdeal/cabinet/12592494/12696131/imgrc0340341815.jpg?_ex=600x600
 genre: coffee
+noindex: true
 mediaType: grinder
 tags:
 - angle:beginner
