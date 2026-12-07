@@ -185,7 +185,7 @@ U字型の注ぎ口は液だれしにくく、ストレスなく注げる配慮�
 
 ただし、食洗機での使用は避けるよう注意書きがあるため、手洗いが前提となる点は割り切りが必要だ。価格も手頃で、フレンチプレスを気軽に試してみたい人に適している。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aeropress-coffee-maker-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準</a> ／ <a href="/blog/kono-siphon-lampwick-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">KONOサイフォンランプ芯で変わる抽出体験 本格コーヒーの秘密</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aeropress-coffee-maker-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>XANDW ステンレス製フレンチプレス 350ml</strong></div>

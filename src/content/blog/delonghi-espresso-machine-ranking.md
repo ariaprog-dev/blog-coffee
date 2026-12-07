@@ -174,7 +174,7 @@ sidebarProducts:
 | 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | デロンギ公式 楽天市場店 |
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/knock-box-espresso-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】ノックボックス エスプレッソ用おすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/delonghi-la-specialista-prestigio/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">デロンギ ラ・スペシャリスタ・プレスティージオで。豆から香る、至福カフェ時間</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/melitta-full-auto-coffee-maker-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">メリタ全自動コーヒーメーカー：台形ドリッパーが導く「安定クリア」な一杯の秘密</a> ／ <a href="/blog/kalita-nice-cut-g-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>デロンギ スティローザ エスプレッソ カプチーノメーカー</strong></div>

@@ -123,7 +123,7 @@ HARIO スロードリップブリューワー 雫（SBS-5B）は、難しい湯�
 
 一滴ずつゆっくりと抽出される様子を眺める時間も含めて楽しめ、出来上がったコーヒーはえぐみの少ないまろやかな飲み口に仕上がります。夏のアイスコーヒーはもちろん、年間を通してクリアで甘みのある水出しコーヒーを自宅の定番にしたい場合に有力な選択肢となるでしょう。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/sanjo-drip-pot-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">極細ノズルが導く理想の抽出：燕三条製ドリップポット深掘り</a> ／ <a href="/blog/cold-brew-iced-coffee-pack-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">水出しアイスコーヒーパックの選び方ガイド｜焙煎度・浸漬時間・1杯単価を比較</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kaldi-mild-coffee-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カルディ「マイルドカルディ」の真価：定番が選ばれる理由と自宅コーヒーの最適解</a> ／ <a href="/blog/french-press-double-wall-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">フレンチプレス ダブルウォールの選び方ガイド｜保温力・微粉対策・おすすめ3選</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>HARIO ウォータードリップサーバー 雫 SBS-5B</strong></div>

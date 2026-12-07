@@ -161,7 +161,7 @@ VDIR-02-B V60ドリップイン は、単なる初心者向けの安価なセッ
 
 朝の静かなキッチンで、ケトルから立ち上る湯気とともに粉がふっくらと膨らむ瞬間。スパイラルリブを伝って澄んだ琥珀色の液体がサーバーへと落ちていく時間を、この相棒とともにぜひ楽しんでほしい。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/coffee-dripper-types-comparison-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【徹底比較】コーヒードリッパーの種類と味の違い完全ガイド！ペーパー・ネル・金属・陶器・V60の選び方</a> ／ <a href="/blog/coffee-server-dripper-set/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒードリップセットで味がブレる？初心者でも失敗しない淹れ方ガイド</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/coffee-dripper-types-comparison-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【徹底比較】コーヒードリッパーの種類と味の違い完全ガイド！ペーパー・ネル・金属・陶器・V60の選び方</a> ／ <a href="/blog/fellow-coffee-kettle-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">FELLOW Stagg ドリップケトル vs 温度調節電気ケトル 徹底比較！どっちを選ぶべき？</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>VDIR-02-B V60ドリップイン</strong></div>

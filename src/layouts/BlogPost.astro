@@ -6,7 +6,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
-import { getRecommendedGuidesForPost } from '../data/guides';
+import { getRecommendedGuidesForPost, GUIDE_PAGES } from '../data/guides';
 
 type Props = CollectionEntry<'blog'>['data'] & {
 	genre?: string;
@@ -44,8 +44,8 @@ const validSidebarProducts = (sidebarProducts || []).filter(
 	(p) => p && typeof p.url === 'string' && p.url.trim().length > 0
 );
 const rawProducts = validSidebarProducts.length > 0
-	? validSidebarProducts.slice(0, 3)
-	: defaultProducts;
+	? validSidebarProducts.slice(0, 1)
+	: defaultProducts.slice(0, 1);
 
 // 各商品に imageUrl が未指定の場合は heroImage または defaultProducts でフォールバック
 const products = rawProducts.map((p, idx) => ({
@@ -1721,10 +1721,10 @@ const relatedPosts = Array.from(
 									{relatedPosts.map((post) => (
 										<a href={`/blog/${post.id}/`} class="related-article-card">
 											<div class="related-article-image-box">
-												{post.data.heroImage ? (
+												{post.data.heroImage && post.data.heroImage.startsWith('/') ? (
 													<img src={post.data.heroImage} alt={post.data.title} loading="lazy" />
 												) : (
-													<div class="related-article-placeholder">RECOMMEND</div>
+													<div class="related-article-placeholder">☕ 珈琲暮らし</div>
 												)}
 											</div>
 											<div class="related-article-content">
@@ -1840,55 +1840,20 @@ const relatedPosts = Array.from(
 							</div>
 						</div>
 
-						<!-- 広告2: 汎用アフィリエイトプレースホルダー -->
-						{products && products.length > 1 && (
-						<div class="sidebar-widget ad-widget">
-							<div class="ad-label">SPONSORED</div>
-								<a href={products[1].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-card">
-									{products[1].imageUrl && (
-										<span class="sidebar-product-image-link">
-											<img src={products[1].imageUrl} alt={products[1].title} class="sidebar-product-image" />
-										</span>
-									)}
-									<span class="sidebar-product-title-link">
-										{products[1].title}
-									</span>
-									{products[1].price && (
-										<div class="sidebar-product-price">
-											{products[1].price.toLocaleString()}円
-										</div>
-									)}
-									<span class="banner-button">
-										{products[1].microCopy || '詳細を見る'}
-									</span>
-								</a>
+						<!-- おうちコーヒー基礎知識ガイド -->
+						<div class="sidebar-widget">
+							<h4>📖 おうちコーヒー基礎知識</h4>
+							<ul>
+								{GUIDE_PAGES.map((g) => (
+									<li>
+										<a href={g.href}>{g.icon} {g.shortTitle}：{g.badge}</a>
+									</li>
+								))}
+							</ul>
+							<div class="sidebar-archive-link-container">
+								<a href="/guide/" class="sidebar-more-link">基礎知識トップ ➔</a>
+							</div>
 						</div>
-						)}
-
-						<!-- 広告3: 最下部追従広告 -->
-						{products && products.length > 2 && (
-						<div class="sidebar-widget ad-widget">
-							<div class="ad-label">SPONSORED</div>
-								<a href={products[2].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-card">
-									{products[2].imageUrl && (
-										<span class="sidebar-product-image-link">
-											<img src={products[2].imageUrl} alt={products[2].title} class="sidebar-product-image" />
-										</span>
-									)}
-									<span class="sidebar-product-title-link">
-										{products[2].title}
-									</span>
-									{products[2].price && (
-										<div class="sidebar-product-price">
-											{products[2].price.toLocaleString()}円
-										</div>
-									)}
-									<span class="banner-button">
-										{products[2].microCopy || '詳細を見る'}
-									</span>
-								</a>
-						</div>
-						)}
 						</div>
 					</div>
 				</aside>

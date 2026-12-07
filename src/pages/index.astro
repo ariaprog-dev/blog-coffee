@@ -645,7 +645,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 															{media.icon} {media.label}
 														</span>
 													)}
-													{post.data.genre && (
+													{post.data.genre && post.data.genre !== 'coffee' && (
 														<span class="badge-genre">{post.data.genre}</span>
 													)}
 												</div>
@@ -708,7 +708,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 													{media.icon} {media.label}
 												</span>
 											)}
-											{post.data.genre && (
+											{post.data.genre && post.data.genre !== 'coffee' && (
 												<span class="badge-genre">{post.data.genre}</span>
 											)}
 										</div>

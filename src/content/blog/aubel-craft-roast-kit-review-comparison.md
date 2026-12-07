@@ -2,6 +2,8 @@
 title: '自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由'
 description: 'アウベルクラフト遠赤コーヒー焙煎キットは、手軽に自家焙煎を楽しみたい人に最適な逸品だ。その独特の設計思想と抽出科学から、安定した豆の膨らみとクリアな風味を生み出すメカニズムを深掘りし、リアルな使用感とコストパフォーマンスを解説する。'
 pubDate: '2026-09-21'
+updatedDate: '2026-12-07'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f232165-tokoname/cabinet/item3/10833667/tkdh-002_s01.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'
@@ -107,6 +109,18 @@ sidebarProducts:
 
 また、火力の調整と豆の焼け具合の判断には、ある程度の経験が必要だ。ガスコンロの直火で行うため、火力は自分で調整し、豆の色や香り、ハゼ音を聞き分けながら焙煎の進行具合を見極める必要がある。これは、自動で温度管理してくれる電動焙煎機とは異なり、まさに「職人の技」が求められる部分だ。
 
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">🔥 自家焙煎15年の視点：直火＋遠赤ネットの理屈とチャフ対策</p>
+<p style="margin: 0 0 12px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">管理人は手網や自作プロパンガス式ドラム焙煎機を15年運用してきましたが、<strong>穴あきのパンチングメタル筒でそのまま直火焙煎をすると、炎の強弱が豆に直接当たって焼き加減が安定しにくい</strong>という壁にぶつかりました（のちにステンレス板シリンダーによる伝導熱ベースへ作り直して解決）。その点、本製品が「風防＋遠赤ネット」で炎の直撃を和らげつつ、「四角いカゴ＋内部の羽根」で強制的に豆を撹拌する設計は、直火手回しの弱点を構造面で補う合理的なアプローチと言えます。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 10px 0;">
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
+<img src="/images/original/roaster-chaff-after-roast.webp" alt="直火ドラム焙煎後にバーナー周辺へ落ちたチャフの実例写真" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">ガス火の上で網や筒を回すとチャフが熱源周りへ落ちやすい。コンロ周りの掃除や事前ケアが大切。</figcaption>
+</figure>
+</div>
+<p style="margin: 0; font-size: 0.87rem; line-height: 1.7; color: #475569;">またガスコンロ上での直火・網式焙煎はチャフがコンロ周りへ落ちやすいため、焼く前の水洗いなどの工夫や換気が味と清掃の両面で効いてきます（手網・直火焙煎の下準備は <a href="/guide/home-roasting/" style="color: #92400e; text-decoration: underline;">手網焙煎・自家焙煎の始め方ガイド</a> もあわせて参照ください。なお本記事のアウベルクラフト製品の仕様解説は公式・公開情報に基づくものです）。</p>
+</div>
+
 この作業はデメリットではなく、自分の手で豆と向き合い、五感を活用して焼き上げるプロセスは、自家焙煎の魅力の一つである。
 
 最初は多少の失敗もあるかもしれないが、何度か試すうちに自分なりのコツを掴み、理想の焼き加減を見つけられるはずだ。この手間こそが、コーヒーへの愛着を深め、一杯の価値を高めてくれる。
@@ -147,7 +161,7 @@ sidebarProducts:
 
 初期投資（最新の寄付金額・販売価格は各ショップで確認）は一般的な器具に比べると高めだが、このキットが提供する焙煎体験とコーヒー生活の質の向上を考慮すると、検討する価値は十分にある。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【2026年最新】家庭用焙煎機 自家焙煎おすすめ人気ランキング2選を徹底比較！</a> ／ <a href="/blog/kaldi-mild-coffee-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カルディ「マイルドカルディ」の真価：定番が選ばれる理由と自宅コーヒーの最適解</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方</a> ／ <a href="/blog/green-coffee-beans-roast-1kg-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器</strong></div>

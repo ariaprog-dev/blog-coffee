@@ -35,9 +35,36 @@ import Layout from '../layouts/BlogPost.astro';
 				ただ、オーブントースター焙煎は1回の焙煎に時間がかかってしまうこと（22分ほど）がネックとなり、もう少し手早く、かつ思い通りの火力で焼ける別の方法を模索するようになりました。
 			</p>
 			<p>
-				そうして行き着いたのが現在使っている、<strong>プロパンガス式のタコ焼き機を改造した自作焙煎機</strong>です。<br />
-				十分な火力と細かなガス圧コントロールができるようになり、浅煎りのすっきりした酸味から深煎りのしっかりした苦味まで、自分好みの焙煎度で毎日飲む豆を手軽にローストしています。
+				そうして行き着いたのが現在使っている、<strong>プロパンガス式のタコ焼き機をベースに組み上げた自作焙煎機</strong>です。<br />
+				新品のたこ焼き機から鉄板を外し、U字バーナーの筐体上に回転ドラムと上部の駆動モーターを配置し、下側の差し込み口から温度計を入れてシリンダー内の温度をリアルタイムで測れるようにしました。
 			</p>
+			<p>
+				製作当初はパンチングメタル製のドラム（直火式）で焼いていましたが、直火では火力のわずかな振れやチャフの影響を受けて仕上がりが安定せず、後に<strong>ステンレス板でシリンダーを作り直して伝導熱メイン（半熱風式風）</strong>へ改良したことで、浅煎りのすっきりした酸味から深煎りのしっかりした苦味まで安定して再現できるようになりました。
+			</p>
+
+			<div class="roaster-gallery">
+				<figure class="roaster-card">
+					<img src="/images/original/roaster-base-takoyaki-plate.webp" alt="改造ベースとなった新品のプロパンガス用たこ焼き機（鉄板装着状態）" loading="lazy" />
+					<figcaption>ベースにした新品のプロパンガス式たこ焼き機（鉄板を外して熱源筐体として活用）</figcaption>
+				</figure>
+				<figure class="roaster-card">
+					<img src="/images/original/roaster-base-burner-unit.webp" alt="鉄板を外した状態のU字ガスバーナーとガスコック部" loading="lazy" />
+					<figcaption>鉄板を外した本体内部のU字バーナーとガスコック（火力調整の要）</figcaption>
+				</figure>
+				<figure class="roaster-card">
+					<img src="/images/original/roaster-perforated-drum-setup.webp" alt="パンチングメタル製ドラム・上部モーター・下部温度計差し込み口の設置状態" loading="lazy" />
+					<figcaption>初期仕様のパンチングメタル製ドラム搭載時（上部が回転モーター、下側から温度計を挿入）</figcaption>
+				</figure>
+				<figure class="roaster-card">
+					<img src="/images/original/roaster-chaff-after-roast.webp" alt="焙煎直後にバーナー周辺や筐体底へ大量に飛び散ったコーヒー豆のチャフ" loading="lazy" />
+					<figcaption>焙煎直後の筐体内。無加工・直火系はチャフが大量に飛び散るため後処理と防火意識が不可欠</figcaption>
+				</figure>
+			</div>
+
+			<div class="safety-notice">
+				<strong>⚠️ 自作・改造に関する安全・法令上の注意：</strong>
+				本ページで紹介しているオーブントースターやガス機器を用いた試作・運用は、過去の個人的検証の記録であり、<strong>家電やガス器具の改造・無資格での配管接続・無換気での屋内焙煎を推奨するものではありません</strong>。温度過昇防止装置の無効化やガス流路への加工は火災・感電・ガス漏れ・一酸化炭素中毒などの重大事故や関係法令上の問題につながる危険があるため、安全基準を満たした市販の家庭用焙煎機または手網をご使用ください。
+			</div>
 
 			<h3>当ブログの発信方針とこだわり</h3>
 			<ul>
@@ -153,5 +180,44 @@ import Layout from '../layouts/BlogPost.astro';
 	}
 	.btn-archive:hover, .btn-contact:hover {
 		transform: translateY(-2px);
+	}
+	.roaster-gallery {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 1rem;
+		margin: 1.5rem 0;
+	}
+	.roaster-card {
+		margin: 0;
+		border: 1px solid #e2e8f0;
+		border-radius: 10px;
+		overflow: hidden;
+		background: #ffffff;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+	}
+	.roaster-card img {
+		width: 100%;
+		height: 220px;
+		object-fit: cover;
+		display: block;
+	}
+	.roaster-card figcaption {
+		padding: 0.65rem 0.85rem;
+		font-size: 0.82rem;
+		line-height: 1.5;
+		color: #475569;
+		background: #f8fafc;
+		border-top: 1px solid #e2e8f0;
+	}
+	.safety-notice {
+		margin: 1.25rem 0 2rem;
+		padding: 1rem 1.2rem;
+		background: #fff7ed;
+		border: 1px solid #fed7aa;
+		border-left: 4px solid #c2410c;
+		border-radius: 8px;
+		font-size: 0.88rem;
+		line-height: 1.7;
+		color: #7c2d12;
 	}
 </style>

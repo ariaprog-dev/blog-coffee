@@ -142,7 +142,7 @@ Melitta 全自動コーヒーメーカーは、コーヒーを淹れる手間を
 
 もしあなたが、自宅で手軽に、しかし妥協のない味わいのコーヒーを求めているなら、Melitta 全自動コーヒーメーカーが、あなたのコーヒーライフに新たな扉を開いてくれるはずだ。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aeropress-coffee-maker-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準</a> ／ <a href="/blog/outin-nano-espresso-machine-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">Outin Nanoでどこでも本格エスプレッソの秘密を解剖する</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/delonghi-espresso-machine-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">デロンギ エスプレッソマシン4モデル比較｜全自動・半自動の選び方と機能差</a> ／ <a href="/blog/kaldi-mild-coffee-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カルディ「マイルドカルディ」の真価：定番が選ばれる理由と自宅コーヒーの最適解</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>メリタ アロマフレッシュ ミル付 全自動</strong></div>

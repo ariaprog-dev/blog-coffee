@@ -154,7 +154,7 @@ sidebarProducts:
 | 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 8coffee 楽天市場店 |
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/commodity-coffee-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コモディティ生豆 vs 大容量ブラジル業務用コーヒー豆 徹底比較！どっちを選ぶべき？</a> ／ <a href="/blog/luxury-coffee-beans-gift-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">高級コーヒー豆ギフトの選び方ガイド｜銘柄（ブルーマウンテン・ゲイシャ）と贈る相手別基準</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由</a> ／ <a href="/blog/noda-horo-round-stocker-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">野田琺瑯ラウンドストッカー：コーヒー豆の鮮度を守る逸品を徹底レビュー</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ベトナム RADAR FARM Dungさんのアラビカ カティモール</strong></div>

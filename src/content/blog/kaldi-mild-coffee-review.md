@@ -119,7 +119,7 @@ sidebarProducts:
 
 コーヒー豆に求めるものが「安定した美味しさ」「優れたコストパフォーマンス」「どんなシーンにも合う万能性」であるならば、マイルドカルディを一度試してみてほしい。きっとあなたのコーヒーライフの新たな基準になるはずだ。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/brazil-dark-roast-coffee-beans-400g/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【カフェオレ＆急冷アイス特化】ブラジル深煎り400gの真価！ミルクに負けない濃厚コクと抽出黄金比</a> ／ <a href="/blog/guramu-luxury-fresh-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">GURAMUで毎日淹れたてを味わう贅沢。香りとコクがコーヒー生活を豊かにする理由</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/noda-horo-round-stocker-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">野田琺瑯ラウンドストッカー：コーヒー豆の鮮度を守る逸品を徹底レビュー</a> ／ <a href="/blog/hario-v60-drip-in-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハリオV60ドリップイン徹底解説。円すい形スパイラルリブの抽出科学と失敗しない淹れ方</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>カフェカルディ ドリップ マイルドカルディ 3袋セット</strong></div>

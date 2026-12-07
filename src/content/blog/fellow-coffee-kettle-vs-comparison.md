@@ -154,7 +154,7 @@ EKG PROが約1250gなのに対し、こちらは<strong>約530g</strong>と半�
 
 FELLOW フェロー ケトル Stagg Pour-Over Kettle 1リットル (楽天)
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/epeios-electric-kettle-home-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">EPEIOS 電気ケトルで淹れる一杯。香りが日常を彩る、自宅の至福コーヒー術</a> ／ <a href="/blog/sanjo-drip-pot-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">極細ノズルが導く理想の抽出：燕三条製ドリップポット深掘り</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/hario-v60-drip-in-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハリオV60ドリップイン徹底解説。円すい形スパイラルリブの抽出科学と失敗しない淹れ方</a> ／ <a href="/blog/kalita-wave-dripper-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ウェーブドリッパー4モデル比較｜ガラス・銅・ステンレス別の選び方</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>Stagg Pour-Over Kettle</strong></div>

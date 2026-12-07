@@ -161,7 +161,7 @@ sidebarProducts:
 
 ---
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/japan-porlex-coffee-mill-ii-pro-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【一生モノのアウトドア珈琲】ポーレックス コーヒーミルII プロの真価！丸洗い＆携帯性で選ぶ手挽きミル</a> ／ <a href="/blog/timemore-c3-hand-grinder-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">タイムモア C3 手挽きミル選び方ガイド｜S2C660臼刃の特徴とC2・セラミック刃比較</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/timemore-c3-hand-grinder-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">タイムモア C3 手挽きミル選び方ガイド｜S2C660臼刃の特徴とC2・セラミック刃比較</a> ／ <a href="/blog/kalita-nice-cut-g-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ポーレックス コーヒーミル2 プロフェッショナル</strong></div>

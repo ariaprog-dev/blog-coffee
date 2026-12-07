@@ -30,7 +30,7 @@ const siblingGuides = GUIDE_PAGES.filter((g) => g.id !== currentGuideId);
 				{relatedPosts.map((post) => (
 					<a href={`/blog/${post.id}/`} class="guide-related-card">
 						<div class="guide-related-thumb">
-							{post.data.heroImage ? (
+							{post.data.heroImage && post.data.heroImage.startsWith('/') ? (
 								<img src={post.data.heroImage} alt={post.data.title} loading="lazy" />
 							) : (
 								<span>☕</span>
