@@ -41,15 +41,15 @@ const {
 			</div>
 
 			<div class="field-row">
-				<label class="field-label">
+				<span class="field-label">
 					1杯の豆使用量：<strong data-out="grams-val">15g</strong>
-				</label>
-				<input type="range" min="10" max="22" step="1" value="15" data-in="grams" class="range-input" />
+				</span>
+				<input type="range" min="10" max="22" step="1" value="15" data-in="grams" aria-label="1杯のコーヒー豆使用量（グラム）" class="range-input" />
 				<span class="field-hint">※当ブログ標準目安は 1杯=15g（マグ1杯）</span>
 			</div>
 
 			<div class="field-row">
-				<label class="field-label">月間の飲む日数</label>
+				<span class="field-label">月間の飲む日数</span>
 				<div class="pill-group">
 					<button type="button" class="pill-btn" data-days="20">平日中心 (20日)</button>
 					<button type="button" class="pill-btn is-active" data-days="30">毎日 (30日)</button>
@@ -58,7 +58,7 @@ const {
 
 			<div class="field-row">
 				<label class="check-row">
-					<input type="checkbox" checked data-in="include-paper" />
+					<input type="checkbox" checked data-in="include-paper" aria-label="ペーパーフィルター代を含める" />
 					<span>ペーパーフィルター代（+約3円/杯）を含める</span>
 				</label>
 			</div>
@@ -67,17 +67,17 @@ const {
 		<div class="input-panel">
 			<h4 class="panel-title">2. 豆・外食の価格設定</h4>
 			<div class="field-row">
-				<label class="field-label">生豆 1kg 価格（自家焙煎）</label>
+				<span class="field-label">生豆 1kg 価格（自家焙煎）</span>
 				<div class="num-unit-wrap">
-					<input type="number" min="500" max="15000" step="100" value="2400" data-in="green-price" class="num-input" />
+					<input type="number" min="500" max="15000" step="100" value="2400" data-in="green-price" aria-label="生豆1kgの価格（円）" class="num-input" />
 					<span class="unit-label">円 / 1kg</span>
 				</div>
 			</div>
 
 			<div class="field-row">
-				<label class="field-label">
+				<span class="field-label">
 					焙煎時の歩留まり（焼き上がり重量）：<strong data-out="yield-val">82%</strong>
-				</label>
+				</span>
 				<div class="pill-group">
 					<button type="button" class="pill-btn" data-yield="86">浅煎り (86%)</button>
 					<button type="button" class="pill-btn is-active" data-yield="82">中煎り (82%)</button>
@@ -88,25 +88,25 @@ const {
 
 			<div class="mini-inputs-2col">
 				<div class="field-row">
-					<label class="field-label">専門店豆 (200g)</label>
+					<span class="field-label">専門店豆 (200g)</span>
 					<div class="num-unit-wrap">
-						<input type="number" min="300" max="5000" step="50" value="1100" data-in="shop-price" class="num-input" />
+						<input type="number" min="300" max="5000" step="50" value="1100" data-in="shop-price" aria-label="専門店豆200gの価格（円）" class="num-input" />
 						<span class="unit-label">円</span>
 					</div>
 				</div>
 				<div class="field-row">
-					<label class="field-label">外食・コンビニ (1杯)</label>
+					<span class="field-label">外食・コンビニ (1杯)</span>
 					<div class="num-unit-wrap">
-						<input type="number" min="80" max="1200" step="10" value="150" data-in="cafe-price" class="num-input" />
+						<input type="number" min="80" max="1200" step="10" value="150" data-in="cafe-price" aria-label="外食・コンビニコーヒー1杯の価格（円）" class="num-input" />
 						<span class="unit-label">円</span>
 					</div>
 				</div>
 			</div>
 
 			<div class="field-row">
-				<label class="field-label">大容量市販豆 (1kg)</label>
+				<span class="field-label">大容量市販豆 (1kg)</span>
 				<div class="num-unit-wrap">
-					<input type="number" min="600" max="10000" step="100" value="2200" data-in="bulk-price" class="num-input" />
+					<input type="number" min="600" max="10000" step="100" value="2200" data-in="bulk-price" aria-label="大容量市販豆1kgの価格（円）" class="num-input" />
 					<span class="unit-label">円 / 1kg</span>
 				</div>
 			</div>
@@ -133,12 +133,12 @@ const {
 				<div class="payback-stat">
 					<span class="stat-label">初期器具代（任意調整可）</span>
 					<div class="num-unit-wrap">
-						<input type="number" min="0" max="300000" step="1000" value="4000" data-in="gear-cost" class="num-input" />
+						<input type="number" min="0" max="300000" step="1000" value="4000" data-in="gear-cost" aria-label="初期器具代（円）" class="num-input" />
 						<span class="unit-label">円</span>
 					</div>
 				</div>
 				<div class="payback-stat is-highlight">
-					<span class="stat-label">外食・コンビニから切り替えで年間差額</span>
+					<span class="stat-label">外食・コンビニから自家焙煎へ切替で年間差額</span>
 					<strong class="stat-big" data-out="yearly-save-cafe">+0円</strong>
 					<span class="stat-sub" data-out="payback-cafe">回収期間：-</span>
 				</div>
