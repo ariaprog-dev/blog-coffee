@@ -1,0 +1,647 @@
+---
+export interface Props {
+	compact?: boolean;
+	showFullPageLink?: boolean;
+}
+
+const {
+	compact = false,
+	showFullPageLink = true,
+} = Astro.props;
+---
+
+<section
+	class={`cost-tool-card${compact ? ' is-compact' : ''}`}
+	data-tool="cost-calculator"
+	aria-label="コーヒー1杯単価＆年間コスパシミュレーター"
+>
+	<div class="tool-header">
+		<div class="tool-header-top">
+			<span class="tool-badge">💰 コスパ・生豆歩留まり計算機</span>
+			{compact && showFullPageLink && (
+				<a href="/tools/cost-calculator/" class="tool-full-link">専用ページで詳しく比較 →</a>
+			)}
+		</div>
+		<h3 class="tool-title">コーヒー1杯単価＆年間コスパシミュレーター</h3>
+		<p class="tool-subtitle">
+			生豆自家焙煎の「焙煎後の目減り（歩留まり率）」まで織り込んで、生豆・大容量豆・専門店豆・コンビニ/カフェの1杯原価と年間コスト・器具代の回収期間をリアルに比較できます。
+		</p>
+	</div>
+
+	<div class="cost-controls-grid">
+		<div class="input-panel">
+			<h4 class="panel-title">1. あなたの飲むペース</h4>
+			<div class="field-row">
+				<label class="field-label">1日の杯数</label>
+				<div class="stepper-row">
+					<button type="button" class="step-btn" data-step-cups="-1" aria-label="杯数を減らす">−</button>
+					<span class="step-value" data-out="daily-cups">2杯 / 日</span>
+					<button type="button" class="step-btn" data-step-cups="1" aria-label="杯数を増やす">＋</button>
+				</div>
+			</div>
+
+			<div class="field-row">
+				<label class="field-label">
+					1杯の豆使用量：<strong data-out="grams-val">15g</strong>
+				</label>
+				<input type="range" min="10" max="22" step="1" value="15" data-in="grams" class="range-input" />
+				<span class="field-hint">※当ブログ標準目安は 1杯=15g（マグ1杯）</span>
+			</div>
+
+			<div class="field-row">
+				<label class="field-label">月間の飲む日数</label>
+				<div class="pill-group">
+					<button type="button" class="pill-btn" data-days="20">平日中心 (20日)</button>
+					<button type="button" class="pill-btn is-active" data-days="30">毎日 (30日)</button>
+				</div>
+			</div>
+
+			<div class="field-row">
+				<label class="check-row">
+					<input type="checkbox" checked data-in="include-paper" />
+					<span>ペーパーフィルター代（+約3円/杯）を含める</span>
+				</label>
+			</div>
+		</div>
+
+		<div class="input-panel">
+			<h4 class="panel-title">2. 豆・外食の価格設定</h4>
+			<div class="field-row">
+				<label class="field-label">生豆 1kg 価格（自家焙煎）</label>
+				<div class="num-unit-wrap">
+					<input type="number" min="500" max="15000" step="100" value="2400" data-in="green-price" class="num-input" />
+					<span class="unit-label">円 / 1kg</span>
+				</div>
+			</div>
+
+			<div class="field-row">
+				<label class="field-label">
+					焙煎時の歩留まり（焼き上がり重量）：<strong data-out="yield-val">82%</strong>
+				</label>
+				<div class="pill-group">
+					<button type="button" class="pill-btn" data-yield="86">浅煎り (86%)</button>
+					<button type="button" class="pill-btn is-active" data-yield="82">中煎り (82%)</button>
+					<button type="button" class="pill-btn" data-yield="78">深煎り (78%)</button>
+				</div>
+				<span class="field-hint" data-out="yield-grams-note">生豆1kg → 焙煎豆 約820g（約54杯分）</span>
+			</div>
+
+			<div class="mini-inputs-2col">
+				<div class="field-row">
+					<label class="field-label">専門店豆 (200g)</label>
+					<div class="num-unit-wrap">
+						<input type="number" min="300" max="5000" step="50" value="1100" data-in="shop-price" class="num-input" />
+						<span class="unit-label">円</span>
+					</div>
+				</div>
+				<div class="field-row">
+					<label class="field-label">外食・コンビニ (1杯)</label>
+					<div class="num-unit-wrap">
+						<input type="number" min="80" max="1200" step="10" value="150" data-in="cafe-price" class="num-input" />
+						<span class="unit-label">円</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="field-row">
+				<label class="field-label">大容量市販豆 (1kg)</label>
+				<div class="num-unit-wrap">
+					<input type="number" min="600" max="10000" step="100" value="2200" data-in="bulk-price" class="num-input" />
+					<span class="unit-label">円 / 1kg</span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="comparison-results">
+		<div class="results-head">
+			<h4 class="panel-title">シミュレーション結果（月間 <span data-out="monthly-cups">60</span>杯 / 年間 <span data-out="yearly-cups">720</span>杯）</h4>
+		</div>
+
+		<div class="bar-chart-list" data-out="chart-list"></div>
+
+		<div class="payback-panel">
+			<div class="payback-head">
+				<h4 class="panel-title">3. 初期道具代の回収目安（損益分岐点）</h4>
+				<div class="pill-group">
+					<button type="button" class="pill-btn is-active" data-gear="4000">手網セット (4,000円)</button>
+					<button type="button" class="pill-btn" data-gear="12000">手網＋手挽きミル (12,000円)</button>
+					<button type="button" class="pill-btn" data-gear="45000">電動ミル＋焙煎機 (45,000円)</button>
+				</div>
+			</div>
+			<div class="payback-grid">
+				<div class="payback-stat">
+					<span class="stat-label">初期器具代（任意調整可）</span>
+					<div class="num-unit-wrap">
+						<input type="number" min="0" max="300000" step="1000" value="4000" data-in="gear-cost" class="num-input" />
+						<span class="unit-label">円</span>
+					</div>
+				</div>
+				<div class="payback-stat is-highlight">
+					<span class="stat-label">外食・コンビニから切り替えで年間差額</span>
+					<strong class="stat-big" data-out="yearly-save-cafe">+0円</strong>
+					<span class="stat-sub" data-out="payback-cafe">回収期間：-</span>
+				</div>
+				<div class="payback-stat">
+					<span class="stat-label">専門店豆(200g)から自家焙煎で年間差額</span>
+					<strong class="stat-big" data-out="yearly-save-shop">+0円</strong>
+					<span class="stat-sub" data-out="payback-shop">回収期間：-</span>
+				</div>
+			</div>
+			<p class="cost-footnote">
+				※自家焙煎の原価には生豆価格＋歩留まり目減り＋燃料目安（1杯あたり約1円換算）を織り込んでいます。大容量市販豆は豆価格のみ（業務用商業豆等）の比較目安です。
+			</p>
+		</div>
+	</div>
+</section>
+
+<style>
+	.cost-tool-card {
+		background: linear-gradient(180deg, #fffdf9 0%, #ffffff 100%);
+		border: 1px solid #e7d8c5;
+		border-top: 4px solid #b45309;
+		border-radius: 16px;
+		padding: 1.5rem;
+		margin: 2rem 0;
+		box-shadow: 0 8px 24px -6px rgba(120, 53, 15, 0.08);
+		font-family: 'Noto Sans JP', sans-serif;
+	}
+	.cost-tool-card.is-compact {
+		padding: 1.25rem;
+		margin: 1.75rem 0;
+	}
+	.tool-header-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+		margin-bottom: 0.5rem;
+	}
+	.tool-badge {
+		display: inline-block;
+		background: #fef3c7;
+		color: #78350f;
+		font-size: 0.78rem;
+		font-weight: 700;
+		padding: 0.25rem 0.7rem;
+		border-radius: 999px;
+		border: 1px solid #fde68a;
+	}
+	.tool-full-link {
+		font-size: 0.84rem;
+		font-weight: 700;
+		color: #b45309;
+		text-decoration: none;
+	}
+	.tool-full-link:hover {
+		text-decoration: underline;
+	}
+	.tool-title {
+		margin: 0 0 0.4rem;
+		font-size: 1.28rem;
+		color: #451a03;
+		font-family: 'Noto Serif JP', serif;
+	}
+	.tool-subtitle {
+		margin: 0 0 1.25rem;
+		font-size: 0.9rem;
+		line-height: 1.65;
+		color: #57534e;
+	}
+	.cost-controls-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1rem;
+		margin-bottom: 1.25rem;
+	}
+	.input-panel {
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 12px;
+		padding: 1rem 1.1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.85rem;
+	}
+	.panel-title {
+		margin: 0;
+		font-size: 0.95rem;
+		font-weight: 700;
+		color: #78350f;
+	}
+	.field-row {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+	.field-label {
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: #475569;
+	}
+	.field-hint {
+		font-size: 0.74rem;
+		color: #64748b;
+	}
+	.stepper-row {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
+		background: #f8fafc;
+		border: 1px solid #e2e8f0;
+		border-radius: 8px;
+		padding: 0.25rem 0.45rem;
+		width: fit-content;
+	}
+	.step-btn {
+		width: 30px;
+		height: 30px;
+		border: 1px solid #cbd5e1;
+		background: #ffffff;
+		color: #334155;
+		border-radius: 6px;
+		font-size: 1rem;
+		font-weight: 700;
+		cursor: pointer;
+	}
+	.step-btn:hover {
+		background: #fef3c7;
+		border-color: #b45309;
+	}
+	.step-value {
+		min-width: 4.5rem;
+		text-align: center;
+		font-weight: 700;
+		color: #1e293b;
+		font-size: 0.92rem;
+	}
+	.range-input {
+		width: 100%;
+		accent-color: #b45309;
+		cursor: pointer;
+	}
+	.pill-group {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+	}
+	.pill-btn {
+		appearance: none;
+		border: 1px solid #d6d3d1;
+		background: #ffffff;
+		color: #44403c;
+		padding: 0.36rem 0.65rem;
+		border-radius: 7px;
+		font-size: 0.78rem;
+		font-weight: 600;
+		cursor: pointer;
+		transition: all 0.15s ease;
+	}
+	.pill-btn.is-active {
+		background: #78350f;
+		border-color: #78350f;
+		color: #ffffff;
+	}
+	.check-row {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+		font-size: 0.82rem;
+		color: #334155;
+		cursor: pointer;
+	}
+	.mini-inputs-2col {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.65rem;
+	}
+	.num-unit-wrap {
+		display: flex;
+		align-items: center;
+		gap: 0.35rem;
+	}
+	.num-input {
+		width: 100%;
+		min-width: 0;
+		padding: 0.4rem 0.55rem;
+		border: 1px solid #cbd5e1;
+		border-radius: 7px;
+		font-size: 0.88rem;
+		font-weight: 700;
+		color: #1e293b;
+		background: #f8fafc;
+	}
+	.unit-label {
+		font-size: 0.76rem;
+		color: #64748b;
+		white-space: nowrap;
+	}
+	.comparison-results {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+	}
+	.bar-chart-list {
+		display: flex;
+		flex-direction: column;
+		gap: 0.65rem;
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 12px;
+		padding: 1rem 1.15rem;
+	}
+	.bar-chart-list :global(.cost-row) {
+		display: flex;
+		flex-direction: column;
+		gap: 0.28rem;
+	}
+	.bar-chart-list :global(.cost-row-top) {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+		font-size: 0.86rem;
+	}
+	.bar-chart-list :global(.cost-name) {
+		font-weight: 700;
+		color: #1e293b;
+	}
+	.bar-chart-list :global(.cost-nums) {
+		font-weight: 700;
+		color: #78350f;
+	}
+	.bar-chart-list :global(.cost-track) {
+		width: 100%;
+		height: 12px;
+		background: #f1f5f9;
+		border-radius: 999px;
+		overflow: hidden;
+	}
+	.bar-chart-list :global(.cost-fill) {
+		height: 100%;
+		border-radius: 999px;
+		transition: width 0.25s ease;
+	}
+	.payback-panel {
+		background: #fffbeb;
+		border: 1px solid #fde68a;
+		border-radius: 12px;
+		padding: 1rem 1.15rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.85rem;
+	}
+	.payback-head {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+	.payback-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+		gap: 0.75rem;
+	}
+	.payback-stat {
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 10px;
+		padding: 0.75rem 0.9rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+	}
+	.payback-stat.is-highlight {
+		border-color: #f59e0b;
+		box-shadow: 0 2px 8px rgba(180, 83, 9, 0.08);
+	}
+	.stat-label {
+		font-size: 0.75rem;
+		font-weight: 700;
+		color: #64748b;
+	}
+	.stat-big {
+		font-size: 1.35rem;
+		font-weight: 800;
+		color: #92400e;
+	}
+	.stat-sub {
+		font-size: 0.78rem;
+		font-weight: 600;
+		color: #0369a1;
+	}
+	.cost-footnote {
+		margin: 0;
+		font-size: 0.75rem;
+		line-height: 1.55;
+		color: #64748b;
+	}
+	@media (max-width: 640px) {
+		.cost-tool-card {
+			padding: 1rem;
+		}
+		.mini-inputs-2col {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
+
+<script>
+	function initCostTools() {
+		const roots = document.querySelectorAll<HTMLElement>('[data-tool="cost-calculator"]');
+		roots.forEach((root) => {
+			if (root.dataset.initialized === '1') return;
+			root.dataset.initialized = '1';
+
+			const state = {
+				dailyCups: 2,
+				grams: 15,
+				daysPerMonth: 30,
+				includePaper: true,
+				greenPrice: 2400,
+				yieldPct: 82,
+				shopPrice: 1100,
+				bulkPrice: 2200,
+				cafePrice: 150,
+				gearCost: 4000,
+			};
+
+			const outDailyCups = root.querySelector('[data-out="daily-cups"]')!;
+			const outGramsVal = root.querySelector('[data-out="grams-val"]')!;
+			const outYieldVal = root.querySelector('[data-out="yield-val"]')!;
+			const outYieldNote = root.querySelector('[data-out="yield-grams-note"]')!;
+			const outMonthlyCups = root.querySelector('[data-out="monthly-cups"]')!;
+			const outYearlyCups = root.querySelector('[data-out="yearly-cups"]')!;
+			const outChartList = root.querySelector('[data-out="chart-list"]')!;
+			const outSaveCafe = root.querySelector('[data-out="yearly-save-cafe"]')!;
+			const outPaybackCafe = root.querySelector('[data-out="payback-cafe"]')!;
+			const outSaveShop = root.querySelector('[data-out="yearly-save-shop"]')!;
+			const outPaybackShop = root.querySelector('[data-out="payback-shop"]')!;
+
+			const inGrams = root.querySelector('[data-in="grams"]') as HTMLInputElement;
+			const inPaper = root.querySelector('[data-in="include-paper"]') as HTMLInputElement;
+			const inGreen = root.querySelector('[data-in="green-price"]') as HTMLInputElement;
+			const inShop = root.querySelector('[data-in="shop-price"]') as HTMLInputElement;
+			const inBulk = root.querySelector('[data-in="bulk-price"]') as HTMLInputElement;
+			const inCafe = root.querySelector('[data-in="cafe-price"]') as HTMLInputElement;
+			const inGear = root.querySelector('[data-in="gear-cost"]') as HTMLInputElement;
+
+			function fmtYen(v: number): string {
+				return Math.round(v).toLocaleString('ja-JP') + '円';
+			}
+
+			function calcPayback(gear: number, monthlySave: number): string {
+				if (gear <= 0) return '初期費用 0円（即お得）';
+				if (monthlySave <= 0) return '比較対象の方が割安です';
+				const months = gear / monthlySave;
+				if (months < 1) return `約 ${Math.max(1, Math.round(months * 30))}日 で回収`;
+				return `約 ${months.toFixed(1)}ヶ月 で元が取れる`;
+			}
+
+			function render() {
+				root.querySelectorAll<HTMLElement>('[data-days]').forEach((b) => {
+					b.classList.toggle('is-active', Number(b.dataset.days) === state.daysPerMonth);
+				});
+				root.querySelectorAll<HTMLElement>('[data-yield]').forEach((b) => {
+					b.classList.toggle('is-active', Number(b.dataset.yield) === state.yieldPct);
+				});
+				root.querySelectorAll<HTMLElement>('[data-gear]').forEach((b) => {
+					b.classList.toggle('is-active', Number(b.dataset.gear) === state.gearCost);
+				});
+
+				const monthlyCups = state.dailyCups * state.daysPerMonth;
+				const yearlyCups = monthlyCups * 12;
+				const paperAdd = state.includePaper ? 3 : 0;
+				const roastedGramsFrom1kg = 1000 * (state.yieldPct / 100);
+				const cupsFrom1kgGreen = roastedGramsFrom1kg / state.grams;
+
+				// 1杯あたりの単価（自家焙煎は燃料費約1円/杯を加味）
+				const greenPerCup = state.greenPrice / cupsFrom1kgGreen + 1 + paperAdd;
+				const bulkPerCup = state.bulkPrice / (1000 / state.grams) + paperAdd;
+				const shopPerCup = state.shopPrice / (200 / state.grams) + paperAdd;
+				const cafePerCup = state.cafePrice;
+
+				outDailyCups.textContent = `${state.dailyCups}杯 / 日`;
+				outGramsVal.textContent = `${state.grams}g`;
+				outYieldVal.textContent = `${state.yieldPct}%`;
+				outYieldNote.textContent = `生豆1kg → 焙煎豆 約${Math.round(roastedGramsFrom1kg)}g（約${Math.floor(cupsFrom1kgGreen)}杯分）`;
+				outMonthlyCups.textContent = monthlyCups.toLocaleString('ja-JP');
+				outYearlyCups.textContent = yearlyCups.toLocaleString('ja-JP');
+
+				const items = [
+					{
+						label: '🔥 生豆1kg 自家焙煎',
+						cup: greenPerCup,
+						color: '#b45309',
+					},
+					{
+						label: '📦 大容量市販豆 (1kg)',
+						cup: bulkPerCup,
+						color: '#059669',
+					},
+					{
+						label: '☕ 専門店・カルディ等 (200g)',
+						cup: shopPerCup,
+						color: '#0284c7',
+					},
+					{
+						label: '🏪 コンビニ / カフェ',
+						cup: cafePerCup,
+						color: '#64748b',
+					},
+				];
+
+				const maxCup = Math.max(...items.map((x) => x.cup), 1);
+				outChartList.innerHTML = items
+					.map((item) => {
+						const pct = Math.max(8, Math.round((item.cup / maxCup) * 100));
+						const mo = item.cup * monthlyCups;
+						const yr = item.cup * yearlyCups;
+						return `
+							<div class="cost-row">
+								<div class="cost-row-top">
+									<span class="cost-name">${item.label}</span>
+									<span class="cost-nums">1杯 ${Math.round(item.cup)}円 ／ 月 ${fmtYen(mo)} ／ 年 ${fmtYen(yr)}</span>
+								</div>
+								<div class="cost-track">
+									<div class="cost-fill" style="width:${pct}%;background:${item.color};"></div>
+								</div>
+							</div>
+						`;
+					})
+					.join('');
+
+				const saveCafeMo = (cafePerCup - greenPerCup) * monthlyCups;
+				const saveCafeYr = saveCafeMo * 12;
+				outSaveCafe.textContent = `${saveCafeYr >= 0 ? '+' : ''}${fmtYen(saveCafeYr)}`;
+				outPaybackCafe.textContent = calcPayback(state.gearCost, saveCafeMo);
+
+				const saveShopMo = (shopPerCup - greenPerCup) * monthlyCups;
+				const saveShopYr = saveShopMo * 12;
+				outSaveShop.textContent = `${saveShopYr >= 0 ? '+' : ''}${fmtYen(saveShopYr)}`;
+				outPaybackShop.textContent = calcPayback(state.gearCost, saveShopMo);
+			}
+
+			root.querySelectorAll<HTMLButtonElement>('[data-step-cups]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.dailyCups = Math.min(8, Math.max(1, state.dailyCups + (Number(btn.dataset.stepCups) || 0)));
+					render();
+				});
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-days]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.daysPerMonth = Number(btn.dataset.days) || 30;
+					render();
+				});
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-yield]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.yieldPct = Number(btn.dataset.yield) || 82;
+					render();
+				});
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-gear]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.gearCost = Number(btn.dataset.gear) || 0;
+					inGear.value = String(state.gearCost);
+					render();
+				});
+			});
+
+			inGrams.addEventListener('input', () => {
+				state.grams = Number(inGrams.value) || 15;
+				render();
+			});
+			inPaper.addEventListener('change', () => {
+				state.includePaper = inPaper.checked;
+				render();
+			});
+			inGreen.addEventListener('input', () => {
+				state.greenPrice = Math.max(0, Number(inGreen.value) || 0);
+				render();
+			});
+			inShop.addEventListener('input', () => {
+				state.shopPrice = Math.max(0, Number(inShop.value) || 0);
+				render();
+			});
+			inBulk.addEventListener('input', () => {
+				state.bulkPrice = Math.max(0, Number(inBulk.value) || 0);
+				render();
+			});
+			inCafe.addEventListener('input', () => {
+				state.cafePrice = Math.max(0, Number(inCafe.value) || 0);
+				render();
+			});
+			inGear.addEventListener('input', () => {
+				state.gearCost = Math.max(0, Number(inGear.value) || 0);
+				render();
+			});
+
+			render();
+		});
+	}
+
+	initCostTools();
+	document.addEventListener('astro:page-load', initCostTools);
+</script>

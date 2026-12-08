@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/BlogPost.astro';
 import GuideFooterSection from '../../components/GuideFooterSection.astro';
+import CoffeeCostCalculator from '../../components/tools/CoffeeCostCalculator.astro';
 import '../../styles/guide.css';
 import { HOME_ROASTING_AFFILIATE_LINKS } from '../../data/guides';
 
@@ -248,6 +249,8 @@ const faq = [
 			<li><strong>酸っぱくて青臭い・渋い</strong>：水抜き不足または火力不足（Siセンサー作動）による「芯残り」の可能性が高いです。最初の水抜きを丁寧にしつつ、中盤は火力を落とさず1ハゼまでしっかり温度を上げてください。</li>
 			<li><strong>豆の表面だけ焦げて中が白い</strong>：火に近すぎ・強火すぎ、または手網を振るスピードが遅いサインです。火から少し離し、常に豆が網の中で転がり続けるリズムを保ちます。</li>
 		</ul>
+
+		<CoffeeCostCalculator compact={true} />
 
 		<h2 id="step-up">5. もっと楽に・たくさん焼きたくなったら（焙煎機へ）</h2>
 		<p>

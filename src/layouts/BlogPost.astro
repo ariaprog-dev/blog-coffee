@@ -6,7 +6,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
-import { getRecommendedGuidesForPost, GUIDE_PAGES } from '../data/guides';
+import { getRecommendedGuidesForPost, getRecommendedToolForPost, GUIDE_PAGES } from '../data/guides';
 
 type Props = CollectionEntry<'blog'>['data'] & {
 	genre?: string;
@@ -74,6 +74,9 @@ const currentTags = currentPost?.data.tags || [];
 const recommendedGuides = isBlogArticle
 	? getRecommendedGuidesForPost(currentId || '', title || '', currentMediaType)
 	: [];
+const recommendedTool = isBlogArticle
+	? getRecommendedToolForPost(currentId || '', title || '', currentMediaType)
+	: null;
 
 const currentPrimaryGuide = recommendedGuides[0]?.href;
 const specificTags = currentTags.filter((t) => !t.startsWith('angle:'));
@@ -1504,6 +1507,56 @@ const relatedPosts = Array.from(
 				font-weight: 700;
 				color: #78350f;
 			}
+			.contextual-tool-bar {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 1rem;
+				flex-wrap: wrap;
+				margin-top: 0.9rem;
+				padding: 0.95rem 1.1rem;
+				background: #ffffff;
+				border: 1px solid #fde68a;
+				border-left: 4px solid #b45309;
+				border-radius: 10px;
+				text-decoration: none;
+				transition: border-color 0.16s ease, box-shadow 0.16s ease;
+			}
+			.contextual-tool-bar:hover {
+				border-color: #b45309;
+				box-shadow: 0 4px 12px rgba(120, 53, 15, 0.08);
+			}
+			.contextual-tool-body {
+				flex: 1 1 260px;
+			}
+			.contextual-tool-badge {
+				display: inline-block;
+				font-size: 0.74rem;
+				font-weight: 700;
+				color: #92400e;
+				margin-bottom: 0.2rem;
+			}
+			.contextual-tool-title {
+				font-size: 0.94rem;
+				font-weight: 700;
+				color: #1e293b;
+				margin: 0 0 0.2rem;
+			}
+			.contextual-tool-desc {
+				font-size: 0.8rem;
+				color: #475569;
+				line-height: 1.5;
+				margin: 0;
+			}
+			.contextual-tool-cta {
+				font-size: 0.82rem;
+				font-weight: 700;
+				color: #ffffff;
+				background: #92400e;
+				padding: 0.5rem 0.9rem;
+				border-radius: 8px;
+				white-space: nowrap;
+			}
 			@media (max-width: 640px) {
 				.contextual-guide-grid {
 					grid-template-columns: 1fr;
@@ -1630,6 +1683,16 @@ const relatedPosts = Array.from(
 										</a>
 									))}
 								</div>
+								{recommendedTool && (
+									<a href={recommendedTool.href} class="contextual-tool-bar">
+										<div class="contextual-tool-body">
+											<span class="contextual-tool-badge">{recommendedTool.badge}</span>
+											<div class="contextual-tool-title">{recommendedTool.title}</div>
+											<p class="contextual-tool-desc">{recommendedTool.description}</p>
+										</div>
+										<span class="contextual-tool-cta">{recommendedTool.cta}</span>
+									</a>
+								)}
 							</section>
 						)}
 						{pubDate && (

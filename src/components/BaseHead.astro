@@ -29,6 +29,8 @@ const isAbout = normalizedPath === '/about/';
 const isArchive = normalizedPath === '/archive/';
 const isGuideHub = normalizedPath === '/guide/';
 const isGuideSubpage = normalizedPath.startsWith('/guide/') && !isGuideHub;
+const isToolsHub = normalizedPath === '/tools/';
+const isToolSubpage = normalizedPath.startsWith('/tools/') && !isToolsHub;
 
 const { 
 	title, 
@@ -238,6 +240,101 @@ if (isHome) {
 					"position": 2,
 					"name": "基礎知識",
 					"item": guideHubUrl
+				},
+				{
+					"@type": "ListItem",
+					"position": 3,
+					"name": title,
+					"item": canonicalURL.toString()
+				}
+			]
+		}
+	];
+
+	if (faq && faq.length > 0) {
+		items.push({
+			"@context": "https://schema.org",
+			"@type": "FAQPage",
+			"mainEntity": faq.map((f) => ({
+				"@type": "Question",
+				"name": f.question,
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": f.answer
+				}
+			}))
+		});
+	}
+
+	jsonLd = items;
+} else if (isToolsHub) {
+	const siteOrigin = Astro.site?.toString() || canonicalURL.origin;
+	jsonLd = [
+		{
+			"@context": "https://schema.org",
+			"@type": "CollectionPage",
+			"name": title,
+			"description": description,
+			"url": canonicalURL.toString()
+		},
+		{
+			"@context": "https://schema.org",
+			"@type": "BreadcrumbList",
+			"itemListElement": [
+				{
+					"@type": "ListItem",
+					"position": 1,
+					"name": "ホーム",
+					"item": siteOrigin
+				},
+				{
+					"@type": "ListItem",
+					"position": 2,
+					"name": "便利ツール",
+					"item": canonicalURL.toString()
+				}
+			]
+		}
+	];
+} else if (isToolSubpage) {
+	const siteOrigin = Astro.site?.toString() || canonicalURL.origin;
+	const toolsHubUrl = new URL('/tools/', siteOrigin).toString();
+	const aboutUrl = new URL('/about/', siteOrigin).toString();
+	const items: any[] = [
+		{
+			"@context": "https://schema.org",
+			"@type": "WebApplication",
+			"name": title,
+			"description": description,
+			"url": canonicalURL.toString(),
+			"applicationCategory": "UtilityApplication",
+			"operatingSystem": "All",
+			"offers": {
+				"@type": "Offer",
+				"price": "0",
+				"priceCurrency": "JPY"
+			},
+			"author": {
+				"@type": "Person",
+				"name": "珈琲豆仙人（「珈琲暮らし」管理人）",
+				"url": aboutUrl
+			}
+		},
+		{
+			"@context": "https://schema.org",
+			"@type": "BreadcrumbList",
+			"itemListElement": [
+				{
+					"@type": "ListItem",
+					"position": 1,
+					"name": "ホーム",
+					"item": siteOrigin
+				},
+				{
+					"@type": "ListItem",
+					"position": 2,
+					"name": "便利ツール",
+					"item": toolsHubUrl
 				},
 				{
 					"@type": "ListItem",

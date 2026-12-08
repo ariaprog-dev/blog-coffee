@@ -1,0 +1,51 @@
+---
+import Layout from '../../layouts/BlogPost.astro';
+import DripRecipeCalculator from '../../components/tools/DripRecipeCalculator.astro';
+import '../../styles/guide.css';
+
+const faq = [
+	{
+		question: '「高木まろやか式」で後からお湯を足す（バイパス抽出）と味が薄くなりませんか？',
+		answer:
+			'最初に2分間じっくり蒸らして粉の周囲から高濃度の旨味だけを抽出し、後半の雑味が出始める前にドリップを切り上げてお湯で割る仕組みのため、水っぽくならず雑味だけが抜けたクリーンでまろやかな味になります。',
+	},
+	{
+		question: '浅煎りと深煎りでお湯の温度を変える目安は？',
+		answer:
+			'当ブログでは浅煎りは90〜93℃（華やかな香りと甘みを引き出す）、中〜中深煎りは86〜89℃（バランス重視）、深煎りは82〜85℃（過度な苦味やえぐみを抑える）を標準目安として設定しています。',
+	},
+	{
+		question: '投入湯量より仕上がり量が少なく表示されるのはなぜですか？',
+		answer:
+			'コーヒー粉は自重の約2倍前後のお湯を吸収して粉側に保持するため、225mlのお湯を注いでもサーバーに落ちる量は約195ml前後になります。本計算機ではその吸水ロスも考慮した目安を表示しています。',
+	},
+];
+---
+
+<Layout
+	title="ハンドドリップ抽出レシピ＆タイマー計算機｜高木まろやか式・標準ドリップ対応"
+	description="杯数・カップサイズ・好みの濃さ・焙煎度を選ぶだけで、コーヒー豆(g)・総湯量(ml)・適正湯温(℃)・ステップ別注湯配分を自動計算。高木まろやか式2分蒸らしタイマー内蔵の無料Webツールです。"
+	pubDate={new Date('2026-12-07')}
+	faq={faq}
+>
+	<div class="guide-article">
+		<DripRecipeCalculator defaultMethod="takagi" showFullPageLink={false} />
+
+		<h2>この抽出計算機の使い方と計算基準</h2>
+		<ul>
+			<li><strong>抽出スタイルの切替</strong>：細口ケトル不要の「高木まろやか式」、定番の「標準ハンドドリップ（4投）」、金属フィルター向けの「フレンチプレス」、アイス向けの「水出しコーヒー」をワンタップで切り替えられます。</li>
+			<li><strong>粉とお湯の黄金比（標準 1:15）</strong>：標準マグ1杯あたり「豆15g：投入湯量225ml（仕上がり目安約195ml）」を基準にし、スッキリ（1:16.5）・濃厚（1:13.5）や杯数（1〜6杯）に連動して即座に再計算します。</li>
+			<li><strong>内蔵ガイドタイマー</strong>：高木まろやか式の「2:00 蒸らし静置」や標準ドリップの各投タイミングに合わせて経過時間を表示します。「ステップ通知音」にチェックを入れると切り替え時刻にお知らせ音が鳴ります。</li>
+		</ul>
+
+		<h2>あわせてチェックしたい解説ガイド・器具検証</h2>
+		<ul>
+			<li><a href="/guide/brewing/">抽出理論とおすすめの淹れ方（高木まろやか式の理論詳解）</a></li>
+			<li><a href="/blog/hario-v60-drip-in-review-comparison/">ハリオV60ドリップイン徹底解説｜円すい形スパイラルリブの抽出科学</a></li>
+			<li><a href="/blog/kalita-wave-dripper-ranking/">カリタ ウェーブドリッパー4モデル比較｜素材別の選び方</a></li>
+			<li><a href="/blog/french-press-double-wall-guide/">フレンチプレス ダブルウォールの選び方ガイド</a></li>
+			<li><a href="/blog/hario-cold-brew-dripper-shizuku/">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密</a></li>
+			<li><a href="/tools/cost-calculator/">💰 コーヒー1杯単価＆年間コスパシミュレーターも使う</a></li>
+		</ul>
+	</div>
+</Layout>

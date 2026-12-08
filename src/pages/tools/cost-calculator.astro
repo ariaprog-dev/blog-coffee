@@ -1,0 +1,47 @@
+---
+import Layout from '../../layouts/BlogPost.astro';
+import CoffeeCostCalculator from '../../components/tools/CoffeeCostCalculator.astro';
+import '../../styles/guide.css';
+
+const faq = [
+	{
+		question: '生豆1kgを買っても、焙煎すると何グラムくらいになりますか？',
+		answer:
+			'生豆に含まれる水分が熱で抜けるため、焼き上がり重量は浅煎りで約86%（約860g）、中煎りで約82%（約820g）、深煎りで約78%（約780g）ほどに目減りします。本シミュレーターはこの歩留まりを織り込んで実質1杯単価を算出しています。',
+	},
+	{
+		question: '手網焙煎セットや家庭用焙煎機の初期費用は何ヶ月くらいで回収できますか？',
+		answer:
+			'毎日2杯飲む場合、コンビニコーヒー（150円）から生豆自家焙煎（1杯約48円前後）に切り替えると年間7万円以上の差額が出るため、手網とハンドミル程度（約1〜1.2万円）なら2ヶ月前後で回収できる計算になります。',
+	},
+];
+---
+
+<Layout
+	title="コーヒー1杯単価＆年間コスパシミュレーター｜生豆自家焙煎の歩留まり計算対応"
+	description="1日の杯数・豆使用量(g)・生豆1kg価格・焙煎歩留まり率(78〜86%)から、生豆自家焙煎・大容量市販豆・専門店豆・コンビニ/カフェの1杯原価と年間節約額、器具代の回収月数を計算できる無料Webツールです。"
+	pubDate={new Date('2026-12-07')}
+	faq={faq}
+>
+	<div class="guide-article">
+		<CoffeeCostCalculator showFullPageLink={false} />
+
+		<h2>なぜ「生豆の歩留まり率」を入れる必要があるのか</h2>
+		<p>
+			コーヒー生豆は、焙煎すると水分が蒸発して<strong>重量が約14〜22%ほど軽くなります（歩留まり率 約78〜86%）</strong>。たとえば「生豆1kg＝2,400円」を単純に1,000gで割ると15gあたり36円に見えますが、中煎りで歩留まり82%（焙煎後820g）として計算すると実質は約44円（＋燃料・フィルター目安を加えて約48円）になります。
+		</p>
+		<p>
+			当シミュレーターではこの焙煎時の目減りを正しく反映しているため、自宅での自家焙煎・大容量豆・専門店ブレンド・コンビニコーヒーのコスト差を現実的な数値で比較できます。
+		</p>
+
+		<h2>あわせてチェックしたい自家焙煎・生豆ガイド</h2>
+		<ul>
+			<li><a href="/guide/home-roasting/">手網焙煎・自家焙煎の始め方（100〜150gの適量・直前水洗い・手順）</a></li>
+			<li><a href="/blog/green-coffee-beans-roast-1kg-guide/">コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網との相性</a></li>
+			<li><a href="/blog/aubel-craft-roast-kit-review-comparison/">アウベルクラフト遠赤コーヒー焙煎キット検証レビュー</a></li>
+			<li><a href="/blog/home-coffee-roaster-ranking/">家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の選び方</a></li>
+			<li><a href="/blog/kaldi-mild-coffee-review/">カルディ「マイルドカルディ」の真価と自宅コーヒーの最適解</a></li>
+			<li><a href="/tools/drip-recipe/">🧮 ハンドドリップ抽出レシピ＆タイマー計算機も使う</a></li>
+		</ul>
+	</div>
+</Layout>

@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/BlogPost.astro';
 import GuideFooterSection from '../../components/GuideFooterSection.astro';
+import DripRecipeCalculator from '../../components/tools/DripRecipeCalculator.astro';
 import '../../styles/guide.css';
 
 const faq = [
@@ -93,6 +94,8 @@ const faq = [
 				</div>
 			</div>
 		</div>
+
+		<DripRecipeCalculator compact={true} defaultMethod="takagi" />
 
 		<h2 id="methods-filters">2. 3つの抽出方式とフィルター材質の違い</h2>
 		<p>

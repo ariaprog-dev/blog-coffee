@@ -324,6 +324,60 @@ export function getRecommendedGuidesForPost(
 	];
 }
 
+export interface RecommendedToolLink {
+	href: string;
+	badge: string;
+	title: string;
+	description: string;
+	cta: string;
+}
+
+export function getRecommendedToolForPost(
+	slug: string,
+	title: string,
+	mediaType?: string
+): RecommendedToolLink {
+	const text = `${slug} ${title}`.toLowerCase();
+	if (/cold-brew|水出し/.test(text)) {
+		return {
+			href: '/tools/drip-recipe/?method=coldbrew',
+			badge: '🧊 抽出計算機（水出しモード）',
+			title: '水出しコーヒーの豆量・水量バランス計算機',
+			description: '水出しボトルや点滴式の容量に合わせて、ちょうど良い豆のグラム数をすぐ計算できます。',
+			cta: '水出しレシピを計算 →',
+		};
+	}
+	if (/french-press|フレンチプレス/.test(text)) {
+		return {
+			href: '/tools/drip-recipe/?method=press',
+			badge: '🫖 抽出計算機（フレンチプレス＋4分タイマー）',
+			title: 'フレンチプレス粉量・湯量計算＆4分タイマー',
+			description: 'サーバーの容量に合わせて粉量と湯量を自動算出し、4分間浸漬タイマーもそのまま使えます。',
+			cta: '計算機＆タイマーを開く →',
+		};
+	}
+	if (
+		/roast|green-coffee|生豆|焙煎|kaldi|カルディ|grinder|mill|ミル|ナイスカット|espresso|melitta|stocker/.test(text) ||
+		mediaType === 'grinder' ||
+		mediaType === 'machine'
+	) {
+		return {
+			href: '/tools/cost-calculator/',
+			badge: '💰 実用コスパ計算機',
+			title: 'コーヒー1杯単価＆年間コスパシミュレーター',
+			description: '1日の杯数・豆価格・生豆の焙煎歩留まり(78〜86%)から、1杯あたりの原価と道具代の回収月数を試算できます。',
+			cta: '1杯単価を計算してみる →',
+		};
+	}
+	return {
+		href: '/tools/drip-recipe/',
+		badge: '🧮 抽出計算機＆タイマー',
+		title: 'ハンドドリップ抽出レシピ＆湯量計算機',
+		description: '杯数や好みの濃さに合わせた豆(g)・湯量(ml)・適正湯温(℃)を即算出し、2分蒸らしタイマーも使えます。',
+		cta: 'レシピを計算してみる →',
+	};
+}
+
 /**
  * 各基礎知識ページの下部に表示する関連既存記事を自動抽出する。
  */

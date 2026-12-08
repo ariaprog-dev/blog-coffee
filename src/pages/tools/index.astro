@@ -1,0 +1,102 @@
+---
+import Layout from '../../layouts/BlogPost.astro';
+import '../../styles/guide.css';
+---
+
+<Layout
+	title="おうちコーヒー便利ツール一覧｜抽出レシピ・1杯単価計算機"
+	description="自家焙煎歴15年の管理人が実体験をもとに設計したおうちコーヒー専用無料Webツール。高木まろやか式対応の抽出レシピ＆タイマー計算機と、生豆歩留まり込みの1杯単価・年間コスパシミュレーターを使えます。"
+	pubDate={new Date('2026-12-07')}
+>
+	<div class="guide-article">
+		<div class="guide-lead">
+			<p>
+				毎朝のドリップで「今日何g挽いてお湯は何mlだっけ？」と迷ったり、「生豆から自分で焼くと市販豆と比べてどれくらい節約できるの？」と気になったりしたときに、ブラウザだけですぐ計算できる<strong>「珈琲暮らし」専用の無料Webツール</strong>です。
+			</p>
+		</div>
+
+		<div class="tools-hub-grid">
+			<a href="/tools/drip-recipe/" class="tools-hub-card">
+				<span class="tools-hub-badge">🧮 抽出・タイマー</span>
+				<h2>ハンドドリップ抽出レシピ＆湯量計算機</h2>
+				<p>
+					管理人推しの<strong>「高木まろやか式（2分静置蒸らし＋一気出し＋バイパス希釈）」</strong>や標準ハンドドリップ・フレンチプレス・水出しまで、杯数・サイズ・濃さ・焙煎度に応じた豆量・注湯量・適正湯温を自動算出します。ステップ通知音対応のタイマー付き。
+				</p>
+				<span class="tools-hub-cta">計算機・タイマーを開く →</span>
+			</a>
+
+			<a href="/tools/cost-calculator/" class="tools-hub-card">
+				<span class="tools-hub-badge">💰 原価・コスパ比較</span>
+				<h2>コーヒー1杯単価＆年間コスパシミュレーター</h2>
+				<p>
+					見落とされがちな<strong>「生豆の焙煎による目減り（歩留まり約78〜86%）」</strong>やペーパー代・燃料目安まで織り込んで、生豆自家焙煎・大容量市販豆・専門店豆(200g)・コンビニ/カフェの1杯単価と年間節約額、初期道具代の回収月数を計算できます。
+				</p>
+				<span class="tools-hub-cta">コスパを計算してみる →</span>
+			</a>
+		</div>
+
+		<div class="guide-callout guide-callout-tip">
+			<p class="guide-callout-title">📖 基礎知識ガイドとあわせて活用する</p>
+			<p>
+				計算機の理論背景や失敗しないコツは、<a href="/guide/brewing/">抽出理論とおすすめの淹れ方（高木まろやか式）</a> および <a href="/guide/home-roasting/">手網焙煎・自家焙煎の始め方</a> に詳しくまとめています。
+			</p>
+		</div>
+	</div>
+</Layout>
+
+<style>
+	.tools-hub-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 1.25rem;
+		margin: 1.5rem 0 2rem;
+	}
+	.tools-hub-card {
+		display: flex;
+		flex-direction: column;
+		gap: 0.7rem;
+		padding: 1.4rem;
+		border: 1px solid #e7d8c5;
+		border-top: 4px solid #a16207;
+		border-radius: 14px;
+		background: linear-gradient(180deg, #fffdf9 0%, #ffffff 100%);
+		text-decoration: none;
+		color: inherit;
+		box-shadow: 0 6px 18px -6px rgba(120, 53, 15, 0.1);
+		transition: transform 0.18s ease, box-shadow 0.18s ease;
+	}
+	.tools-hub-card:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 12px 24px -8px rgba(120, 53, 15, 0.18);
+	}
+	.tools-hub-badge {
+		display: inline-block;
+		width: fit-content;
+		background: #fef3c7;
+		color: #78350f;
+		border: 1px solid #fde68a;
+		border-radius: 999px;
+		padding: 0.22rem 0.7rem;
+		font-size: 0.78rem;
+		font-weight: 700;
+	}
+	.tools-hub-card h2 {
+		margin: 0 !important;
+		border: none !important;
+		padding: 0 !important;
+		font-size: 1.18rem !important;
+		color: #451a03 !important;
+	}
+	.tools-hub-card p {
+		margin: 0;
+		font-size: 0.9rem;
+		line-height: 1.7;
+		color: #475569;
+		flex: 1;
+	}
+	.tools-hub-cta {
+		font-size: 0.88rem;
+		font-weight: 700;
+		color: #b45309;
+	}
+</style>
