@@ -77,16 +77,21 @@ sidebarProducts:
 
 カリタ ウェーブドリッパーの主要モデルを比較表にまとめた。それぞれの特徴を把握し、選択の参考とされたい。
 
-| 順位 | 商品名 | 主な特徴 | 価格帯 | おすすめな人 |
+| 順位 | 商品名 | 主な特徴 | 対応フィルター・容量目安 | こんな人向け |
 | :--- | :--- | :--- | :--- | :--- |
-| <strong>第1位</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520WDS-185%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9" target="_blank" rel="noopener noreferrer sponsored">WDS-185 ステンレス製</a> | 安定した抽出、耐久性、手入れのしやすさ、汎用性の高い2〜4人用。<strong>コスパと実用性のバランスに優れる</strong>。 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520WDS-185%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qe941.ve2q513f.g00qe941.ve2q61a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopworld%2F000000114360%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopworld%2Fi%2F10139792%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 家族や来客とコーヒーを楽しむ人、日常使いのしやすさを重視する人 |
-| <strong>第2位</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2596%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2591%25E3%2583%25BC%2520185S" target="_blank" rel="noopener noreferrer sponsored">185S ステンレス製</a> | WDS-185と同等の機能。<strong>手頃な価格帯</strong>でウェーブドリッパーを試したい人向け。 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2596%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2591%25E3%2583%25BC%2520185S" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qybx1.ve2q54aa.g00qybx1.ve2q684a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibret%2F10050125%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flibret%2Fi%2F10050125%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 初めてウェーブドリッパーを使う人、初期費用を抑えたい人 |
-| <strong>第3位</strong> | **WDC-155 銅製 ツバメ** | 銅の高い熱伝導率で、<strong>繊細な味を安定抽出</strong>。メイド・イン・ツバメの高級感。1〜2人用。 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520WDC-155%2520%25E9%258A%2585%25E8%25A3%25BD" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qe941.ve2q513f.g00qe941.ve2q61a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopworld%2F000000114357%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopworld%2Fi%2F10139735%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 1〜2人分のコーヒーにこだわりたい人、所有感を重視する人 |
-| <strong>第4位</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520WDC-185%2520%25E9%258A%2585%25E8%25A3%25BD%2520%25E3%2583%2584%25E3%2583%2590%25E3%2583%25A1" target="_blank" rel="noopener noreferrer sponsored">WDC-185 銅製 ツバメ</a> | 銅製の魅力を多人数で。充実の抽出体験と<strong>燕の職人技を求める</strong>、こだわり派向け。2〜4人用。 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520WDC-185%2520%25E9%258A%2585%25E8%25A3%25BD%2520%25E3%2583%2584%25E3%2583%2590%25E3%2583%25A1" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qe941.ve2q513f.g00qe941.ve2q61a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopworld%2F000000114358%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopworld%2Fi%2F10139733%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 素材にこだわってコーヒーを抽出したい人、来客が多い人 |
+| <strong>第1位</strong> | **WDS-185 ステンレス製** | 安定した抽出、耐久性、手入れのしやすさ、汎用性の高い2〜4人用。<strong>コスパと実用性のバランスに優れる</strong>。 | KWF-185（2〜4人用） | 家族や来客とコーヒーを楽しむ人、日常使いのしやすさを重視する人 |
+| <strong>第2位</strong> | **185S ステンレス製** | WDS-185と同等の機能。<strong>手頃な価格帯</strong>でウェーブドリッパーを試したい人向け。 | KWF-185（2〜4人用） | 初めてウェーブドリッパーを使う人、初期費用を抑えたい人 |
+| <strong>第3位</strong> | **WDC-155 銅製 ツバメ** | 銅の高い熱伝導率で、<strong>繊細な味を安定抽出</strong>。メイド・イン・ツバメの高級感。1〜2人用。 | KWF-155（1〜2人用） | 1〜2人分のコーヒーにこだわりたい人、所有感を重視する人 |
+| <strong>第4位</strong> | **WDC-185 銅製 ツバメ** | 銅製の魅力を多人数で。充実の抽出体験と<strong>燕の職人技を追求した</strong>、こだわり派向け。2〜4人用。 | KWF-185（2〜4人用） | 素材にこだわってコーヒーを抽出したい人、来客が多い人 |
 
 ---
 
 ## ウェーブドリッパーが「安定したクリアな味」を生む設計思想
+
+<figure style="margin: 18px 0 22px; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #ffffff;">
+<img src="/images/original/diagram-dripper-structure.svg" alt="円錐形V60・フラット底ウェーブ・台形・フレンチプレスの構造と抽出比較図" style="width: 100%; height: auto; display: block;" loading="lazy" />
+<figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【構造比較図】</strong>カリタ・ウェーブ（中央左）は平底＋三つ穴＋ウェーブフィルターの構造により、お湯の偏りを抑えて抽出時間を一定に保ちやすいのが特徴です。</figcaption>
+</figure>
 
 カリタ ウェーブドリッパーの最大の魅力は、<strong>誰が淹れても味がブレにくい</strong>ことにある。この安定性は、ドリッパーの底部にある「三つ穴構造」と、専用の「ウェーブフィルター」が作り出す独自の抽出メカニズムによるものだ。
 
@@ -118,13 +123,13 @@ sidebarProducts:
 
 熱伝導率は銅に及ばないものの、ステンレスは<strong>保温性に優れている</strong>ため、抽出中の温度が極端に下がることも少ない。朝の忙しい時間でも、神経質にならずにドリップできる安心感がある。
 
-価格も銅製モデルに比べて手頃なので、<strong>ウェーブドリッパーの性能を存分に味わいつつ、日常使いしたい人に最適</strong>な一台だろう。
+価格も銅製モデルに比べて手頃なので、<strong>ウェーブドリッパーの性能を活かしつつ日常使いしたい人に適した</strong>一台である。
 
-#### こんな人には向いていないかも
+#### こんな人には向いていない
 
-ステンレス製は銅製のような劇的な熱伝導の速さはない。抽出初期の温度安定性を極限まで追求したい、あるいは経年変化（エイジング）を楽しみたいという<strong>強いこだわりがある人には、銅製モデルの方が向いている</strong>かもしれない。
+ステンレス製は銅製のような劇的な熱伝導の速さはない。抽出初期の温度安定性を極限まで追求したい場合や、経年変化（エイジング）を楽しみたい場合は<strong>銅製モデルの方が構造的に合致する</strong>。
 
-また、メイド・イン・ツバメの刻印はあるものの、銅製の重厚な輝きとは異なる、<strong>実用的な美しさを好む人向け</strong>だ。
+また、メイド・イン・ツバメの刻印はあるものの、銅製の重厚な輝きとは異なる<strong>実用的な質感</strong>になる。
 
 | 項目 | 詳細 |
 | :--- | :--- |
@@ -142,25 +147,20 @@ sidebarProducts:
 
 WDS-185との具体的な違いについて公式説明からは判別が難しいが、提供されている情報を見る限り、材質、サイズ、容量において大きな差はない。<strong>「Made in TSUBAME」の刻印や、研磨工程における仕上げの細かさに僅かな違いがある可能性</strong>が考えられる。
 
-しかし、抽出性能においては同等と見て間違いないだろう。
+しかし、抽出構造や湯抜けの仕組みは共通しており、基本の抽出性能は同等と見て差し支えない。
 
-このモデルの最大の魅力は、その<strong>手頃な価格帯</strong>にある。ステンレス製の基本機能を備えながら抑えた価格設定となっており、ウェーブドリッパー入門用としても取り入れやすい（最新価格は各ショップで確認）。
+このモデルの最大の強みは、その<strong>手頃な価格帯</strong>にある。ステンレス製の基本機能を備えながら抑えた価格設定となっており、ウェーブドリッパー入門用としても取り入れやすい（最新価格は各ショップで確認）。
 
-品質は高く維持されつつ、コストを抑えられるのは非常にありがたい。初めてウェーブドリッパーを試したい人や、サブのドリッパーとして購入したい人にも強く適している。
+品質は高く維持されつつ、コストを抑えられるのは導入しやすい条件だ。初めてウェーブドリッパーを試したい人や、サブのドリッパーとして購入したい人にも適している。
 
-#### こんな人には向いていないかも
+#### こんな人には向いていない
 
-「Made in TSUBAME」の<strong>ブランド刻印や、職人による徹底した研磨による輝きに特にこだわりたい</strong>場合、WDS-185のような、より高級感のあるモデルの方が満足度は高いかもしれない。純粋に実用性を重視し、見た目の細部よりも価格メリットを優先する人向けだ。
+「Made in TSUBAME」の<strong>ブランド刻印や、職人による徹底した研磨による輝きにこだわる</strong>場合、WDS-185のような上位仕上げモデルの方が意図に合う。純粋に実用性を重視し、見た目の細部よりも価格メリットを優先する人向けだ。
 
 | 項目 | 詳細 |
 | :--- | :--- |
 | 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | リブレ |
-
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>185S ステンレス製</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D185S%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9%25E8%25A3%25BD" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00qybx1.ve2q54aa.g00qybx1.ve2q684a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibret%2F10050125%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flibret%2Fi%2F10050125%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D185S%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9%25E8%25A3%25BD" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
-</div>
 
 ### 第3位: WDC-155 銅製 ツバメ｜少人数で味わう、熱伝導の恩恵
 
@@ -178,7 +178,7 @@ WDC-155は、<strong>1〜2人分のコーヒーを抽出する際に適してい
 
 銅製であるため、<strong>価格は他のステンレス製モデルよりも高価</strong>だ。また、銅は酸化しやすい性質があるため、使用後はすぐに洗い、しっかり乾燥させるなどの<strong>丁寧な手入れが必要</strong>になる。
 
-酸性の液体に長時間触れると変色しやすいので、洗浄剤選びにも注意が必要だ。手入れの手間を避けたい人や、一度に3杯以上のコーヒーを淹れることが多い人には、ステンレス製185サイズの方が実用的だろう。
+酸性の液体に長時間触れると変色しやすいので、洗浄剤選びにも注意が必要だ。手入れの手間を避けたい人や、一度に3杯以上のコーヒーを淹れることが多い人には、ステンレス製185サイズの方が実用的である。
 
 | 項目 | 詳細 |
 | :--- | :--- |
@@ -202,39 +202,42 @@ WDC-185 銅製は、先のWDC-155の2〜4人分に対応する大型モデルだ
 
 「Made in TSUBAME」の刻印が示す通り、<strong>燕の研磨職人による手作業の仕上げ</strong>は、ただの道具以上の満足感をもたらす。キッチンに置いているだけで存在感と輝きが引き立ち、道具にこだわって抽出を楽しみたい人に適した一品だ。
 
-#### こんな人には向いていないかも
+#### こんな人には向いていない
 
-このWDC-185 銅製モデルは、ラインナップの中で<strong>最も価格が高い</strong>。そのため、手軽にウェーブドリッパーを試したい人や、コストパフォーマンスを重視する人にはハードルが高いはずだ。
+このWDC-185 銅製モデルは、ラインナップの中で<strong>最も価格が高い</strong>。そのため、手軽にウェーブドリッパーを試したい人や、コストパフォーマンスを重視する人には負担が大きい。
 
-また、銅製の手入れの手間はWDC-155と同様にかかるため、<strong>道具の手入れに時間をかけられない人には不向き</strong>かもしれない。
+また、銅製の手入れの手間はWDC-155と同様にかかるため、<strong>道具の手入れに時間をかけられない人には不向き</strong>である。
 
 | 項目 | 詳細 |
 | :--- | :--- |
 | 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ショップワールド |
 
+<div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 買わなくていいケース＆維持費の実務メモ</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>ウェーブ専用フィルターが必須</strong>：一般的な台形や円錐（V60）のペーパーは合わず、専用ウェーブフィルター（KWF-155/185、100枚あたり700〜900円前後・1杯約7〜9円）の継続購入が必要です。100円ショップ等で安価にフィルターを買い足したい場合は汎用ドリッパーが向いています。</li>
+<li><strong>抽出速度を自分で操りたい人</strong>：三つ穴平底は「誰が淹れても同じ味に安定しやすい」反面、湯の抜き方を自在に早めて軽快に仕上げたい人は円錐V60の方が調整幅が広くなります。</li>
+</ul>
+</div>
+
 ---
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/coffee-dripper-types-comparison-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【徹底比較】コーヒードリッパーの種類と味の違い完全ガイド！ペーパー・ネル・金属・陶器・V60の選び方</a> ／ <a href="/blog/hario-v60-drip-in-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハリオV60ドリップイン徹底解説。円すい形スパイラルリブの抽出科学と失敗しない淹れ方</a></p>
 
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>WDC-185 銅製 ツバメ</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DWDC-185%2520%25E9%258A%2585%25E8%25A3%25BD%2520%25E3%2583%2584%25E3%2583%2590%25E3%2583%25A1" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00qe941.ve2q513f.g00qe941.ve2q61a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopworld%2F000000114358%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopworld%2Fi%2F10139733%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DWDC-185%2520%25E9%258A%2585%25E8%25A3%25BD%2520%25E3%2583%2584%25E3%2583%2590%25E3%2583%25A1" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
-</div>
-
 ## あなたに最適なウェーブドリッパーの選び方
 
-カリタのウェーブドリッパーは、どのモデルを選んでも<strong>安定して美味しいコーヒーを抽出できる</strong>という基本性能は変わらない。しかし、素材やサイズによって、その体験は大きく異なってくる。
+カリタのウェーブドリッパーは、どのモデルを選んでも<strong>安定して美味しいコーヒーを抽出できる</strong>という基本性能は変わらない。しかし、素材やサイズによって使い勝手は大きく異なる。
 
-<strong>日々の手軽さと汎用性を求めるなら、ステンレス製の185サイズ</strong>が適している。WDS-185は、手入れが容易で耐久性も高いため、日常使いに適している。
+<strong>日々の手軽さと汎用性を求めるなら、ステンレス製の185サイズ</strong>が適している。WDS-185は手入れが容易で耐久性も高いため、日常使いに向いている。
 
-家族や来客とのコーヒータイムにも対応できる汎用性の高さも魅力だ。価格を抑えたいなら185Sも良い選択肢になる。
+家族や来客とのコーヒータイムにも対応できる汎用性の高さも特徴だ。価格を抑えたいなら185Sも現実的な選択肢になる。
 
-一方、<strong>コーヒーの抽出に深いこだわりを持ち、最高の風味を追求したいなら、銅製モデル</strong>を選んでほしい。銅の高い熱伝導率は、特に繊細な風味を持つスペシャルティコーヒーを淹れる際に、その真価を発揮する。
+一方、<strong>抽出時の温度維持や道具の質感にこだわるなら、銅製モデル</strong>が選択肢に入る。銅の高い熱伝導率は、特に浅煎りのスペシャルティコーヒーを淹れる際に湯温低下を抑えるうえで有利に働く。
 
-使うたびに味わいが増すエイジングも、所有する喜びを高めてくれるはずだ。1〜2人分にはWDC-155、多人数にはWDC-185が適している。
+使うたびに風合いが変わるエイジングも銅製品ならではの特性である。1〜2人分にはWDC-155、多人数にはWDC-185がサイズ面で適合する。
 
-どのモデルを選ぶにしても、ウェーブドリッパーはあなたのコーヒーライフを確実に豊かにしてくれるはずだ。
+自分の抽出スタイルと手入れに割ける手間に合わせて、無理なく使い続けられる1台を選んでいただきたい。
 
 <div class="official-ad-callout" data-official-ad="1">
 <div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>

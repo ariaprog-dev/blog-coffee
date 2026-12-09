@@ -95,10 +95,10 @@ EKG PROは<strong>摂氏0.5度単位で40℃から100℃まで細かく温度設
 EKG PROには、抽出の安定性と効率を高めるための先進機能が盛り込まれている。
 
 -   <strong>スケジュール機能</strong>：指定した時間に設定温度まで加熱してくれる。朝、目が覚める少し前にセットしておけば、キッチンに着く頃には最適な温度のお湯がスタンバイしている。
--   <strong>プレボイル機能</strong>：一度最高温度まで沸騰させてから設定温度まで下げる。衛生面だけでなく、水道水に含まれる残留塩素を揮発させる効果も期待できる。
--   <strong>Hold時間調整</strong>：保温時間を15分、30分、45分、60分から選べる。2杯目や来客時にも、再度沸かす手間なく、同じ温度で抽出できるのは本当に便利だ。
+-   <strong>プレボイル機能</strong>：一度最高温度まで沸騰させてから設定温度まで下げる。衛生面だけでなく、水道水に含まれる残留塩素を揮発させる用途にも役立つ。
+-   <strong>Hold時間調整</strong>：保温時間を15分、30分、45分、60分から選べる。2杯目や来客時にも、再度沸かす手間なく同じ温度で抽出できる。
 
-高精細なフルカラーディスプレイは視認性が高く、操作も直感的。最新モデルではファームウェアアップデートによる機能追加も期待できる。
+高精細なフルカラーディスプレイは視認性が高く、操作も直感的だ。ファームウェア更新機能を備えた設計となっている。
 
 ただし、これだけの多機能と精密制御ゆえに、一般的な電気ケトルと比べると価格帯は高めに位置づけられる（最新の販売価格は各ショップで確認）。電源のない場所では使えない点や、水以外の液体を入れて使用できない点は注意が必要だ。
 
@@ -124,7 +124,7 @@ EKG PROには、抽出の安定性と効率を高めるための先進機能が�
 
 #### 熱源を選ばない自由度と直感的な温度管理
 
-このケトルの最大の魅力は、<strong>直火・IH（一部非対応あり）の両方に対応している</strong>点にある。キッチンのコンロを選ばず使えるため、場所を選ばない自由度が高い。キャンプなどのアウトドアシーンで焚き火やガスバーナーを使ってコーヒーを淹れたい、という人にも適しているだろう。
+このケトルの最大の特徴は、<strong>直火・IH（一部非対応あり）の両方に対応している</strong>点にある。キッチンのコンロを選ばず使えるため、利用場所の自由度が高い。キャンプなどのアウトドアシーンでガスバーナー等を使ってコーヒーを淹れたい場合にも適合する。
 
 蓋に内蔵されたアナログ温度計は、お湯の温度をざっくりと把握するのに十分だ。「沸騰後少し冷まして90℃くらい」という感覚的な抽出を行うユーザーにとって、この直感的な表示は利便性が高い。
 
@@ -136,7 +136,7 @@ EKG PROには、抽出の安定性と効率を高めるための先進機能が�
 
 EKG PROが約1250gなのに対し、こちらは<strong>約530g</strong>と半分以下の軽さだ。本体容量は1.0L（実用容量）と、電気ケトルよりわずかに大きい。この軽さは、毎日の取り扱いや、お湯を注ぐ際の負担軽減に大きく貢献する。
 
-ハンドルや蓋の取っ手にはナイロン素材が使われており、熱くなりにくい工夫も施されている。カラーバリエーションも豊富で、キッチンカウンターに溶け込むミニマルなデザインは、多くの人に支持されるポイントだろう。
+ハンドルや蓋の取っ手にはナイロン素材が使われており、熱くなりにくい工夫も施されている。カラーバリエーションも豊富で、キッチンカウンターに馴染むミニマルなデザインを採用している。
 
 温度管理や多機能性の面ではEKG PROに軍配が上がる。しかし、この<strong>シンプルな使い勝手と、どこでも使える汎用性</strong>は、デジタル制御に煩わされたくない人にとって大きな魅力だ。
 
@@ -152,8 +152,6 @@ EKG PROが約1250gなのに対し、こちらは<strong>約530g</strong>と半�
 | 熱源 | 直火、IH（一部非対応）、電気コンロ |
 | 特徴 | グースネック、蓋にアナログ温度計、軽量、熱源を選ばない |
 
-FELLOW フェロー ケトル Stagg Pour-Over Kettle 1リットル (楽天)
-
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/hario-v60-drip-in-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハリオV60ドリップイン徹底解説。円すい形スパイラルリブの抽出科学と失敗しない淹れ方</a> ／ <a href="/blog/kalita-wave-dripper-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ウェーブドリッパー4モデル比較｜ガラス・銅・ステンレス別の選び方</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
@@ -165,11 +163,11 @@ FELLOW フェロー ケトル Stagg Pour-Over Kettle 1リットル (楽天)
 
 ここまで見てきた2つのケトルの特徴を、以下の表にまとめる。
 
-| 比較項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520EKG%2520PRO" target="_blank" rel="noopener noreferrer sponsored">Fellow Stagg EKG PRO</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520Pour-Over%2520Kettle" target="_blank" rel="noopener noreferrer sponsored">Fellow Stagg Pour-Over Kettle</a> |
+| 比較項目 | **Fellow Stagg EKG PRO** | **Fellow Stagg Pour-Over Kettle** |
 | :--- | :--- | :--- |
 | <strong>タイプ</strong> | 電気ケトル | 直火・IH対応ケトル |
 | <strong>容量</strong> | 0.9L (900ml) | 1.0L (実用容量) |
-| <strong>価格</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520EKG%2520PRO" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qb281.ve2q5f34.g00qb281.ve2q6e27/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finter-c%2Ffs-ekpro06-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finter-c%2Fi%2F10007463%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFellow%2520Stagg%2520Pour-Over%2520Kettle" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qb281.ve2q5f34.g00qb281.ve2q6e27/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finter-c%2Ffs-pk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finter-c%2Fi%2F10007009%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
+| <strong>維持・保証目安</strong> | 電気部品あり（本体水洗い不可・台座要保護） | 電気部品なし（手洗い可・故障リスクが極めて低い） |
 | <strong>温度設定</strong> | 40-100℃ (0.5度単位) / デジタル表示 | 蓋にアナログ温度計付き（目安） |
 | <strong>熱源</strong> | 電源（100V） | 直火、IH、電気コンロ |
 | <strong>重さ</strong> | 約1250g | 約530g |
@@ -194,11 +192,13 @@ FELLOW フェロー ケトル Stagg Pour-Over Kettle 1リットル (楽天)
 -   <strong>アナログな抽出プロセスを楽しみたい人</strong>：デジタルな数値よりも、感覚的にコーヒーと向き合う時間を大切にしたい人には、このシンプルなケトルがしっくりくるはずだ。
 -   <strong>初期費用を抑えたいが、品質は妥協したくない人</strong>：グースネックの注ぎ口と蓋の温度計は、ドリップコーヒーに必要な基本機能をしっかりと押さえている。
 
-#### 向いていない人
+#### 向いていない人・高額ケトルを買わなくてよいケース
 
-Stagg EKG PROは、高機能ゆえに価格が高い。精密な温度設定や多機能が不要であれば、オーバースペックに感じるかもしれない。また、電源がない場所では使えないため、アウトドアでの使用には向かない。
+Stagg EKG PROは高機能ゆえに価格が高い。精密な温度設定や多機能が不要であれば、オーバースペックになりやすい。また、電源がない場所では使えないため、アウトドアでの使用には向かない。
 
-Stagg Pour-Over Kettleは、温度を0.5度単位で設定できない。常に同じ温度で抽出したい、豆のポテンシャルを最大限引き出したい、という<strong>抽出科学の探求者には物足りない</strong>だろう。保温機能がないため、複数杯を時間差で淹れる際には都度加熱が必要になる。
+Stagg Pour-Over Kettleは温度を0.5度単位で設定できない。常に同じ温度で抽出したい、豆の成分コントロールを厳密に行いたい場合には<strong>0.5℃刻みの電子制御が欠ける点が制約</strong>となる。保温機能がないため、複数杯を時間差で淹れる際には都度加熱が必要になる。
+
+なお、「細口の技術的な回し注ぎ」を必須としない <a href="/guide/brewing/#takagi-method">高木まろやか式ドリップ法</a> のように、<strong>普通のやかんや既存の電気ケトルでも雑味なく淹れられる手法を選ぶなら、最初は専用ケトルを買い足さずミルや豆を優先する</strong>方が費用対効果は高くなる。
 
 ## よくある質問
 
@@ -227,7 +227,7 @@ A3: ケトル自体の価格差は大きいが、電気代やガス代といっ�
 
 フェローのケトルは、単なる湯沸かし器ではない。それは、<strong>一杯のコーヒーを最高に美味しくするための、緻密に計算された道具</strong>だ。
 
-Stagg EKG PROは、最新のテクノロジーを駆使して「最高の抽出」を追求するバリスタや、コーヒーの味に強いこだわりを持つ人に最適だろう。精密な温度制御と豊富な機能は、あなたの抽出技術を一段上のレベルへと引き上げてくれるはずだ。
+Stagg EKG PROは、最新の温度制御を活かして「再現性の高い抽出」を追求するユーザーや、豆ごとの最適湯温にこだわる層に適した設計だ。精密な温度調整と保温機能が、日々の抽出条件を一定に保つ助けとなる。
 
 一方、Stagg Pour-Over Kettleは、アナログな操作感と場所を選ばない自由さで、「気軽に美味しいコーヒーを楽しみたい」という日々のニーズに応える。そのシンプルさが、かえってコーヒーを淹れるプロセスを豊かにしてくれることもある。
 

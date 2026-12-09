@@ -85,7 +85,7 @@ sidebarProducts:
 このモデル独自の「カフェ・ジャポーネ」機能は、エスプレッソのうまみとドリップコーヒーのようなすっきりとした後味を融合させたものだ。これは、豆を「ハンドドリップのように蒸らしながら」抽出することで実現される。デロンギは、エスプレッソだけでなく、日本人の好むドリップの風味も自宅で楽しめるよう、抽出工程に工夫を凝らしている点が素晴らしい。一杯で約120mlのレギュラーコーヒーが抽出でき、香り高くクリアな味わいは、通常のドリップコーヒーとはまた違った体験を提供してくれる。
 
 #### 日々の手入れとコスト感
-全自動マシンは手入れが大変だと思われがちだが、このモデルは驚くほどシンプルだ。使用後のカス受けや水受けトレイは引き出して洗うだけ。ミルクフロッサーも、使用後にダイヤルを合わせるだけでスチームと熱湯が出て簡易洗浄できる。これにより、日常的に清潔な状態を保ちやすい。
+全自動マシンは手入れが大変という印象を持たれやすいが、このモデルは日常清掃がシンプルな構造になっている。使用後のカス受けや水受けトレイは引き出して洗うだけ。ミルクフロッサーも、使用後にダイヤルを合わせるだけでスチームと熱湯が出て簡易洗浄できる。これにより、日常的に清潔な状態を保ちやすい。
 
 コスト面では、全自動エスプレッソマシンゆえに相応の初期投資はかかるものの、毎日コンビニやカフェでコーヒーを購入する習慣がある場合は長期的なコストメリットを意識しやすい。挽いた豆と水だけで抽出でき、ペーパーフィルターなどの消耗品も不要なため、継続的な運用コストを抑えながら自宅カフェ環境を整えられる（最新価格は各ショップで確認）。
 
@@ -117,7 +117,7 @@ sidebarProducts:
 このモデルには「マイラテアートフロッサー」が搭載されている。二重構造のフロッサーと強力なスチームボイラーにより、きめ細かく、時間が経ってもへたらないミルクフォームの生成が可能である。これにより、ラテアートへの挑戦や、カフェで提供されるような本格的なラテメニューを自宅で楽しむことができる。
 
 #### 考慮すべき点：サイズと価格
-「ラ・スペシャリスタ・プレスティージオ」は、本体重量が13.5kgと非常に重く、幅385mm、奥行き370mmと、かなりの設置スペースを必要とする。コンパクトなキッチンでは存在感が大きすぎるかもしれない。上位フラッグシップ機として初期導入コストも高額な部類に入るが、半自動ならではの「バリスタ体験」と「高品質な一杯」を重視する層にとっては見合う仕様だ（最新価格は各ショップで確認）。
+「ラ・スペシャリスタ・プレスティージオ」は、本体重量が13.5kgと非常に重く、幅385mm、奥行き370mmと、かなりの設置スペースを必要とする。コンパクトなキッチンでは設置スペースと奥行きを圧迫しやすい。上位フラッグシップ機として初期導入コストも高額な部類に入るが、半自動ならではの「バリスタ体験」と「高品質な一杯」を重視する層にとっては見合う仕様だ（最新価格は各ショップで確認）。
 
 ##### スペック表
 | 項目 | 詳細 |
@@ -125,13 +125,8 @@ sidebarProducts:
 | 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | デロンギ公式 楽天市場店 |
 
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>デロンギ ラ・スペシャリスタ・プレスティージオ EC9355J-M</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2587%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25AE%2520%25E3%2583%25A9%2520%25E3%2582%25B9%25E3%2583%259A%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25BF%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25AA" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00t7tc1.ve2q5883.g00t7tc1.ve2q6e3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0132126050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdelonghi%2Fi%2F10002509%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%2587%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25AE%2520%25E3%2583%25A9%2520%25E3%2582%25B9%25E3%2583%259A%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25BF%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25AA" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
-</div>
-
 ### 第3位：デロンギ デディカ アルテ エスプレッソ カプチーノ メーカー EC885J-M
-コンパクトなボディに本格的な機能を凝縮したのが、「デディカ アルテ」だ。キッチンに置いても主張しすぎないスリムなデザインは、多くの人の心を掴むだろう。グラインダーは別途必要だが、この価格帯でこれだけの抽出性能とミルク機能を備えているのは素晴らしい。
+コンパクトなボディに本格的な機能を凝縮したのが、「デディカ アルテ」だ。キッチンに置いても主張しすぎない幅150mmのスリムなデザインが特徴である。グラインダーは別途必要だが、この価格帯で9気圧の抽出性能とミルク機能を備えている。
 
 #### スリムボディに凝縮された本格抽出のこだわり
 このモデルの最大の魅力は、幅150mmという驚異的なスリムさにある。限られたキッチンスペースでも邪魔にならず、それでいて本格的なエスプレッソ抽出が可能だ。デロンギは、コンパクトな筐体の中に、エスプレッソ抽出に適した「9気圧」と「約90度」の湯温条件を実現している。この圧力と温度の制御こそが、香り豊かでバランスの取れたエスプレッソを生み出す肝となる。スリムな本体サイズでありながらカフェ品質に迫るきめ細かいクレマ（エスプレッソの泡）が立ちやすく、コンパクト機とのギャップが魅力となっている。
@@ -176,9 +171,12 @@ sidebarProducts:
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/melitta-full-auto-coffee-maker-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">メリタ全自動コーヒーメーカー：台形ドリッパーが導く「安定クリア」な一杯の秘密</a> ／ <a href="/blog/kalita-nice-cut-g-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較</a></p>
 
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>デロンギ スティローザ エスプレッソ カプチーノメーカー</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2587%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25AE%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B6%2520%25E3%2582%25A8%25E3%2582%25B9%25E3%2583%2597%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25BD%2520%25E3%2582%25AB%25E3%2583%2597%25E3%2583%2581%25E3%2583%25BC%25E3%2583%258E%25E3%2583%25A1%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25BC" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00t7tc1.ve2q5883.g00t7tc1.ve2q6e3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0132104225%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdelonghi%2Fi%2F10002790%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%2587%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25AE%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B6%2520%25E3%2582%25A8%25E3%2582%25B9%25E3%2583%2597%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25BD%2520%25E3%2582%25AB%25E3%2583%2597%25E3%2583%2581%25E3%2583%25BC%25E3%2583%258E%25E3%2583%25A1%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25BC" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
+<div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 導入前に確認したい「買わなくていいケース」＆維持費</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>ブラックのドリップ中心・1日1杯派はオーバースペック</strong>：ラテやエスプレッソを週数回以上飲まない場合、置き場所（幅・奥行き・上部の給水/豆投入クリアランス+15cm）や電源起動・石灰除去の維持管理が負担になりやすいため、ハンドドリップや <a href="/blog/aeropress-coffee-maker-guide/" style="color: #9a3412; text-decoration: underline;">エアロプレス</a> の方が現実的です。</li>
+<li><strong>定期メンテナンス費用</strong>：どの機種も定期的な石灰除去剤（デロンギ純正除石灰剤など 1回あたり数百円〜、数か月に1回）が必要です。また「デディカ アルテ」「スティローザ」は極細挽き対応ミル（追加費用）がないと豆からの抽出ができません。</li>
+</ul>
 </div>
 
 ## よくある質問（FAQ）
@@ -210,7 +208,7 @@ A3: 今回紹介した「デディカ アルテ」と「スティローザ」は
 
 デロンギのエスプレッソマシンは、どのモデルもイタリアのコーヒー文化への深い敬意と、最高の品質を家庭に届けたいという情熱が込められていると感じる。
 
-<strong>第1位の「マグニフィカS」</strong>は、手軽さと本格さを両立した万能選手だ。忙しいけれど、妥協しない一杯を求めるあなたにぴったりだろう。
+<strong>第1位の「マグニフィカS」</strong>は、手軽さと本格さを両立した全自動バランス機だ。忙しい平日の朝でもボタン一つで安定した一杯を抽出したいユーザーに適している。
 
 <strong>第2位の「ラ・スペシャリスタ・プレスティージオ」</strong>は、自宅で本格的なエスプレッソ抽出にこだわり、プロの味を目指すユーザーに適している。高価だが、その価値は十分にある。
 

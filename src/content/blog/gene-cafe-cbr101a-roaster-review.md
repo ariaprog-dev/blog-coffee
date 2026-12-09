@@ -98,6 +98,11 @@ CBR-101Aが特許を取得している「3Dオフセンター回転ドラム」�
 3.  **カラメル化フェーズ（180℃以上 / 11分以降）**:
     ショ糖が熱分解し、コーヒー特有の上品な苦味と甘みのコンプレックスが生まれます。酸味を際立たせたい浅煎りではこの区間を短く抑え、どっしりとしたコクを出したい中深煎りでは長めに引っ張るなど、温度ダイヤルの加減で意図した味覚設計が可能です。
 
+<figure style="margin: 18px 0 22px; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #ffffff;">
+<img src="/images/original/diagram-roast-bean-types.svg" alt="軟質豆と高地産硬質豆における水抜き・メイラード・1ハゼ・2ハゼの温度プロファイル図" style="width: 100%; height: auto; display: block;" loading="lazy" />
+<figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【豆タイプ別・温度設定の考え方】</strong>高地産の硬質豆（グアテマラ・エチオピア等）は初期の水抜きフェーズで焦らず熱を通し、軟質豆（ブラジル等）は中盤の温度を上げすぎないプロファイル調整が有効です。</figcaption>
+</figure>
+
 ## 1ハゼから2ハゼの音と香りの変化：排気温度と時間による焙煎度コントロール
 
 焙煎が進むと、豆内部のセルロース骨格の圧力限界に達し、パチッパチッという甲高い「1ハゼ（ファーストクラック）」が発生します。ここからが味の方向性を決定づける重要な段階です。
@@ -121,7 +126,15 @@ CBR-101Aでは、停止ボタンを押した瞬間にヒーター給電が完全
 
 ガラスドラムが回転し続けながら常温の外気がドラム内を勢いよく通過するため、約3分以内に豆の品温を急速に100℃以下まで降温させ、熱化学反応を意図したポイントで完璧にフリーズさせます。この精密な冷却シーケンスこそが、プロレベルの味の再現性を高める重要な要素です。
 
-科学的アプローチで理想のコーヒーを追求する愛好家にとって、Gene Cafe CBR-101Aは家庭で高品質な焙煎環境を提供します。
+科学的アプローチで理想のコーヒーを追求する愛好家にとって、Gene Cafe CBR-101Aは家庭で安定した焙煎環境を構築できる1台です。
+
+<div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ Gene Cafe を「買わなくていい人」＆設置環境の確認</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>無煙での屋内焙煎を期待している人</strong>：チャフコレクターはあるものの排気から白煙と焙煎香がしっかり出るため、換気扇直下やベランダ・排気ダクト接続が必須です。集合住宅や換気環境がない部屋では運用が難しくなります。</li>
+<li><strong>1回あたり500g以上をまとめて焼きたい人</strong>：推奨容量は200〜250gのため、大容量を1バッチで処理したい場合は550g対応機（<a href="/blog/home-coffee-roaster-ranking/" style="color: #9a3412; text-decoration: underline;">SANDBOX SMART R2等</a>）が適合します。</li>
+</ul>
+</div>
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方</a> ／ <a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由</a></p>
 

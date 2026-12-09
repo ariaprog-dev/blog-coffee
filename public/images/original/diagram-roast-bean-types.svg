@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">豆タイプ別（軟質豆 vs 高地産硬質豆）焙煎プロファイルと温度推移図</title>
+  <desc>軟質・低地豆と高地産硬質豆における水抜き・メイラード反応・1ハゼ・2ハゼの温度と時間管理のポイント比較図解</desc>
+  <defs>
+    <style>
+      .bg { fill: #fffdf9; }
+      .hd { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; fill: #451a03; }
+      .sub { font-family: 'Noto Sans JP', sans-serif; font-size: 12px; fill: #64748b; }
+      .ax { stroke: #94a3b8; stroke-width: 1.5; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 4,3; }
+      .lbl { font-family: 'Noto Sans JP', sans-serif; font-size: 11px; fill: #475569; }
+      .tx { font-family: 'Noto Sans JP', sans-serif; font-size: 11.5px; fill: #334155; }
+      .box { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="840" height="460" rx="14" />
+  <rect x="0" y="0" width="840" height="6" fill="#92400e" />
+  <text x="28" y="38" class="hd">生豆の硬さ・密度で変わる「水抜き」と「焙煎プロファイル」の設計図</text>
+  <text x="28" y="58" class="sub">珈琲暮らし 焙煎解説図｜高地産硬質豆は「芯残り」防止の丁寧な水抜き、軟質豆は「焦げ」防止の火力抑制が鍵</text>
+
+  <!-- Chart area -->
+  <rect x="64" y="84" width="510" height="236" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <!-- Horizontal grid lines -->
+  <line class="grid" x1="64" y1="120" x2="574" y2="120" />
+  <line class="grid" x1="64" y1="175" x2="574" y2="175" />
+  <line class="grid" x1="64" y1="230" x2="574" y2="230" />
+  <line class="grid" x1="64" y1="285" x2="574" y2="285" />
+
+  <text x="56" y="124" text-anchor="end" class="lbl">220℃</text>
+  <text x="56" y="179" text-anchor="end" class="lbl">195℃</text>
+  <text x="56" y="234" text-anchor="end" class="lbl">150℃</text>
+  <text x="56" y="289" text-anchor="end" class="lbl">100℃</text>
+
+  <!-- Vertical time zones -->
+  <rect x="64" y="84" width="160" height="236" fill="#ecfdf5" opacity="0.35" />
+  <rect x="224" y="84" width="160" height="236" fill="#fef3c7" opacity="0.35" />
+  <rect x="384" y="84" width="190" height="236" fill="#ffedd5" opacity="0.35" />
+  <text x="144" y="102" text-anchor="middle" class="lbl" font-weight="700" fill="#047857">① 水抜き工程 (0〜5分)</text>
+  <text x="304" y="102" text-anchor="middle" class="lbl" font-weight="700" fill="#b45309">② メイラード反応 (5〜9分)</text>
+  <text x="479" y="102" text-anchor="middle" class="lbl" font-weight="700" fill="#c2410c">③ 1ハゼ〜2ハゼ (9〜14分)</text>
+
+  <!-- Curve 1: 軟質豆 (ブラジル等) - rises faster -->
+  <path d="M 74 295 C 150 250, 210 218, 280 190 C 345 164, 410 144, 535 112" fill="none" stroke="#0284c7" stroke-width="3.2" />
+  <!-- Curve 2: 高地産硬質豆 (グアテマラ/エチオピア等) - gentler water removal then strong heat -->
+  <path d="M 74 300 C 165 276, 235 236, 305 198 C 375 162, 435 134, 558 106" fill="none" stroke="#b45309" stroke-width="3.2" />
+
+  <!-- Markers -->
+  <circle cx="404" cy="158" r="5" fill="#0284c7" />
+  <text x="386" y="146" class="lbl" font-weight="700" fill="#0369a1">1ハゼ</text>
+  <circle cx="436" cy="150" r="5" fill="#b45309" />
+  <text x="444" y="154" class="lbl" font-weight="700" fill="#78350f">硬質豆1ハゼ</text>
+  <circle cx="516" cy="119" r="5" fill="#c2410c" />
+  <text x="518" y="135" class="lbl" font-weight="700" fill="#c2410c">2ハゼ域</text>
+
+  <!-- Legend -->
+  <line x1="74" y1="342" x2="104" y2="342" stroke="#b45309" stroke-width="3.5" />
+  <text x="112" y="346" class="tx" font-weight="700">高地産・硬質豆（SHB/グアテマラ・エチオピア等）</text>
+  <line x1="74" y1="364" x2="104" y2="364" stroke="#0284c7" stroke-width="3.5" />
+  <text x="112" y="368" class="tx" font-weight="700">軟質〜中硬質豆（ブラジル・低地豆・オールドクロップ等）</text>
+
+  <!-- Right side practical cards -->
+  <rect class="box" x="590" y="84" width="226" height="148" rx="10" />
+  <rect x="602" y="96" width="110" height="20" rx="10" fill="#b45309" />
+  <text x="657" y="110" text-anchor="middle" class="tx" fill="#ffffff" font-weight="700">硬質豆（密度高）</text>
+  <text x="602" y="136" class="tx">• 細胞が密で水分を保持しやすい</text>
+  <text x="602" y="156" class="tx">• 強火を急ぐと表面だけ焦げて</text>
+  <text x="610" y="172" class="tx" font-weight="700" fill="#b45309">「芯残り（渋味・青臭さ）」になる</text>
+  <text x="602" y="194" class="tx">• 対策：弱〜中火で初期水抜きを</text>
+  <text x="610" y="210" class="tx">丁寧に進め、中盤以降に熱を乗せる</text>
+
+  <rect class="box" x="590" y="244" width="226" height="148" rx="10" />
+  <rect x="602" y="256" width="110" height="20" rx="10" fill="#0284c7" />
+  <text x="657" y="270" text-anchor="middle" class="tx" fill="#ffffff" font-weight="700">軟質豆（低地・経時豆）</text>
+  <text x="602" y="296" class="tx">• 組織が柔らかく熱が通りやすい</text>
+  <text x="602" y="316" class="tx">• 硬質豆と同じ火力だと早く焼け</text>
+  <text x="610" y="332" class="tx" font-weight="700" fill="#0369a1">すぎて表面焦げ・酸の抜け不足に</text>
+  <text x="602" y="354" class="tx">• 対策：投入温度や中盤火力をやや</text>
+  <text x="610" y="370" class="tx">控えめにし、1ハゼ後の進みを注視</text>
+
+  <!-- Footer summary -->
+  <rect x="24" y="402" width="792" height="40" rx="8" fill="#fef3c7" stroke="#fde68a" />
+  <text x="42" y="426" class="tx" font-weight="700" fill="#78350f">ポイント：管理人のガスドラム焙煎でも「シリンダー内温度計測＋伝導熱ベース（ステンレス板）」にすることで、この温度勾配が再現しやすくなりました。</text>
+</svg>

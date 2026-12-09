@@ -16,9 +16,9 @@ faq:
   - question: 'エアロプレスで淹れるコーヒーはどんな味ですか？'
     answer: 'エアロプレスで淹れるコーヒーは、フレンチプレスのようコーヒーオイル由来のコクとボディがありつつも、微細なペーパーフィルターを通すため、ドリップコーヒーのように微粉が少なく、非常にクリアで滑らかな口当たりが特徴だ。レシピ次第でエスプレッソのような濃い一杯から、アメリカンのような軽やかな一杯まで、幅広い味わいを楽しめる。'
   - question: '紙フィルターは毎回交換が必要ですか？'
-    answer: 'はい、エアロプレス専用のペーパーフィルターは使い捨てで、毎回の抽出で交換が必要となる。ただし、100枚入りや350枚入りのものが数百円程度で手に入るため、ランニングコストはそれほど高くない。また、繰り返し使える金属製フィルターも販売されており、微粉が少し増えるものの、フィルターの補充を気にせず使いたい人には良い選択肢となるだろう。'
+    answer: 'はい、エアロプレス専用のペーパーフィルターは使い捨てで、毎回の抽出で交換が必要となる。ただし、100枚入りや350枚入りのものが数百円〜千数百円程度で流通しており、1杯あたりのフィルターコストは数円程度だ。繰り返し使える金属製フィルターも販売されており、微粉が少し増えるものの、補充の手間を減らしたい場合の実用的な選択肢になる。'
   - question: '他の抽出器具と比べて、お手入れは簡単ですか？'
-    answer: 'エアロプレスは、使った後のコーヒーかすとフィルターをプランジャーで一気に押し出すだけで、ほとんどのカスがまとまって排出されるため、手入れは非常に簡単だ。サッと水洗いするだけで清潔に保てる。この後片付けのしやすさは、数あるコーヒー器具の中でもトップクラスと言え、日常使いの大きなメリットとなるだろう。'
+    answer: 'エアロプレスは、使った後のコーヒーかすとフィルターをプランジャーで一気に押し出すだけで、ほとんどのカスがまとまって排出されるため、手入れは非常に簡単だ。サッと水洗いするだけで清潔に保てる。この後片付けのしやすさは、数あるコーヒー器具の中でもトップクラスと言え、日常使いの大きなメリットとなる。'
 sidebarProducts:
   - title: 'エアロプレス オリジナル コーヒーメーカー｜公式小川珈琲 コーヒー抽出器具 コーヒーメーカー 珈琲 キャンプ 持ち運び アウトドア お手入れ楽 ホットコーヒー 小川珈琲 夏ギフト 山の日 お歳暮 暑中見舞い 差し入れ ギフト'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00sjd21.ve2q5785.g00sjd21.ve2q66e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foc-shop%2F4996%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foc-shop%2Fi%2F10000937%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
@@ -116,9 +116,9 @@ sidebarProducts:
 
 エアロプレスの選び方で迷っているなら、使うシーンを想像して決めるのが一番です。自宅でじっくり基本の1杯を楽しむなら「エアロプレス コーヒーメーカー オリジナル」が、職場やアウトドアに連れていくなら「エアロプレス ゴー コーヒーメーカー」が適しています。
 
-| 項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2582%25A2%25E3%2583%25AD%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%2520%25E3%2582%25AA%25E3%2583%25AA%25E3%2582%25B8%25E3%2583%258A%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored">エアロプレス オリジナル</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2582%25A2%25E3%2583%25AD%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%2520%25E3%2582%25B4%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored">エアロプレス ゴー</a> |
+| 項目 | **エアロプレス オリジナル** | **エアロプレス ゴー** |
 | :--- | :--- | :--- |
-| 価格 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2582%25A2%25E3%2583%25AD%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%2520%25E3%2582%25AA%25E3%2583%25AA%25E3%2582%25B8%25E3%2583%258A%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00sjd21.ve2q5785.g00sjd21.ve2q66e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foc-shop%2F4996%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foc-shop%2Fi%2F10000937%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25A8%25E3%2582%25A2%25E3%2583%25AD%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%2520%25E3%2582%25B4%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00pxzh1.ve2q5efb.g00pxzh1.ve2q638c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsujimoto%2Faeropressgo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsujimoto%2Fi%2F10001278%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
+| 維持費・消耗品 | 専用丸形ペーパー（約2〜4円/枚）※金属フィルタ別売 | 専用丸形ペーパー共通（約2〜4円/枚） |
 | サイズ | 約D112×W112×H194（mm) | 約D102×W102×H150（mm) ※新パッケージ |
 | 重量 | 約300g | 408g |
 | 素材 | ポリプロピレン、シリコーン | ポリプロピレン、シリコーン |
@@ -137,6 +137,14 @@ sidebarProducts:
 挽き目が粗すぎると、水っぽいコーヒーになる傾向があります。エアロプレスでは挽き目の調整が風味に大きく影響するため、好みに合わせた挽き目を見つけることが重要です。
 
 さらに、正確な抽出には「デジタルスケール」の使用が有効です。コーヒー豆の量、お湯の量を正確に計ることで、毎回同じ味を再現できるようになります。慣れてくれば感覚で淹れることもできますが、最初はレシピ通りに試すのが安定した抽出のコツです。
+
+<div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 買わなくていい人＆導入前に知っておくべき弱点</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>一度に3〜4杯まとめて淹れたい人</strong>：チャンバー容量が限られるため基本は1〜2杯向けです。家族分をまとめて淹れるなら3〜4杯対応のドリッパー（<a href="/blog/kalita-wave-dripper-ranking/" style="color: #9a3412; text-decoration: underline;">カリタウェーブ185等</a>）の方が手早く済みます。</li>
+<li><strong>専用丸形フィルターの補充管理</strong>：100均の汎用フィルターが使えないため、専用ペーパー（350枚入り前後）を切らさない管理が必要です。また長期間使うとシリコーンパッキンの劣化で圧抜けが起きるため交換部品の入手性も前提になります。</li>
+</ul>
+</div>
 
 <div class="official-ad-callout" data-official-ad="1">
 <div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>

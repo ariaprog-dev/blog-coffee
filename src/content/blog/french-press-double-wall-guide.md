@@ -31,7 +31,7 @@ sidebarProducts:
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
 
-フレンチプレスで淹れるコーヒーは、豆の油分をダイレクトに抽出し、その豆が持つ本来の風味やコクを存分に味わえる。特に「ダブルウォール」タイプは、抽出したての温度を長く保てるため、ゆっくりと時間をかけてコーヒーを楽しみたい人には最高の選択肢となるだろう。
+フレンチプレスで淹れるコーヒーは、豆の油分をダイレクトに抽出し、その豆が持つ本来の風味やコクを存分に味わえる。特に「ダブルウォール」タイプは、抽出したての温度を長く保てるため、ゆっくりと時間をかけてコーヒーを楽しみたい人に適した構造だ。
 
 しかし、その手軽さゆえに、初心者が見落としがちな落とし穴も存在する。
 
@@ -138,11 +138,11 @@ sidebarProducts:
 | 素材 | ステンレス鋼、ポリアセタール、ポリプロピレン、シリコンゴム |
 | 機能 | 食器洗い乾燥機 &#9675; |
 
-フレンチプレスといえば、まずボダムの名前が挙がるだろう。その中でも「COLUMBIA」は、艶やかな鏡面仕上げのステンレス製で、キッチンに置くだけで存在感がある。
+フレンチプレスといえば、まずボダムの名前が挙がる。その中でも「COLUMBIA」は、艶やかな鏡面仕上げのステンレス製で、キッチンに置くだけで存在感がある。
 
 デザイン性の高さに加え、二重ステンレス構造による保温性も魅力である。最大2時間、淹れたての温かさを保つため、ゆっくりと読書をしながらコーヒーを楽しみたい場合に有効である。
 
-プランジャーのフィルター部分にはシリコンとメッシュが組み合わされており、本体を傷付けずに沈殿物をしっかりとろ過してくれる。フィルターも分解して洗えるため、清潔さを保ちやすいのも高ポイントだ。多少初期投資は必要だが、長く使える相棒として後悔しない選択肢となるはずだ。
+プランジャーのフィルター部分にはシリコンとメッシュが組み合わされており、本体を傷付けずに沈殿物をしっかりとろ過してくれる。フィルターも分解して洗えるため、清潔さを保ちやすい点も利点だ。多少初期投資は必要だが、長く使える相棒として堅実な選択肢となる。
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ボダム COLUMBIA</strong></div>
@@ -162,7 +162,7 @@ sidebarProducts:
 
 公式サイトの説明によれば、ガラス製や単壁構造より保温時間が60分長いと謳われている。
 
-金属の味移りがなく、コーヒー本来の美味しさを楽しめる点は重要だ。精密フィルターが謳われているが、具体的な構造は写真で確認が必要だろう。デザインもシンプルで、モダンなキッチンにも馴染む。初めてのフレンチプレスとして、ハードル低く始めたいなら良い選択肢だ。
+金属の味移りがなく、コーヒー本来の風味を楽しめる点は重要だ。精密フィルターが謳われているため、具体的なメッシュ構造は商品写真や仕様欄で確認しておくと安心だ。デザインもシンプルで、モダンなキッチンにも馴染む。初めてのフレンチプレスとして、ハードル低く始めたいなら実用的な選択肢だ。
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>SAISON ステンレス製 ダブルウォール</strong></div>
@@ -181,16 +181,19 @@ sidebarProducts:
 
 一人暮らしや、職場でマイカップのように使いたい人には、350mlのコンパクトなフレンチプレスが最適だ。XANDWのこのモデルは、ダブルウォール構造で保温性を保ちつつ、直径8cm、高さ16.5cmと場所を取らないサイズ感が魅力だ。
 
-U字型の注ぎ口は液だれしにくく、ストレスなく注げる配慮が見られる。フィルター部分も分解して洗いやすいとのことなので、手入れのしやすさも期待できる。
+U字型の注ぎ口は液だれしにくく、ストレスなく注げる配慮が見られる。フィルター部分も分解して洗いやすい構造になっており、日常の手入れがしやすい設計だ。
 
 ただし、食洗機での使用は避けるよう注意書きがあるため、手洗いが前提となる点は割り切りが必要だ。価格も手頃で、フレンチプレスを気軽に試してみたい人に適している。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aeropress-coffee-maker-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説</a></p>
-
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>XANDW ステンレス製フレンチプレス 350ml</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DXANDW%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9%25E8%25A3%25BD%25E3%2583%2595%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2581%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%2520350ml" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00tpd21.ve2q5a53.g00tpd21.ve2q62d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fxandw%2Fchy1126%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fxandw%2Fi%2F10004382%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DXANDW%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9%25E8%25A3%25BD%25E3%2583%2595%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2581%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25B9%2520350ml" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
+<div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 買わなくていい人＆導入前に知っておくべき現実</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>微粉やカップ底の沈殿が苦手な人</strong>：紙フィルターを使わないため、どうしても微粉とコーヒーオイルがカップに入ります。完全に澄んだ透明感を求めるならペーパードリップやエアロプレスが合います。</li>
+<li><strong>後片付けのラクさ重視の人</strong>：抽出後に濡れた粉を流し台へそのまま流すと排水管詰まりの原因になります。毎回茶こし等で受け止めて捨てる手間が許容できるか確認が必要です（紙フィルター代が年間ゼロ円になるのが維持費面の強み）。</li>
+</ul>
 </div>
+
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aeropress-coffee-maker-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説</a></p>
 
 ## フレンチプレス生活を始めるための最初のステップ
 

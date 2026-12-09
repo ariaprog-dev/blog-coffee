@@ -105,11 +105,16 @@ TIMEMORE C3シリーズが高い粒度精度を実現している最大の秘密
 
 ## 3. 【方式別客観比較表】タイムモアC3S vs 旧型C2 vs セラミック刃 vs プロペラ式電動
 
+<figure style="margin: 18px 0 22px; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #ffffff;">
+<img src="/images/original/diagram-grinder-burrs.svg" alt="ステンレスコニカル刃・フラット刃・セラミック臼刃・プロペラ式の比較図解" style="width: 100%; height: auto; display: block;" loading="lazy" />
+<figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【刃構造の比較図】</strong>タイムモアC3S（左上：ステンレス・コニカル刃）は鋭い金属刃で豆を切り刻む構造のため、微粉と挽き時間の両方を抑えられます。</figcaption>
+</figure>
+
 手挽きミルおよびエントリーグラインダーの主要方式を比較した客観データ表です。
 
 **【表の見方のポイント】** 特に2行目の「刃の材質・構造（S2C660 vs セラミック刃）」と4行目の「20gあたりの粉砕時間」を比較してほしい。セラミック刃ミルが豆をすり潰すのに90秒以上かかりエグ味の原因となる微粉を多く出すのに対し、C3Sはわずか25秒で均一な多面体に切り刻むという圧倒的な性能差が一目で把握できる。
 
-| 比較項目 | ① <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C3S" target="_blank" rel="noopener noreferrer sponsored">TIMEMORE C3S</a> | ② <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C2" target="_blank" rel="noopener noreferrer sponsored">TIMEMORE C2</a>（旧型） | ③ セラミック刃ミル（ポーレックス等） | ④ プロペラ式電動ミル |
+| 比較項目 | ① **TIMEMORE C3S** | ② **TIMEMORE C2**（旧型） | ③ セラミック刃ミル（ポーレックス等） | ④ プロペラ式電動ミル |
 | :--- | :--- | :--- | :--- | :--- |
 | <strong>刃の材質・構造</strong> | <strong>高炭素ステンレス S2C660臼刃</strong> | ステンレス五軸臼刃 | セラミック製コニカル刃 | ステンレス回転プロペラ刃 |
 | <strong>粉砕方式</strong> | <strong>二段階スライスカット</strong> | 標準的切削 | すり潰し粉砕 | 叩き割り粉砕（ブレード） |
@@ -117,7 +122,7 @@ TIMEMORE C3シリーズが高い粒度精度を実現している最大の秘密
 | <strong>20gの挽き時間</strong> | <strong>約25〜30秒（超高速）</strong> | 約30〜40秒 | 約70〜100秒（力が必要） | 約10〜15秒（自動） |
 | <strong>水洗いの可否</strong> | <strong>不可（ブラシ清掃のみ）</strong> | 不可（ブラシ清掃のみ） | <strong>可能（丸洗いOK）</strong> | 不可（ブラシ清掃のみ） |
 | <strong>本体重量</strong> | 約540g（金属削り出し） | 約430g | 約250〜300g（軽量） | 約700g〜1kg |
-| <strong>価格帯の目安</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C3S" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00rbhs1.ve2q5f5b.g00rbhs1.ve2q62a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartkitchen%2F10011927%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmartkitchen%2Fi%2F10011928%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTIMEMORE%2520C2" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FTIMEMORE%20C2%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
+| <strong>維持・メンテ注意点</strong> | 乾式ブラシ清掃のみ（水没厳禁） | 乾式ブラシ清掃のみ | 分解水洗い可能（乾燥要） | カッター周りの拭き取り清掃 |
 
 ---
 
@@ -147,6 +152,14 @@ TIMEMORE C3シリーズが高い粒度精度を実現している最大の秘密
    最も多い失敗が「コーヒーオイルで汚れたから」と水没洗浄してしまうことです。内部のベアリングに水が入ると、数日で内部から赤錆が発生し、回転が重くなって異音が出ます。お手入れは付属の毛足の長いブラシで粉をサッと払うだけで十分です。
 2. <strong>0クリック以下への締め込み禁止</strong>:
    原点（0点）を探す際、工具などを使って無理な力で時計回りに締め込むと、高精度の刃が噛み合って欠けたり破損する危険があります。指の力で「カチッと止まった位置」が0点です。また、7クリック以下での豆挽きは臼刃同士が干渉するため避けてください。
+
+<div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ タイムモアC3を「買わなくていい人」の境界線</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>毎回水洗いしたい人</strong>：C3は水洗いすると内部ベアリングが錆びます。深煎りの油分まで水洗いしたいならセラミック臼刃の <a href="/blog/porlex-coffee-mill-professional/" style="color: #9a3412; text-decoration: underline;">ポーレックス コーヒーミルII</a> が向きます。</li>
+<li><strong>家族3〜4人分（豆45〜60g）を毎日挽く人</strong>：1回のホッパー容量が約20〜25gのため、毎朝複数杯分を2〜3回に分けて手挽きするなら電動グラインダー（<a href="/blog/kalita-nice-cut-g-guide/" style="color: #9a3412; text-decoration: underline;">ナイスカットG等</a>）の方が継続しやすいです。</li>
+</ul>
+</div>
 
 ---
 

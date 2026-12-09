@@ -96,11 +96,16 @@ sidebarProducts:
 
 ## 2. 【方式別・銘柄別客観比較表】ナイスカットG vs ネクストG2 vs みるっこ
 
+<figure style="margin: 18px 0 22px; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #ffffff;">
+<img src="/images/original/diagram-grinder-burrs.svg" alt="ステンレスコニカル刃・フラット刃・セラミック臼刃・プロペラ式の比較図解" style="width: 100%; height: auto; display: block;" loading="lazy" />
+<figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【刃構造の比較図】</strong>ナイスカットG（右上：フラット金属刃）は毎分約400回転の低速カッティングにより、摩擦熱と微粉を抑えながら粒度を揃えるのが強みです。</figcaption>
+</figure>
+
 国内ハイエンド家庭用電動ミルの3大巨頭を比較した客観データ表です。
 
 **【表の見方のポイント】** 表の2行目「刃の構造と回転数」は、各モデルの特性を理解する上で重要です。ナイスカットGの主要な特徴である「毎分400回転の低速カッティング平刃」は、豆に摩擦熱を与えず均一に裁断することで、ネクストG2のセラミック平刃やみるっこのカット臼とは異なる、透明感のあるシャープな切れ味を生み出す設計です。
 
-| 比較項目 | ① **カリタ ナイスカットG** | ② <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%258D%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%2588G2" target="_blank" rel="noopener noreferrer sponsored">カリタ ネクストG2</a> | ③ <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AF%258C%25E5%25A3%25AB%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%25AB%2520%25E3%2581%25BF%25E3%2582%258B%25E3%2581%25A3%25E3%2581%2593%2520R-220" target="_blank" rel="noopener noreferrer sponsored">富士ローヤル みるっこ R-220</a> |
+| 比較項目 | ① **カリタ ナイスカットG** | ② **カリタ ネクストG2** | ③ **富士ローヤル みるっこ R-220** |
 | :--- | :--- | :--- | :--- |
 | **刃の材質・形状** | **特殊鋼 カッティング刃（平刃）** | セラミック製平刃 | 特殊鋼 グラインド臼刃 |
 | **回転数（分）** | 約400回転（低速） | 約300回転（超低速） | **約1,800回転（高速強力）** |
@@ -109,7 +114,7 @@ sidebarProducts:
 | **10gの挽き時間** | **約5〜8秒（スムーズ）** | 約15〜20秒（ゆっくり） | **約3〜5秒（一瞬）** |
 | **本体サイズ（幅）** | **約12.0cm（最スリム）** | 約12.3cm | 約16.5cm（やや大柄） |
 | **本体重量** | 約2.3kg（適度な重量） | 約3.2kg | 約5.0kg（超重量鋳物） |
-| **価格帯の目安** | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588G" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/g00qs0i1.ve2q5c67.g00qs0i1.ve2q6701/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2F61119%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmitenekakakubamboo%2Fi%2F10015115%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25AB%25E3%2583%25AA%25E3%2582%25BF%2520%25E3%2583%258D%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%2588G2" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AB%E3%83%AA%E3%82%BF%20%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88G2%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AF%258C%25E5%25A3%25AB%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%25AB%2520%25E3%2581%25BF%25E3%2582%258B%25E3%2581%25A3%25E3%2581%2593%2520R-220" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AF%8C%E5%A3%AB%E3%83%AD%E3%83%BC%E3%83%A4%E3%83%AB%20%E3%81%BF%E3%82%8B%E3%81%A3%E3%81%93%20R-220%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
+| **維持・設置の注意点** | ホッパー上部の高さ確保・乾式清掃 | イオン発生部・静電受け清掃 | 重量5kgのため固定設置前提 |
 
 ---
 
@@ -138,6 +143,14 @@ sidebarProducts:
 2.  **付属ブラシによる毎日のワンアクション清掃**:
     排出口の内部には数粒分の粉が残留しやすい構造になっています。挽き終わった直後にスイッチを切った状態で、付属の豚毛ブラシで排出口をトントンと2〜3回軽く叩き払う習慣をつけるだけで、古い粉が次回の一杯に混ざるのを効果的に防ぐことができます。
 
+<div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ ナイスカットGを「買わなくていい人」＆維持の注意点</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>1日1〜2杯だけ・省スペース重視の人</strong>：本体重量2.3kg・電源コード必須で置き場所を取るため、1〜2杯分なら手挽きの <a href="/blog/timemore-c3-hand-grinder-guide/" style="color: #9a3412; text-decoration: underline;">タイムモアC3</a> の方が収納性と初期費用のバランスに優れます。</li>
+<li><strong>家庭用エスプレッソ極細挽き目的</strong>：ドリップ〜フレンチプレス特化設計のため、本格エスプレッソ用の極細挽き用途には向きません。また替刃や安全ヒューズ交換等の部品対応も考慮に入れておくと長期運用で安心です。</li>
+</ul>
+</div>
+
 ---
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/timemore-c3-hand-grinder-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">タイムモア C3 手挽きミル選び方ガイド｜S2C660臼刃の特徴とC2・セラミック刃比較</a> ／ <a href="/blog/coffee-dripper-types-comparison-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【徹底比較】コーヒードリッパーの種類と味の違い完全ガイド！ペーパー・ネル・金属・陶器・V60の選び方</a></p>
@@ -155,17 +168,17 @@ sidebarProducts:
 
 ### よくある質問（Q&A 3問）
 
-**Q1: カリタの「ネクストG」や富士ローヤル「みるっこ」と何が違いますか？**
+**Q1: カリタの「ネクストG（NEXT G2）」や富士ローヤル「みるっこ」と何が違いますか？**
 A1: ナイスカットGは特殊鋼カッティング平刃で豆を切り刻むため、後味のキレと透明感のある酸味・甘みが際立ちます。ネクストGはマイルドで静電除去付き、みるっこは重厚なコクが出やすい設計です。ドリップで澄んだ味わいを追求する方には、ナイスカットGが適した選択肢の一つです。
 
 **Q2: 挽いた後のコーヒー粉が静電気で飛び散ると聞きました。対策はありますか？**
 A2: 豆を挽く直前に指先でほんの1滴だけ水を豆になじませる「RDT（ロス・ドロップレット・テクニック）」を行うことで、静電気の発生を大幅に抑制し、飛び散りを軽減できます。
 
-**Q3: エスプレッソ用の極細挽きは挽けますか？**
+**Q3: エスプレッソ用の極細挽き（パウダー状）は挽けますか？**
 A3: 目盛り1で直火式マキネッタ程度までは挽けますが、本格的な9気圧エスプレッソマシン用の極微細パウダー（小麦粉状）には非対応です。ハンドドリップやフレンチプレスに特化した設計となっています。
 
 ---
 
 カリタ ナイスカットGは、スイッチを入れた瞬間のモーター音とともに、芳醇な珈琲のアロマが広がる体験を提供します。
 
-雑味のない透明な液体がサーバーに落ちていく様子は、コーヒー愛好家にとって満足感のあるものです。長く愛用できる道具として、日々のコーヒータイムを充実させる一台となるでしょう。
+雑味のない透明な液体がサーバーに落ちていく様子は、コーヒー愛好家にとって満足感のあるものです。長く愛用できる道具として、日々のコーヒータイムを充実させる一台です。

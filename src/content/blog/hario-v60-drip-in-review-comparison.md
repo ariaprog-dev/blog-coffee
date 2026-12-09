@@ -103,9 +103,14 @@ V60ドリップインは非常に完成度の高い器具だが、構造上の�
 - <strong>② 落としても割れない耐久性の高い器具を求める人には不向き</strong>:
   サーバーは美しい耐熱ガラス製だが、金属製サーバーや樹脂サーバーのような耐衝撃性はない。シンクでの洗い物時に他の食器と強くぶつけるとヒビが入るリスクがある。
 - <strong>③ 1杯分（120ml程度）だけを極小粉量で淹れたい人</strong>:
-  付属のドリッパーは「02サイズ（1〜4杯用）」だ。粉量8〜10g程度の極小量だと粉層が薄くなり、お湯の抜けが早くなりすぎる。1人分なら最低でも粉12〜15g（出来上がり200ml前後）を使用するのが美味しく淹れるコツだ。
+  付属のドリッパーは「02サイズ（1〜4杯用）」だ。粉量8〜10g程度の極小量だと粉層が薄くなり、お湯の抜けが早くなりすぎる。1人分なら最低でも粉12〜15g（出来上がり200ml前後）を使用するのが美味しく淹れるコツだ（※なお「細口ケトルがない」「注ぎ方を安定させたい」場合は、<a href="/guide/brewing/#takagi-method">高木まろやか式</a> と組み合わせるとV60でも注湯技術不要で安定抽出できる。対応ペーパーはV60 02サイズで1枚約3〜5円程度と入手しやすい）。
 
 ## 主要ドリッパー方式の客観比較（V60の位置づけ）
+
+<figure style="margin: 18px 0 22px; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #ffffff;">
+<img src="/images/original/diagram-dripper-structure.svg" alt="円錐形V60・フラット底ウェーブ・台形・フレンチプレスの構造と抽出比較図" style="width: 100%; height: auto; display: block;" loading="lazy" />
+<figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【構造比較図】</strong>V60（左）は大きな1つ穴とスパイラルリブにより、他の台形や平底に比べてお湯の抜き速度を自由にコントロールできるのが特長です。</figcaption>
+</figure>
 
 ドリップ器具にはそれぞれ抽出哲学がある。架空のブランド比較ではなく、<strong>構造方式別の客観的な違い</strong> を以下の比較表にまとめた。
 

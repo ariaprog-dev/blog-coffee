@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">コーヒーミル刃構造別 粒度均一性・微粉・比較図</title>
+  <desc>コニカルステンレス刃、フラット金属刃、セラミック臼刃、プロペラ刃の挽き方と粒度均一性、微粉量、メンテナンス性の比較図解</desc>
+  <defs>
+    <style>
+      .bg { fill: #fffdf9; }
+      .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.5; }
+      .hd { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; fill: #451a03; }
+      .sub { font-family: 'Noto Sans JP', sans-serif; font-size: 12px; fill: #64748b; }
+      .ct { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 14px; fill: #1e293b; }
+      .tx { font-family: 'Noto Sans JP', sans-serif; font-size: 11.5px; fill: #334155; }
+      .lbl { font-family: 'Noto Sans JP', sans-serif; font-size: 11px; font-weight: 700; fill: #475569; }
+      .barbg { fill: #f1f5f9; rx: 4; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="840" height="460" rx="14" />
+  <rect x="0" y="0" width="840" height="6" fill="#78350f" />
+  <text x="28" y="38" class="hd">コーヒーミルの「刃構造」で味と微粉量はここまで変わる</text>
+  <text x="28" y="58" class="sub">珈琲暮らし 器具解説図｜雑味やドリップ目詰まりを抑える最大の鍵は「粒の揃い方（粒度分布）」</text>
+
+  <!-- Row 1: ステンレスコニカル刃 -->
+  <rect class="card" x="24" y="76" width="388" height="174" rx="12" />
+  <rect x="38" y="90" width="124" height="22" rx="11" fill="#b45309" />
+  <text x="100" y="105" text-anchor="middle" class="tx" fill="#ffffff" font-weight="700">手挽き/電動の王道</text>
+  <text x="174" y="106" class="ct">ステンレス・コニカル刃（円錐臼式）</text>
+  <polygon points="56,130 92,130 82,175 66,175" fill="#94a3b8" stroke="#334155" stroke-width="1.8" />
+  <text x="116" y="142" class="lbl">粒度の均一性：◎（高い）</text>
+  <rect class="barbg" x="116" y="148" width="160" height="9" />
+  <rect x="116" y="148" width="142" height="9" rx="4" fill="#b45309" />
+  <text x="116" y="176" class="lbl">微粉の少なさ：◎（切り砕くため少ない）</text>
+  <rect class="barbg" x="116" y="182" width="160" height="9" />
+  <rect x="116" y="182" width="138" height="9" rx="4" fill="#059669" />
+  <text x="38" y="216" class="tx">• 鋭い金属刃で豆を「切る」ため挽く速度が速く、香り立ちがシャープ</text>
+  <text x="38" y="234" class="tx">• 注意点：水洗い厳禁の機種が多く、ブラシ・ブロワーでの乾式清掃が基本</text>
+
+  <!-- Row 2: フラット金属刃 -->
+  <rect class="card" x="428" y="76" width="388" height="174" rx="12" />
+  <rect x="442" y="90" width="118" height="22" rx="11" fill="#0369a1" />
+  <text x="501" y="105" text-anchor="middle" class="tx" fill="#ffffff" font-weight="700">本格電動ミルの主力</text>
+  <text x="572" y="106" class="ct">フラット刃（平行臼式・カット刃）</text>
+  <rect x="454" y="132" width="44" height="14" rx="2" fill="#64748b" />
+  <rect x="454" y="156" width="44" height="14" rx="2" fill="#64748b" />
+  <text x="520" y="142" class="lbl">粒度の均一性：◎（非常に高い）</text>
+  <rect class="barbg" x="520" y="148" width="160" height="9" />
+  <rect x="520" y="148" width="152" height="9" rx="4" fill="#0369a1" />
+  <text x="520" y="176" class="lbl">微粉の少なさ：◎（ナイスカットG等で顕著）</text>
+  <rect class="barbg" x="520" y="182" width="160" height="9" />
+  <rect x="520" y="182" width="148" height="9" rx="4" fill="#059669" />
+  <text x="442" y="216" class="tx">• 上下2枚の平行ディスク間で均一に粉砕。雑味のない澄んだ後味を狙いやすい</text>
+  <text x="442" y="234" class="tx">• 注意点：本体サイズ・価格が高くなりやすく、定期的な粉受け/刃周りの掃除が必要</text>
+
+  <!-- Row 3: セラミック臼刃 -->
+  <rect class="card" x="24" y="266" width="388" height="174" rx="12" />
+  <rect x="38" y="280" width="124" height="22" rx="11" fill="#059669" />
+  <text x="100" y="295" text-anchor="middle" class="tx" fill="#ffffff" font-weight="700">錆びない・丸洗い可</text>
+  <text x="174" y="296" class="ct">セラミック臼刃（ポーレックス 等）</text>
+  <polygon points="56,320 92,320 82,365 66,365" fill="#e2e8f0" stroke="#475569" stroke-width="1.8" />
+  <text x="116" y="332" class="lbl">粒度の均一性：○（手挽き入門〜中級で安定）</text>
+  <rect class="barbg" x="116" y="338" width="160" height="9" />
+  <rect x="116" y="338" width="112" height="9" rx="4" fill="#059669" />
+  <text x="116" y="366" class="lbl">メンテ性：◎（分解水洗い可能）</text>
+  <rect class="barbg" x="116" y="372" width="160" height="9" />
+  <rect x="116" y="372" width="154" height="9" rx="4" fill="#0ea5e9" />
+  <text x="38" y="406" class="tx">• 金属臭がなく水洗いできるため、アウトドア携帯や深煎りの油分ケアに強い</text>
+  <text x="38" y="424" class="tx">• 注意点：金属刃より挽く時間はやや長めで、微粉もわずかに増えやすい</text>
+
+  <!-- Row 4: プロペラ式 -->
+  <rect class="card" x="428" y="266" width="388" height="174" rx="12" />
+  <rect x="442" y="280" width="118" height="22" rx="11" fill="#64748b" />
+  <text x="501" y="295" text-anchor="middle" class="tx" fill="#ffffff" font-weight="700">安価・入門向け</text>
+  <text x="572" y="296" class="ct">プロペラ（ブレード）式</text>
+  <line x1="452" y1="344" x2="500" y2="332" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+  <circle cx="476" cy="338" r="4" fill="#1e293b" />
+  <text x="520" y="332" class="lbl">粒度の均一性：△（粗粒と微粉が混在）</text>
+  <rect class="barbg" x="520" y="338" width="160" height="9" />
+  <rect x="520" y="338" width="60" height="9" rx="4" fill="#94a3b8" />
+  <text x="520" y="366" class="lbl">挽き時間の目安：回転秒数で判断（再現性低め）</text>
+  <rect class="barbg" x="520" y="372" width="160" height="9" />
+  <rect x="520" y="372" width="68" height="9" rx="4" fill="#f59e0b" />
+  <text x="442" y="406" class="tx">• 高速回転ブレードでランダムに叩き砕く構造。低価格だが味ブレが出やすい</text>
+  <text x="442" y="424" class="tx">• 対策：浅煎りの雑味やえぐみを抑えたいなら臼式・コニカル刃への更新が有効</text>
+</svg>

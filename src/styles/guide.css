@@ -553,6 +553,30 @@
 	background: #fdf6e2;
 }
 
+.guide-photo-card {
+	margin: 1.5rem 0 2rem;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	overflow: hidden;
+	background: #ffffff;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+.guide-photo-card img {
+	width: 100%;
+	max-height: 460px;
+	object-fit: contain;
+	background: #fffdf9;
+	display: block;
+}
+.guide-photo-card figcaption {
+	padding: 0.8rem 1.1rem;
+	font-size: 0.86rem;
+	line-height: 1.65;
+	color: #475569;
+	background: #f8fafc;
+	border-top: 1px solid #e2e8f0;
+}
+
 @media (max-width: 640px) {
 	.guide-lead,
 	.guide-toc,

@@ -27,7 +27,7 @@ sidebarProducts:
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
 
-「ハンドドリップを始めたいけれど、どの手挽きミルを選べば失敗しないだろう？」  
+「ハンドドリップを始めたいけれど、どの手挽きミルを選べば失敗しないのか？」  
 「ポーレックスは有名だけど、金属刃のタイムモアと比べて本当に使いやすいの？」
 
 自宅でコーヒーを淹れる楽しさに目覚めたとき、最初にぶつかるのが<strong>グラインダー（コーヒーミル）選びの壁</strong>です。
@@ -130,18 +130,23 @@ sidebarProducts:
 
 ## 【徹底比較】ポーレックス vs タイムモア vs ハリオ（どれを買うべき？）
 
+<figure style="margin: 18px 0 22px; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #ffffff;">
+<img src="/images/original/diagram-grinder-burrs.svg" alt="セラミック臼刃とステンレスコニカル刃・フラット刃・プロペラ式の粒度とメンテ比較図" style="width: 100%; height: auto; display: block;" loading="lazy" />
+<figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【刃構造の比較図】</strong>ポーレックスII（左下：セラミック臼刃）は金属刃より挽く時間がやや長めな一方、丸ごと水洗いして清潔に保てるのが強みです。</figcaption>
+</figure>
+
 同価格帯〜手挽きミルの定番候補として必ず比較される3機種の決定的な違いをまとめました。
 
 **【表の見方のポイント】** 3行目の「水洗いの可否」と4行目の「携帯性・アウトドア適性」を比較してほしい。タイムモアなどの金属刃ミルは水洗い厳禁だが、ポーレックスIIはセラミック刃＋ステンレスボディのため「全パーツ丸洗い可能」。キャンプや登山、衛生面を最優先するなら唯一無二の選択肢となる。
 
-| 項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259D%25E3%2583%25BC%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25ABII" target="_blank" rel="noopener noreferrer sponsored">ポーレックス コーヒーミルII</a> | [タイムモア C2/C3](/blog/timemore-c3-hand-grinder-guide/) | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%258F%25E3%2583%25AA%25E3%2582%25AA%2520%25E3%2582%25BB%25E3%2583%25A9%25E3%2583%259F%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25A0" target="_blank" rel="noopener noreferrer sponsored">ハリオ セラミックスリム</a> |
+| 項目 | **ポーレックス コーヒーミルII** | [タイムモア C2/C3](/blog/timemore-c3-hand-grinder-guide/) | **ハリオ セラミックスリム** |
 | :--- | :--- | :--- | :--- |
 | <strong>刃の材質</strong> | <strong>セラミック（臼歯）</strong> | <strong>ステンレススチール（高硬度金属刃）</strong> | セラミック（臼歯） |
 | <strong>全パーツ水洗い</strong> | <strong>◯ 完全水洗いOK</strong> | <strong>✕ 水洗い不可（ブラシ清掃のみ）</strong> | ◯ 完全水洗いOK |
 | <strong>挽き心地の軽さ</strong> | 普通（しっかり回す手応え） | <strong>極めて軽い（サクサク切れる）</strong> | やや重い・軸ブレあり |
 | <strong>微粉の少なさ</strong> | ◯ 良好 | <strong>◎ 極めて優秀</strong> | △ やや微粉が多い |
 | <strong>携帯性・タフさ</strong> | <strong>◎ ステンレス製で頑丈</strong> | ◯ アルミ製（室内〜アウトドア） | △ プラスチック製 |
-| <strong>価格帯</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259D%25E3%2583%25BC%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25ABII" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9D%E3%83%BC%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9F%E3%83%ABII%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2583%25A2%25E3%2582%25A2%2520C3" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%A2%E3%82%A2%20C3%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%258F%25E3%2583%25AA%25E3%2582%25AA%2520%25E3%2582%25BB%25E3%2583%25A9%25E3%2583%259F%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25A0" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8F%E3%83%AA%E3%82%AA%20%E3%82%BB%E3%83%A9%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AA%E3%83%A0%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
+| <strong>1回の豆容量目安</strong> | 約20〜30g（モデルにより異なる） | 約20〜25g | 約24g |
 
 <div class="official-ad-callout" data-official-ad="1">
 <div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">HARIO 公式ネットショップ</span></div>
@@ -158,6 +163,13 @@ sidebarProducts:
   * 「微粉を極限まで減らして、浅煎りのフルーティーな酸味を際立たせたい！」
 * <strong>ハリオを選ぶべき人</strong>:
   * 「まずは手頃な入門機で手挽きドリップを試してみたい！」
+
+<div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ ポーレックスを「買わなくていい人」の判断基準</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>毎日硬い浅煎りを素早く挽きたい人</strong>：セラミック臼刃は水洗いできて錆びない反面、豆をすり潰す特性上20gあたり70〜100秒ほど掛かり力も必要です。屋外携帯や水洗いを求めず自宅で軽い挽き心地を優先するなら <a href="/blog/timemore-c3-hand-grinder-guide/" style="color: #9a3412; text-decoration: underline;">タイムモアC3（ステンレス金属刃）</a> の方が快適です。</li>
+</ul>
+</div>
 
 ---
 

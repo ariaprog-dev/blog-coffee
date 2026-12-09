@@ -98,7 +98,15 @@ sidebarProducts:
 
 二つ目は、<strong>抽出中の本体高さと置き場所、ガラス製品の取り扱い</strong>です。上部タンクと下部ガラスサーバーを組み合わせる構造上、キッチンの作業台など水平で安定した場所へ置くスペースを確保する必要があります。また、ガラスサーバー本体は割れ物であるため、洗浄時や移動時の衝撃には配慮が必要です。
 
-三つ目は、<strong>浸漬式（ポットにパックを入れて一晩置くタイプ）との違い</strong>です。滴下式は抽出完了後に上部パーツを外してサーバーへ蓋をするか別容器へ移して冷蔵保存する手間がひと段階ある一方、より雑味の少ない澄んだ味わいとクリアな余韻を追求しやすい点が魅力です。
+三つ目は、<strong>浸漬式（ポットにパックを入れて一晩置くタイプ）との違い</strong>です。滴下式は抽出完了後に上部パーツを外してサーバーへ蓋をするか別容器へ移して冷蔵保存する手間がひと段階ある一方、より雑味の少ない澄んだ味わいとクリアな余韻を追求しやすい点が特長です。
+
+<div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 雫 SBS-5Bを「買わなくていいケース」＆豆コスト</p>
+<ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
+<li><strong>飲みたい時にすぐ冷たいコーヒーが欲しい人</strong>：抽出に1〜2時間かかるため、急ぎならホットで濃いめに淹れて氷で急冷するアイスコーヒーの方が手早く作れます。</li>
+<li><strong>水出し特有の豆使用量</strong>：出来上がり600mlあたり粉約50g前後（1:12目安）を使うため、ホットより1杯あたりの豆コストはやや高めです（分量は <a href="/tools/drip-recipe/?method=coldbrew" style="color: #9a3412; text-decoration: underline;">抽出レシピ計算機（水出しモード）</a> で即算できます）。</li>
+</ul>
+</div>
 
 ### スペック情報
 
