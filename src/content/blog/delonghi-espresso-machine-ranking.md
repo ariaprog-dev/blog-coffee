@@ -173,16 +173,16 @@ sidebarProducts:
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/melitta-full-auto-coffee-maker-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">メリタ全自動コーヒーメーカー：台形ドリッパーが導く「安定クリア」な一杯の秘密</a> ／ <a href="/blog/kalita-nice-cut-g-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較</a></p>
 
 <div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
-<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">⚙️ 豆とミルの視点から見るエスプレッソ導入前チェック（鮮度・極細挽きの現実）</p>
-<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">管理人自身はドリップ・プレス中心で長年電動うす式ミルと自家焙煎豆を運用してきた立場だが、豆と粒度の観点から注意したい点が2つある。第一に<strong>「9気圧エスプレッソ用の極細挽き」は一般的なドリップ用電動ミルや手挽き入門機では挽ききれない／微粉に偏りやすい</strong>点だ（デディカ アルテやスティローザのようにミル非搭載モデルを選ぶなら、極細挽き精度が保証された専用グラインダーかカフェポッド併用が前提になる）。</p>
-<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">第二に<strong>「ホッパー内の豆の鮮度と油分ケア」</strong>である。深煎り豆は表面に油分が出やすく、全自動機のホッパーへ大量に入れっぱなしにすると酸化や香りの抜けが進みやすい（常温の密閉保管でも2〜3週間を目安に香気は落ちていく）。飲む頻度に合わせて数日〜1週間分ずつ補充し、ミル周りを清潔に保つ意識が味の安定につながる（※デロンギ各機種の機能・数値は公式および公開仕様に基づく比較である）。</p>
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">⚙️ 豆の鮮度と粒度設計から見るエスプレッソ導入前チェック</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">エスプレッソ機を導入する前に見落としがちなのが、<strong>「9気圧抽出に耐える極細挽き」と「ドリップ用ミルの挽き目範囲」のギャップ</strong>だ。一般的な家庭用電動うす式ミル（ドリップ〜プレス向け）では最も細かく設定しても9気圧用の均一な極細挽きまでは届きにくく、抽出湯が一気に抜けてクレマが立たない原因になる（デディカ アルテやスティローザのようにミル非搭載モデルを選ぶなら、極細挽き精度が確保された専用グラインダーかカフェポッド併用が前提になる）。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">もう一つが<strong>「ホッパー内の豆の鮮度管理」</strong>である。焙煎豆は常温の密閉保管でも2〜3週間を目安に香気が落ち着いていくため、全自動機のホッパーへ大量に入れっぱなしにすると酸化や香り抜けが進みやすい。飲むペースに合わせて数日〜1週間分ずつ補充し、都度ミル周りを清潔に保つ運用が味の安定につながる（※デロンギ各機種の機能・数値は公式および公開仕様に基づく比較である）。</p>
 </div>
 
 <div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 導入前に確認したい「買わなくていいケース」＆維持費</p>
 <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
-<li><strong>ブラックのドリップ中心・1日1杯派はオーバースペック</strong>：ラテやエスプレッソを週数回以上飲まない場合、置き場所（幅・奥行き・上部の給水/豆投入クリアランス+15cm）や電源起動・石灰除去の維持管理が負担になりやすいため、ハンドドリップや <a href="/blog/aeropress-coffee-maker-guide/" style="color: #9a3412; text-decoration: underline;">エアロプレス</a> の方が現実的です。</li>
-<li><strong>定期メンテナンス費用</strong>：どの機種も定期的な石灰除去剤（デロンギ純正除石灰剤など 1回あたり数百円〜、数か月に1回）が必要です。また「デディカ アルテ」「スティローザ」は極細挽き対応ミル（追加費用）がないと豆からの抽出ができません。</li>
+<li><strong>ブラックのドリップ中心・1日1杯派はオーバースペック</strong>：ラテやエスプレッソを週数回以上飲まない場合、置き場所（幅・奥行き・上部の給水/豆投入クリアランス+15cm）や電源起動・石灰除去の維持管理が負担になりやすいため、ハンドドリップや <a href="/blog/aeropress-coffee-maker-guide/" style="color: #9a3412; text-decoration: underline;">エアロプレス</a> の方が現実的だ。</li>
+<li><strong>定期メンテナンス費用</strong>：どの機種も定期的な石灰除去剤（デロンギ純正除石灰剤など 1回あたり数百円〜、数か月に1回）が必要になる。また「デディカ アルテ」「スティローザ」は極細挽き対応ミル（追加費用）がないと豆からの抽出はできない。</li>
 </ul>
 </div>
 
@@ -211,9 +211,9 @@ A3: 今回紹介した「デディカ アルテ」と「スティローザ」は
 <a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B86H0+36WOJ6+5T0G+5YJRM" target="_blank" rel="sponsored noopener noreferrer">EPEIOS公式ストアを見る</a>
 </div>
 
-## まとめ：あなたに最適なデロンギの選び方
+## まとめ：用途に合うデロンギの選び方
 
-デロンギのエスプレッソマシンは、どのモデルもイタリアのコーヒー文化への深い敬意と、最高の品質を家庭に届けたいという情熱が込められていると感じる。
+デロンギのエスプレッソマシンは、全自動エントリー機からグラインダー一体型のセミオート機まで、求める手間の掛け方と予算に応じて段階的に選べるラインナップが揃っている。
 
 <strong>第1位の「マグニフィカS」</strong>は、手軽さと本格さを両立した全自動バランス機だ。忙しい平日の朝でもボタン一つで安定した一杯を抽出したいユーザーに適している。
 

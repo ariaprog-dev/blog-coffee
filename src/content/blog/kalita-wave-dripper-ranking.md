@@ -216,15 +216,15 @@ WDC-185 銅製は、先のWDC-155の2〜4人分に対応する大型モデルだ
 
 <div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">☕ 抽出理論と飲み比べから見た「平底×ペーパー」の合理性</p>
-<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">コーヒー抽出で雑味が出る主な原因は「粉の一部にお湯が偏って通りすぎる過抽出（チャネリング）」と「抽出後半の薄い液まで落とし切ってしまうこと」にある。管理人の飲み比べでも、微粉や油分を濾し取るペーパードリップは雑味が少なく、特に大粒水洗式豆のような華やかな風味をクリアに引き出しやすい結果が得られた。</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">コーヒー抽出で雑味が出る主な原因は「粉の一部にお湯が偏って通りすぎる過抽出（チャネリング）」と「抽出後半の薄い液まで落とし切ってしまうこと」にある。水洗式の大粒豆などで華やかな風味を引き出したい場面でも、微粉や余分な油分を濾し取るペーパードリップは濁りの少ない味を作りやすい。</p>
 <p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">カリタ・ウェーブの<strong>「平底形状＋三つ穴＋波型ペーパー（ウェーブゾーン）」</strong>は、まさにその粉層の偏りを防いで均一にお湯を通す工夫であり、注湯スキルに頼りきらずとも雑味を抑えた甘い一杯を再現しやすい構造と言える（※各モデルの比較数値・素材は公開仕様に基づく整理である）。</p>
 </div>
 
 <div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 買わなくていいケース＆維持費の実務メモ</p>
 <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
-<li><strong>ウェーブ専用フィルターが必須</strong>：一般的な台形や円錐（V60）のペーパーは合わず、専用ウェーブフィルター（KWF-155/185、100枚あたり700〜900円前後・1杯約7〜9円）の継続購入が必要です。100円ショップ等で安価にフィルターを買い足したい場合は汎用ドリッパーが向いています。</li>
-<li><strong>抽出速度を自分で操りたい人</strong>：三つ穴平底は「誰が淹れても同じ味に安定しやすい」反面、湯の抜き方を自在に早めて軽快に仕上げたい人は円錐V60の方が調整幅が広くなります。</li>
+<li><strong>ウェーブ専用フィルターが必須</strong>：一般的な台形や円錐（V60）のペーパーは合わず、専用ウェーブフィルター（KWF-155/185、100枚あたり700〜900円前後・1杯約7〜9円）の継続購入が必要だ。100円ショップ等で安価にフィルターを買い足したい場合は汎用ドリッパーが向いている。</li>
+<li><strong>抽出速度を自分で操りたい人</strong>：三つ穴平底は「誰が淹れても同じ味に安定しやすい」反面、湯の抜き方を自在に早めて軽快に仕上げたい人は円錐V60の方が調整幅が広くなる。</li>
 </ul>
 </div>
 
