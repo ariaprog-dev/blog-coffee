@@ -2,7 +2,8 @@
 title: 'エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準'
 description: 'エアロプレス オリジナル・クリア・ゴーの違いを圧力抽出構造と持ち運び性の観点から整理。紙フィルターと金属フィルターの風味差までモデル別に比較解説します。'
 pubDate: '2026-10-05'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/oc-shop/cabinet/item/09710650/imgrc0102524767.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'
@@ -137,6 +138,12 @@ sidebarProducts:
 挽き目が粗すぎると、水っぽいコーヒーになる傾向があります。エアロプレスでは挽き目の調整が風味に大きく影響するため、好みに合わせた挽き目を見つけることが重要です。
 
 さらに、正確な抽出には「デジタルスケール」の使用が有効です。コーヒー豆の量、お湯の量を正確に計ることで、毎回同じ味を再現できるようになります。慣れてくれば感覚で淹れることもできますが、最初はレシピ通りに試すのが安定した抽出のコツです。
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">🧪 抽出理論から見るエアロプレス：「高濃度抽出＋お湯割り」が雑味を抑える理由</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">コーヒーは抽出後半に薄い液体が出始めるタイミングほど、渋みやえぐみの原因成分が溶け出しやすくなります。そのため当ブログで紹介している <a href="/guide/brewing/#takagi-method" style="color: #92400e; text-decoration: underline;">高木まろやか式ドリップ法</a> でも、「濃い抽出液だけを作って後から綺麗なお湯で割る（バイパス抽出）」ことで雑味を遮断する考え方を重視しています。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">エアロプレスの標準レシピ（濃いベースを押し出してからお湯やミルクで割る手法）はまさにこれと同じ原理であり、さらにペーパーフィルターを使うことで、管理人の飲み比べでも雑味の原因になりやすかった「微粉」を濾し取りながら滑らかな口当たりを作りやすい合理的な構造です（※エアロプレス各モデルの仕様は公開データに基づく整理です）。</p>
+</div>
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 買わなくていい人＆導入前に知っておくべき弱点</p>

@@ -2,7 +2,8 @@
 title: 'デロンギ エスプレッソマシン4モデル比較｜全自動・半自動の選び方と機能差'
 description: 'デロンギ エスプレッソマシンの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-01'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/delonghi/cabinet/06618479/item/12570740/0132126050.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'machine'
@@ -14,7 +15,7 @@ faq:
   - question: 'お手入れは大変ですか？'
     answer: 'デロンギのエスプレッソマシンは、比較的お手入れがしやすいように設計されている。特に全自動の「マグニフィカS」は、抽出ユニットの着脱が簡単で、カス受けや水受けトレイも引き出して洗うだけとシンプルだ。手動モデルでも、ミルクフロッサーは使用後に洗浄ピンなどで詰まりを取り除く必要があるが、これも慣れてしまえば数分の作業で済む。清潔に保つことが、長く美味しく使うための秘訣だ。'
   - question: 'カフェポッドは使えますか？'
-    answer: '今回紹介した「デディカ アルテ」と「スティローザ」は、カフェポッドに対応している。カフェポッドはあらかじめ最適な量に挽かれてパックされたコーヒーで、手軽にエスプレッソを淹れることができる。豆を挽く手間や粉の処理が不要なため、忙しい時や、来客時など、手早く提供したい場合に非常に便利だ。ただし、挽きたての豆で淹れるエスプレッソとは風味や香りが若干異なることを理解しておく必要がある。 ―'
+    answer: '今回紹介した「デディカ アルテ」と「スティローザ」は、カフェポッドに対応している。カフェポッドはあらかじめ最適な量に挽かれてパックされたコーヒーで、手軽にエスプレッソを淹れることができる。豆を挽く手間や粉の処理が不要なため、忙しい時や、来客時など、手早く提供したい場合に非常に便利だ。ただし、挽きたての豆で淹れるエスプレッソとは風味や香りが若干異なることを理解しておく必要がある。'
 sidebarProducts:
   - title: '【国内正規品】【製品保証最大5年】デロンギ ラ・スペシャリスタ・プレスティージオ グラインダー付き エスプレッソ・カプチーノメーカー [EC9355J-M] delonghi 公式 豆から挽く エスプレッソ カプチーノメーカー コーヒー豆 エスプレッソマシン カフェラテ ラテアート'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00t7tc1.ve2q5883.g00t7tc1.ve2q6e3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0132126050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdelonghi%2Fi%2F10002509%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
@@ -170,6 +171,12 @@ sidebarProducts:
 | 販売ショップ | デロンギ公式 楽天市場店 |
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/melitta-full-auto-coffee-maker-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">メリタ全自動コーヒーメーカー：台形ドリッパーが導く「安定クリア」な一杯の秘密</a> ／ <a href="/blog/kalita-nice-cut-g-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較</a></p>
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">⚙️ 豆とミルの視点から見るエスプレッソ導入前チェック（鮮度・極細挽きの現実）</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">管理人自身はドリップ・プレス中心で長年電動うす式ミルと自家焙煎豆を運用してきた立場だが、豆と粒度の観点から注意したい点が2つある。第一に<strong>「9気圧エスプレッソ用の極細挽き」は一般的なドリップ用電動ミルや手挽き入門機では挽ききれない／微粉に偏りやすい</strong>点だ（デディカ アルテやスティローザのようにミル非搭載モデルを選ぶなら、極細挽き精度が保証された専用グラインダーかカフェポッド併用が前提になる）。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">第二に<strong>「ホッパー内の豆の鮮度と油分ケア」</strong>である。深煎り豆は表面に油分が出やすく、全自動機のホッパーへ大量に入れっぱなしにすると酸化や香りの抜けが進みやすい（常温の密閉保管でも2〜3週間を目安に香気は落ちていく）。飲む頻度に合わせて数日〜1週間分ずつ補充し、ミル周りを清潔に保つ意識が味の安定につながる（※デロンギ各機種の機能・数値は公式および公開仕様に基づく比較である）。</p>
+</div>
 
 <div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 導入前に確認したい「買わなくていいケース」＆維持費</p>

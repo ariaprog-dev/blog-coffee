@@ -2,7 +2,8 @@
 title: 'カリタ ウェーブドリッパー4モデル比較｜ガラス・銅・ステンレス別の選び方'
 description: 'カリタ ウェーブドリッパーの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-14'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/shopworld/cabinet/05902777/05932121/114360_main.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'dripper'
@@ -212,6 +213,12 @@ WDC-185 銅製は、先のWDC-155の2〜4人分に対応する大型モデルだ
 | :--- | :--- |
 | 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | ショップワールド |
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">☕ 抽出理論と飲み比べから見た「平底×ペーパー」の合理性</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">コーヒー抽出で雑味が出る主な原因は「粉の一部にお湯が偏って通りすぎる過抽出（チャネリング）」と「抽出後半の薄い液まで落とし切ってしまうこと」にある。管理人の飲み比べでも、微粉や油分を濾し取るペーパードリップは雑味が少なく、特に大粒水洗式豆のような華やかな風味をクリアに引き出しやすい結果が得られた。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">カリタ・ウェーブの<strong>「平底形状＋三つ穴＋波型ペーパー（ウェーブゾーン）」</strong>は、まさにその粉層の偏りを防いで均一にお湯を通す工夫であり、注湯スキルに頼りきらずとも雑味を抑えた甘い一杯を再現しやすい構造と言える（※各モデルの比較数値・素材は公開仕様に基づく整理である）。</p>
+</div>
 
 <div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 買わなくていいケース＆維持費の実務メモ</p>

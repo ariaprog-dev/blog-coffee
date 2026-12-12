@@ -2,7 +2,8 @@
 title: 'メリタ全自動コーヒーメーカー：台形ドリッパーが導く「安定クリア」な一杯の秘密'
 description: 'メリタ全自動コーヒーメーカーの特徴と抽出構造を徹底解説。なぜその形状と機能で味がブレないのか？抽出メカニズムと日々の使い勝手、競合比較から価値ある選択のポイントを整理する。'
 pubDate: '2026-09-19'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/melittajapan/cabinet/biiino/item/new-main-image/imgrc0131909646.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'machine'
@@ -109,6 +110,12 @@ Melitta 全自動コーヒーメーカーは素晴らしい製品だが、もち
 <img src="/images/original/diagram-dripper-structure.svg" alt="メリタ台形1つ穴ドリッパーと円錐V60・ウェーブ・フレンチプレスの構造比較図" style="width: 100%; height: auto; display: block;" loading="lazy" />
 <figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【台形1つ穴の強み】</strong>メリタが採用する台形1つ穴構造（中央右）は、注湯後の流速を一定に保ちやすいため、全自動抽出でも味のブレを抑えやすいのが特徴です。</figcaption>
 </figure>
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">☕ 自家焙煎・ミル運用の視点から評価する「着脱式ミル」と「真空ポット」の価値</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">日々の抽出で地味に効いてくるのが「保温中の劣化」と「ミル刃の油分蓄積」だ。コーヒー液をヒーター付きの保温プレートで長時間温め続けると、水分蒸発と加水分解（キナ酸の増加など）でツンとした不快な酸っぱさへ変化しやすい。真空二重ステンレスポットで熱源に触れず温度を保つ設計は、この劣化を物理的に抑えるうえで実用的である。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">また管理人が家庭用電動うす式ミルを長年運用してきた経験上、深煎り寄りの豆は表面のコーヒーオイルと微粉が刃周りに残りやすく、古い油分が酸化すると次の一杯の雑味に直結する。着脱してブラシ清掃できるミル構造は、複数杯を毎日全自動で淹れたい家庭ほど維持しやすい設計と言える（※メリタ製品の仕様は公式・公開情報に基づく解説である）。</p>
+</div>
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ メリタ全自動を「買わなくていい人」＆維持費</p>

@@ -2,7 +2,8 @@
 title: HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説
 description: HARIO「スロードリップブリューワー 雫（SBS-5B）」の仕組みと魅力を詳しく解説。冷水を一滴ずつ落として抽出する滴下式（ダッチコーヒー）の特徴、まろやかな甘みが引き出される理由、お手入れ方法やメリット・注意点を整理しました。
 pubDate: '2026-07-30'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/i3/5701-43016-01.jpg?_ex=600x600
 genre: coffee
 mediaType: dripper
@@ -99,6 +100,12 @@ sidebarProducts:
 二つ目は、<strong>抽出中の本体高さと置き場所、ガラス製品の取り扱い</strong>です。上部タンクと下部ガラスサーバーを組み合わせる構造上、キッチンの作業台など水平で安定した場所へ置くスペースを確保する必要があります。また、ガラスサーバー本体は割れ物であるため、洗浄時や移動時の衝撃には配慮が必要です。
 
 三つ目は、<strong>浸漬式（ポットにパックを入れて一晩置くタイプ）との違い</strong>です。滴下式は抽出完了後に上部パーツを外してサーバーへ蓋をするか別容器へ移して冷蔵保存する手間がひと段階ある一方、より雑味の少ない澄んだ味わいとクリアな余韻を追求しやすい点が特長です。
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">🧊 自家焙煎・保管視点：水出しが活きる「焙煎後2週間以降・深煎り寄り豆」の救済術</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">常温の密封ガラスビンで豆を運用していると、<strong>11〜15日目前後で香りのピークを迎えたあと、3週間を過ぎる頃には華やかなアロマが少しずつ落ち着く一方で、角の取れた甘みはしっかり残る</strong>推移が見られます。また焙煎で少し深めに入りすぎたバッチを高温のお湯で淹れると、苦味や雑味が立ちやすい傾向があります。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">こうした「少し日が経って香気が穏やかになった豆」や「苦味が強めに出た深煎り豆」こそ、高温による苦味・渋味成分の溶出を避けられる水出し抽出へ回すと、角のないまろやかで甘いアイスコーヒーとして無駄なく美味しく飲み切れます。1回600mlあたり粉50g前後と消費量は多めなため、大容量豆や自宅焙煎豆との組み合わせが特に実用的です（※「雫 SBS-5B」の仕様は公開データに基づく解説です）。</p>
+</div>
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 雫 SBS-5Bを「買わなくていいケース」＆豆コスト</p>

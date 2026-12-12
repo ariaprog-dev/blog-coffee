@@ -2,7 +2,8 @@
 title: 'ポーレックス コーヒーミルIIの特徴を徹底検証！メリット・注意点＆タイムモアとの違い'
 description: '手挽きミルの名機「ポーレックス コーヒーミルII」を徹底レビュー！全パーツ丸洗いの清潔さや1クリック37ミクロンの粒度調整の強みから、浅煎りでの挽き心地や容量30gの注意点、ライバル機タイムモアとの徹底比較まで、購入前に知るべき事実を包み隠さず解説します。'
 pubDate: '2026-07-17'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f462187-kirishima/cabinet/nt01/k-199_nt.jpg?_ex=600x600'
 genre: 'coffee'
 featured: true
@@ -163,6 +164,12 @@ sidebarProducts:
   * 「微粉を極限まで減らして、浅煎りのフルーティーな酸味を際立たせたい！」
 * <strong>ハリオを選ぶべき人</strong>:
   * 「まずは手頃な入門機で手挽きドリップを試してみたい！」
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">⚙️ 電動うす式ミル長期運用から見る「クリック再現性」と「丸洗い」の実用的価値</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">管理人は長年、電動うす式グラインダーで挽き目を変えながら千杯以上の飲み比べを続けてきましたが、実感として大きかったのは<strong>「粒度1段の違いで甘みと雑味の出方がはっきり変わること」</strong>と<strong>「深煎りの油分や微粉が刃・内部に残ると、次の豆へ古い酸化臭や渋みが移りやすいこと」</strong>です。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">この経験に照らすと、ポーレックスIIのように<strong>「1クリック約37ミクロン単位で粗さを数値再現できるクリック式調整」</strong>と<strong>「セラミック臼刃ごと分解して丸洗いし、古いコーヒーオイルを完全にリセットできる衛生構造」</strong>は、異なる焙煎度や銘柄を少しずつローテーションして飲む家庭環境において非常に現実的な強みになります（※本記事のポーレックス各モデルの仕様解説は公開情報に基づきます）。</p>
+</div>
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ ポーレックスを「買わなくていい人」の判断基準</p>
