@@ -14,7 +14,7 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	readingTime?: number;
 };
 
-const { title, description, pubDate, updatedDate, heroImage, genre, noindex, sidebarProducts, faq, rating, headings = [], readingTime } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, genre, noindex, isEditorial, sidebarProducts, faq, rating, headings = [], readingTime } = Astro.props;
 
 // 本文中にFAQ（よくある質問）見出しが存在する場合はアコーディオンとの二重表示を防止
 const hasBodyFaq = (headings || []).some((h) => /よくある質問|FAQ|Frequently Asked/i.test(h.text || ''));
@@ -1867,6 +1867,7 @@ const relatedPosts = Array.from(
 				<aside class="sidebar">
 					<div class="sidebar-sticky">
 						<div class="sidebar-sticky-inner">
+						{!isEditorial && (
 						<!-- 広告1: 特選おすすめ商品/バナー -->
 						<div class="sidebar-widget ad-widget">
 							<div class="ad-label">SPONSORED</div>
@@ -1891,6 +1892,7 @@ const relatedPosts = Array.from(
 								</a>
 							)}
 						</div>
+						)}
 
 						<!-- 過去記事10件 -->
 						<div class="sidebar-widget archive-widget">
@@ -1938,9 +1940,11 @@ const relatedPosts = Array.from(
 				<button id="quick-toc-btn" style="background: rgba(255,255,255,0.95); color: #451a03; border: 1.5px solid #fde68a; border-radius: 9999px; padding: 6px 11px; font-size: 0.76rem; font-weight: 700; box-shadow: none; cursor: pointer; display: flex; align-items: center; gap: 4px; white-space: nowrap;">
 					<span>📋</span> 目次
 				</button>
+				{!isEditorial && (
 				<button id="quick-deal-btn" style="background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff; border: none; border-radius: 9999px; padding: 6px 11px; font-size: 0.76rem; font-weight: 700; box-shadow: 0 2px 6px rgba(255,153,0,0.25); cursor: pointer; display: flex; align-items: center; gap: 4px; white-space: nowrap;">
 					<span>🛒</span> 商品を見る
 				</button>
+				)}
 				<button id="quick-top-btn" style="background: rgba(255,255,255,0.9); color: #64748b; border: 1px solid #e2e8f0; border-radius: 9999px; width: 32px; height: 32px; flex-shrink: 0; font-size: 0.8rem; font-weight: 700; box-shadow: 0 2px 6px rgba(0,0,0,0.06); cursor: pointer; display: flex; align-items: center; justify-content: center;">
 					▲
 				</button>

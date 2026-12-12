@@ -6,7 +6,7 @@ updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f462187-kirishima/cabinet/nt01/k-199_nt.jpg?_ex=600x600'
 genre: 'coffee'
 featured: true
-featuredOrder: 1
+featuredOrder: 4
 mediaType: 'grinder'
 tags:
   - 'angle:brewing-science'

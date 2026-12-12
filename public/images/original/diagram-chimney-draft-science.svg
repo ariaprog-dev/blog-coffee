@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 470" width="840" height="470" role="img" aria-labelledby="title-chimney desc-chimney">
+  <title id="title-chimney">ファンなし焙煎機の「煙突効果（自然ドラフト）」と直火・半熱風の排気比較</title>
+  <desc id="desc-chimney">開口部のみの場合と長さ1m・径10cmダクトを載せた場合の自然対流ドラフト圧の差、および直火パンチングと半熱風穴なしシリンダーでの熱・排気挙動の違い</desc>
+  <defs>
+    <style>
+      .bg { fill: #fcfaf7; }
+      .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.5; rx: 12; }
+      .title { font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif; font-size: 18px; font-weight: 700; fill: #3e2723; }
+      .sub { font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif; font-size: 12px; fill: #64748b; }
+      .sec-h { font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif; font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .txt { font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif; font-size: 11px; fill: #334155; }
+      .bold { font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .drum-df { fill: #fff7ed; stroke: #c2410c; stroke-width: 2; stroke-dasharray: 5 4; }
+      .drum-sh { fill: #eff6ff; stroke: #1d4ed8; stroke-width: 2.5; }
+      .casing { fill: #f1f5f9; stroke: #475569; stroke-width: 2; }
+      .flame { fill: #ea580c; }
+      .flow-warm { fill: none; stroke: #dc2626; stroke-width: 2.5; marker-end: url(#arrowRed); }
+      .flow-blue { fill: none; stroke: #2563eb; stroke-width: 2.5; marker-end: url(#arrowBlue); }
+    </style>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="470" class="bg" rx="14" />
+  <rect x="14" y="14" width="812" height="442" fill="none" stroke="#e7dfd5" stroke-width="1.5" rx="12" />
+
+  <text x="32" y="44" class="title">ファンなし小型焙煎機の「煙突効果」と 直火 vs 半熱風の気流比較</text>
+  <text x="32" y="64" class="sub">ΔP = (ρ外気 − ρ排ガス) × g × H により、筒の高さ H が生む浮力差だけで強制排気に近い気流が発生</text>
+
+  <!-- Panel 1: Opening only vs 1m Duct (Stack Effect) -->
+  <rect x="28" y="80" width="256" height="360" class="card" />
+  <text x="44" y="106" class="sec-h">1. 開口部だけ vs 1m煙突</text>
+
+  <!-- Left sub: Opening only -->
+  <text x="50" y="132" class="bold">開口部（ダンパー）のみ</text>
+  <rect x="48" y="170" width="94" height="58" class="casing" rx="4" />
+  <rect x="78" y="166" width="34" height="8" fill="#fcfaf7" />
+  <path d="M 95 190 Q 95 155 78 148" class="flow-warm" />
+  <path d="M 95 190 Q 95 155 112 148" class="flow-warm" />
+  <text x="46" y="246" class="txt">H≈0：出た熱気がすぐ</text>
+  <text x="46" y="260" class="txt">外気と混ざり押し戻され</text>
+  <text x="46" y="274" class="txt">排気が穏やかに留まる。</text>
+
+  <!-- Right sub: With 1m duct -->
+  <text x="172" y="132" class="bold">径10cm×1m 筒あり</text>
+  <rect x="172" y="220" width="90" height="54" class="casing" rx="4" />
+  <rect x="200" y="146" width="34" height="74" fill="#fff1f2" stroke="#64748b" stroke-width="1.8" />
+  <line x1="217" y1="242" x2="217" y2="132" class="flow-warm" />
+  <text x="239" y="182" class="bold">H=1m</text>
+  <text x="239" y="196" class="txt">軽い</text>
+  <text x="239" y="210" class="txt">気柱</text>
+
+  <rect x="42" y="294" width="228" height="132" rx="8" fill="#fffbeb" stroke="#fde68a" />
+  <text x="54" y="314" class="bold">自然ドラフトが急増する理由</text>
+  <text x="54" y="332" class="txt">① 1m分の熱い軽い空気柱が下から</text>
+  <text x="54" y="346" class="txt">   冷たい空気・煙を連続で吸い上げる</text>
+  <text x="54" y="362" class="txt">② 外気や横風が開口部にフタをする</text>
+  <text x="54" y="376" class="txt">   逆流を防ぎ、気流を上へ整流する</text>
+  <text x="54" y="394" class="bold">→ ファンなしでも引きが激増し、</text>
+  <text x="54" y="408" class="bold">   過ドラフトだと熱・香りも抜ける</text>
+
+  <!-- Panel 2: Direct Fire + Chimney -->
+  <rect x="298" y="80" width="256" height="360" class="card" />
+  <text x="314" y="106" class="sec-h">2. 直火（穴あき）× 煙突の罠</text>
+  <text x="314" y="124" class="sub">底穴を熱風が素通り→吸い過ぎやすい</text>
+
+  <rect x="330" y="160" width="192" height="120" class="casing" rx="6" />
+  <rect x="404" y="136" width="44" height="24" fill="#fff1f2" stroke="#64748b" stroke-width="1.5" />
+  <circle cx="426" cy="215" r="34" class="drum-df" />
+  <text x="396" y="219" class="bold">穴あき円筒</text>
+  <!-- Burners -->
+  <ellipse cx="426" cy="268" rx="40" ry="7" class="flame" />
+  <!-- Straight through arrows -->
+  <line x1="412" y1="262" x2="412" y2="128" class="flow-warm" />
+  <line x1="440" y1="262" x2="440" y2="128" class="flow-warm" />
+
+  <rect x="314" y="294" width="224" height="132" rx="8" fill="#fef2f2" stroke="#fecaca" />
+  <text x="326" y="314" class="bold">直火時代の「煙突あり」実測傾向</text>
+  <text x="326" y="332" class="txt">・穴を貫通する熱気ごと吸い出され</text>
+  <text x="326" y="346" class="txt">  対流熱不足・甘みや個性が抜けやすい</text>
+  <text x="326" y="362" class="txt">・同日同豆比較（煙突有無）：</text>
+  <text x="326" y="376" class="bold">  煙突有(雑味高め) vs 無(雑味減)</text>
+  <text x="326" y="394" class="txt">・活かすにはダンパーを狭く絞り</text>
+  <text x="326" y="408" class="txt">  過ドラフトを抑える調整が必要だった</text>
+
+  <!-- Panel 3: Semi-Hot Air (Solid Steel) -->
+  <rect x="568" y="80" width="244" height="360" class="card" />
+  <text x="584" y="106" class="sec-h">3. 半熱風（穴なし）の構造と課題</text>
+  <text x="584" y="124" class="sub">熱は逃げにくいが煙・チャフがこもる</text>
+
+  <rect x="594" y="160" width="192" height="120" class="casing" rx="6" />
+  <rect x="668" y="136" width="44" height="24" fill="#eff6ff" stroke="#64748b" stroke-width="1.5" />
+  <circle cx="690" cy="215" r="34" class="drum-sh" />
+  <text x="658" y="219" class="bold">穴なしステン</text>
+  <ellipse cx="690" cy="268" rx="40" ry="7" class="flame" />
+  <!-- Heat goes around the cylinder -->
+  <path d="M 656 264 Q 636 220 658 175" class="flow-blue" />
+  <path d="M 724 264 Q 744 220 722 175" class="flow-blue" />
+  <line x1="690" y1="176" x2="690" y2="128" class="flow-blue" />
+
+  <rect x="584" y="294" width="212" height="132" rx="8" fill="#eff6ff" stroke="#bfdbfe" />
+  <text x="596" y="314" class="bold">穴なし変更で起きた実体験</text>
+  <text x="596" y="332" class="txt">・十分な予熱＋序盤ダンパー絞りで</text>
+  <text x="596" y="346" class="txt">  金属板の立ち上がり遅れを防ぐ</text>
+  <text x="596" y="362" class="bold">・遮音で1ハゼ音が聞こえず遅れると</text>
+  <text x="596" y="376" class="bold">  火力オーバー→煙滞留・ピリピリ雑味</text>
+  <text x="596" y="394" class="txt">・音を待たず185〜190℃で先行減速</text>
+  <text x="596" y="408" class="txt">  温度変化・香り・時間で判断する</text>
+</svg>

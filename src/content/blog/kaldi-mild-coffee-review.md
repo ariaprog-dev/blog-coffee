@@ -2,6 +2,8 @@
 title: 'カルディ「マイルドカルディ」の真価：定番が選ばれる理由と自宅コーヒーの最適解'
 description: 'カルディの定番「マイルドカルディ」はなぜ多くの人に愛されるのか。自宅ドリップで味わえるその真価と、他の豆との比較から見えてくる明確な強みと割り切りを、コーヒー愛好家が徹底解説します。'
 pubDate: '2026-09-06'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/galman/cabinet/compass1778579603.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'
@@ -114,6 +116,11 @@ sidebarProducts:
 ## 日常の基準豆としての位置づけ
 
 カルディコーヒーファーム マイルドカルディは、コーヒーを日常的に楽しむ人にとって基準にしやすい定番ブレンドだ。特に、豆選びの失敗を避けたい初心者や、毎日飲むコーヒーに安定した味と手頃さを求める層に向いている。
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">☕ 中煎り・ブラジル系を美味しく淹れ切る湯温と保存の現実解</p>
+<p style="margin: 0; font-size: 0.9rem; line-height: 1.75; color: #334155;">ブラジル産をベースにしたマイルドな中煎りブレンドは、お湯の温度ひとつで甘みの出方が変わる。管理人の自家焙煎ブラジル等の飲み比べ経験でも、<strong>88〜90℃のお湯で淹れるとコクと香りが最もバランス良く立ち</strong>、体調や粉量によって少し苦味や雑味が気になる日は<strong>85〜87℃へ湯温を下げる</strong>だけで刺激が和らいだ。また200gパックを1〜2週間ほどで飲み切る前提なら、出し入れ時の結露や匂い移りリスクがある冷蔵庫ではなく、密閉して冷暗所へ常温保管する方が毎日の風味も扱いやすさも安定する（※マイルドカルディの商品特徴は公開情報に基づく解説である）。</p>
+</div>
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 買わなくていい人＆コスト面での選び分け</p>

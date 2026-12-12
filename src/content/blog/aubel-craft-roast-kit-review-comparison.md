@@ -2,7 +2,7 @@
 title: '自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由'
 description: 'アウベルクラフト遠赤コーヒー焙煎キットは、手軽に自家焙煎を楽しみたい人に最適な逸品だ。その独特の設計思想と抽出科学から、安定した豆の膨らみとクリアな風味を生み出すメカニズムを深掘りし、リアルな使用感とコストパフォーマンスを解説する。'
 pubDate: '2026-09-21'
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f232165-tokoname/cabinet/item3/10833667/tkdh-002_s01.jpg?_ex=600x600'
 genre: 'coffee'
@@ -111,14 +111,14 @@ sidebarProducts:
 
 <div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">🔥 自家焙煎15年の視点：直火＋遠赤ネットの理屈とチャフ対策</p>
-<p style="margin: 0 0 12px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">管理人は手網や自作プロパンガス式ドラム焙煎機を15年運用してきましたが、<strong>穴あきのパンチングメタル筒でそのまま直火焙煎をすると、炎の強弱が豆に直接当たって焼き加減が安定しにくい</strong>という壁にぶつかりました（のちにステンレス板シリンダーによる伝導熱ベースへ作り直して解決）。その点、本製品が「風防＋遠赤ネット」で炎の直撃を和らげつつ、「四角いカゴ＋内部の羽根」で強制的に豆を撹拌する設計は、直火手回しの弱点を構造面で補う合理的なアプローチと言えます。</p>
+<p style="margin: 0 0 12px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">管理人は手網や自作プロパンガス式ドラム焙煎機を15年運用してきたが、<strong>穴あきのパンチングメタル筒でそのまま直火焙煎をすると、炎の強弱が豆に直接当たって焼き加減が安定しにくい</strong>という壁にぶつかった（のちに穴なしステンレス板シリンダーでの半熱風に近い構造も試行中だが、遮音でハゼ音が聞き取りにくくなると火力ダウンが遅れて煙が滞留しやすいなど、構造ごとに別の難しさがある）。その点、本製品が「風防＋遠赤ネット」で炎の直撃を和らげつつ、「四角いカゴ＋内部の羽根」で強制的に豆を撹拌する設計は、直火手回しの弱点を構造面で補う合理的なアプローチと言える。</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 10px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
 <img src="/images/original/roaster-chaff-after-roast.webp" alt="直火ドラム焙煎後にバーナー周辺へ落ちたチャフの実例写真" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
-<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">ガス火の上で網や筒を回すとチャフが熱源周りへ落ちやすい。コンロ周りの掃除や事前ケアが大切。</figcaption>
+<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">ガス火の上で網や筒を回すとチャフが熱源周りへ落ちやすい。コンロ周りの掃除や事前ケアが大切である。</figcaption>
 </figure>
 </div>
-<p style="margin: 0; font-size: 0.87rem; line-height: 1.7; color: #475569;">またガスコンロ上での直火・網式焙煎はチャフがコンロ周りへ落ちやすいため、焼く前の水洗いなどの工夫や換気が味と清掃の両面で効いてきます（手網・直火焙煎の下準備は <a href="/guide/home-roasting/" style="color: #92400e; text-decoration: underline;">手網焙煎・自家焙煎の始め方ガイド</a> もあわせて参照ください。なお本記事のアウベルクラフト製品の仕様解説は公式・公開情報に基づくものです）。</p>
+<p style="margin: 0; font-size: 0.87rem; line-height: 1.7; color: #475569;">またガスコンロ上での直火・網式焙煎はチャフがコンロ周りへ落ちやすいため、焼く前の水洗いなどの工夫や換気が味と清掃の両面で効いてくる（手網・直火焙煎の下準備は <a href="/guide/home-roasting/" style="color: #92400e; text-decoration: underline;">手網焙煎・自家焙煎の始め方ガイド</a> もあわせて参照されたい。なお本記事のアウベルクラフト製品の仕様解説は公式・公開情報に基づくものである）。</p>
 </div>
 
 この作業はデメリットではなく、自分の手で豆と向き合い、五感を活用して焼き上げるプロセスは、自家焙煎の魅力の一つである。

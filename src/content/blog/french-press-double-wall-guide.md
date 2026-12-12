@@ -2,7 +2,8 @@
 title: 'フレンチプレス ダブルウォールの選び方ガイド｜保温力・微粉対策・おすすめ3選'
 description: 'ステンレス二重構造（ダブルウォール）フレンチプレスのメリットと選び方を解説。割れにくさ・保温性能・金属メッシュの洗いやすさ別に注目モデルを比較します。'
 pubDate: '2026-10-04'
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hrc/cabinet/tkg11/0727015322506_1.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'
@@ -185,6 +186,18 @@ U字型の注ぎ口は液だれしにくく、ストレスなく注げる配慮�
 
 ただし、食洗機での使用は避けるよう注意書きがあるため、手洗いが前提となる点は割り切りが必要だ。価格も手頃で、フレンチプレスを気軽に試してみたい人に適している。
 
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">☕ 実測から分かった「ミルの粗挽き表示」の落とし穴と湯温・豆の使い分け</p>
+<p style="margin: 0 0 12px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">同じ焙煎豆をフレンチプレス（4分浸漬）とペーパードリップで数多くのバッチにわたり飲み比べてきた結果、<strong>フレンチプレスは微粉とコーヒーオイルがカップに入る分、どうしてもペーパードリップより雑味が乗りやすい</strong>実態があった。特に下の写真のような家庭用電動うす式グラインダー（デロンギ製）では、全体が細かく挽ける機種特性上、最粗の「Coarse」右端にしてもプレス用としてはまだ細かめになり、微粉雑味が目立ちやすいケースがある。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0;">
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
+<img src="/images/original/grinder-delonghi-burr-dial.webp" alt="Extra FineからCoarseの挽き目表示を備えたデロンギ製うす式コーヒーグラインダー実機写真" style="width: 100%; max-height: 260px; object-fit: contain; background: #f8fafc; display: block;" loading="lazy" />
+<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">管理人が長期検証に用いたデロンギ製うす式ミル。同じ「Coarse（粗挽き）」表記でも機種によって実際の粒度はかなり細かめなことがある。</figcaption>
+</figure>
+</div>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;"><strong>現実的なリカバリー策：</strong>もし手持ちのミルで最粗にしても雑味・渋みが強いと感じたら、92℃以上の熱湯にこだわらず<strong>抽出湯温を85〜87℃付近へ少し下げて浸漬する</strong>だけで刺激が大きく和らぐ。また同じ豆でも、豆のオイル感や甘みを厚く出したい時はプレス、大粒水洗式豆のような華やかな紅茶感や柑橘系の香りをクリアに出したい時はペーパードリップ、と使い分ける方が満足度が安定する（※詳細は <a href="/blog/home-roasting-log-insights/" style="color: #92400e; text-decoration: underline;">抽出検証ログ</a> も参照されたい）。</p>
+</div>
+
 <div style="margin: 20px 0; padding: 16px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.96rem;">⚠️ 買わなくていい人＆導入前に知っておくべき現実</p>
 <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
@@ -203,7 +216,7 @@ U字型の注ぎ口は液だれしにくく、ストレスなく注げる配慮�
 
 豆はスーパーで販売されているものでも使用可能だが、専門店でフレンチプレス用に挽いてもらうか、自宅で挽きたての豆を使用することが推奨される。
 
-また、抽出温度を92〜96℃に保つために、温度計付きの電気ケトルがあると、より安定した味を再現できる。初めてのフレンチプレス選びは、自分のライフスタイルや予算に合わせて、まずは手軽なモデルから試してみるのも有効だ。
+また、一般的な抽出温度の目安である92〜96℃を安定して保つためには、温度計付きの電気ケトルがあると再現しやすい（※手持ちのミルで細かめに挽けてしまい雑味が気になる場合は、上記コラムの通り85〜87℃へ下げて調整するのも有効だ）。初めてのフレンチプレス選びは、自分のライフスタイルや予算に合わせて、まずは手軽なモデルから試してみるのも有効だ。
 
 ## よくある質問
 

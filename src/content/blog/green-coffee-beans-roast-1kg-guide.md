@@ -2,6 +2,10 @@
 title: 'コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性'
 description: '自宅焙煎向けコーヒー生豆1kgのチェックポイントを解説。ブラジル・エチオピアなど生産国別の味わい傾向やハンドピック基準、目的別おすすめ生豆を整理します。'
 pubDate: '2026-09-14'
+updatedDate: '2026-12-12'
+experienceVerified: true
+featured: true
+featuredOrder: 2
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/8coffee/cabinet/compass1730964130.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'beans'
@@ -117,6 +121,8 @@ sidebarProducts:
 
 自家焙煎の練習には、このコロンビア スプレモが使用されることがある。中煎りから深煎りまで、どの焙煎度合いでも美味しく仕上がり、飲み飽きない味わいは、自家焙煎の楽しさを教えてくれるはずだ。
 
+**【表の見方のポイント】** 各生豆の販売ショップと最新価格の確認条件を簡潔に整理した。
+
 | 項目 | 詳細 |
 | --- | --- |
 | 価格 | 最新価格は各ショップで確認 |
@@ -154,6 +160,22 @@ sidebarProducts:
 <figcaption style="padding: 10px 14px; font-size: 0.82rem; line-height: 1.6; color: #475569; background: #f8fafc; border-top: 1px solid #e2e8f0;"><strong>【豆タイプ別・焙煎の基本図】</strong>コロンビア・グアテマラなど高地産硬質豆は初期の「水抜き」を丁寧に進めて芯残りを防ぐのがポイント。ブラジル等の軟質・中硬質豆は火が通りやすいため中盤以降の焦げに注意が必要です。</figcaption>
 </figure>
 
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">🌱 自家焙煎15年の実体験：生豆の見た目差・「常温水洗い」・ブラジル豆のハゼ音の罠</p>
+<p style="margin: 0 0 12px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">実際に複数種類の生豆を焼き比べてみると、精製法や産地によって粒のサイズ・張り・薄皮の付き方が大きく異なる。さらに焼く前のひと手間として<strong>「洗わずに焼く」「お湯で洗う」「常温の水で洗う」</strong>を比べると、無洗浄では焦げた薄皮による渋みが混ざりやすく、逆にお湯洗いではチャフはよく落ちるものの甘みの乗りがやや大人しくなる傾向があった。最もバランスが良かったのは<strong>常温の水で手早く薄皮と汚れを流し、ザルでしっかり水気を切ってすぐ焼く方法</strong>である。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0;">
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
+<img src="/images/original/green-beans-washed-lot.webp" alt="中央の切れ目に残る薄皮が確認できる水洗式コーヒー生豆の実物写真" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">粒の揃った水洗式生豆。中央の溝に残る薄皮や汚れを焼く前に常温水で軽く流すだけで後味が整いやすい。</figcaption>
+</figure>
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
+<img src="/images/original/green-beans-variety-comparison.webp" alt="左の濃緑でやや不揃いな生豆と、右の白緑で大粒で張りのある生豆の比較写真" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">産地・精製法による見た目の違い（左は半水洗式らしい深い青緑、右は白緑で大粒・張りのある水洗式豆）。</figcaption>
+</figure>
+</div>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">また、定番で人気の<strong>ブラジルなどの軟質豆</strong>を焼く際は、他と同じつもりで「はっきりした1ハゼの音」を待っていると<strong>1ハゼが非常に小さく数十秒で静かになってしまい、火力ダウンが遅れて後半が急加速・苦味過多になる</strong>ケースが多くあった。音だけを当てにせず、香りや色づき・経過時間を見て早めに火力を落とす意識を持つと失敗が大きく減る（※豆種別の詳細データや保存・抽出手順は <a href="/blog/home-roasting-log-insights/" style="color: #92400e; text-decoration: underline;">自家焙煎ログのまとめ記事</a> にも整理している）。</p>
+</div>
+
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 生豆1kgを「買わなくていいケース」＆目減り計算</p>
 <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
@@ -167,7 +189,7 @@ sidebarProducts:
 | 価格 | 最新価格は各ショップで確認 |
 | 販売ショップ | 8coffee 楽天市場店 |
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由</a> ／ <a href="/blog/noda-horo-round-stocker-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">野田琺瑯ラウンドストッカー：コーヒー豆の鮮度を守る逸品を徹底レビュー</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-roasting-log-insights/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎15年の試行錯誤ログから見えた、雑味を減らし甘みを残す5原則</a> ／ <a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由</a> ／ <a href="/blog/noda-horo-round-stocker-coffee/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">野田琺瑯ラウンドストッカー：コーヒー豆の鮮度を守る逸品を徹底レビュー</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ベトナム RADAR FARM Dungさんのアラビカ カティモール</strong></div>

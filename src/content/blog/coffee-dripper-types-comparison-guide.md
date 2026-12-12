@@ -2,7 +2,8 @@
 title: '【徹底比較】コーヒードリッパーの種類と味の違い完全ガイド！ペーパー・ネル・金属・陶器・V60の選び方'
 description: 'ペーパー・ネル・金属・陶器・HARIO V60の味やオイル感、手入れの違いを徹底比較。あなたにぴったりのドリッパーが必ず見つかる選び方ガイド。'
 pubDate: '2026-09-08'
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-12'
+experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tonya/cabinet/photo/2022/335798-1.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'dripper'
@@ -157,6 +158,12 @@ V60は、日々のコンディションや豆に合わせて注ぎ方を変え�
 とにかく手軽さを優先したいなら、ペーパードリップが実用的だ。毎日欠かさずコーヒーを飲む人にとって後片付けの軽さは大きな利点になり、雑味のないクリアな味わいが豆の個性を素直に引き出す。
 
 一方で、コーヒーに深いコクとまろやかさを求めるならネルドリップも選択肢に入る。煮沸と冷蔵保管の手間は掛かるものの、布フィルターならではの濃厚な質感を出せる。
+
+<div class="experience-column" style="margin: 20px 0; padding: 16px 18px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
+<p style="margin: 0 0 8px 0; font-weight: 700; color: #78350f; font-size: 0.96rem;">☕ 千杯以上の飲み比べ実測：ペーパードリップと浸漬式（プレス）の味の違い</p>
+<p style="margin: 0 0 10px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">管理人は同じバッチで焼いた豆を「ペーパードリップ」と「フレンチプレス」で長期にわたり直接飲み比べてきた。同一の豆でも、<strong>ペーパードリップは微粉と余分な油分が紙で濾されるため雑味が少なく、特に大粒で華やかな豆の紅茶感や柑橘系の爽やかな風味がプレスより明確に立ち上がりやすい</strong>傾向があった。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">またお湯の温度による変化も大きく、中煎り〜中深煎り中心の比較では<strong>88〜90℃帯</strong>がコクと香りのバランスに最も優れる一方、苦味や渋みが立ちやすい時は<strong>85〜87℃へ少し湯温を下げる</strong>と雑味が目立たなくなる。中深煎り寄りの豆で91℃以上の高温を使うと酸・苦味・雑味が前に出て甘みが抑えられる場合もあるため、器具だけでなく湯温調整をセットで意識すると失敗が減る（※詳しい検証データは <a href="/blog/home-roasting-log-insights/" style="color: #92400e; text-decoration: underline;">抽出検証ログまとめ</a> も参照されたい）。</p>
+</div>
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 買い増し不要なケース＆維持費比較</p>
