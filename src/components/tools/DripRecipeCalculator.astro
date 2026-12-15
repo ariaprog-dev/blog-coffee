@@ -10,6 +10,9 @@ const {
 	defaultMethod = 'takagi',
 	showFullPageLink = true,
 } = Astro.props;
+
+const TitleTag = compact ? 'h3' : 'h2';
+const SubTag = compact ? 'h4' : 'h3';
 ---
 
 <section
@@ -25,7 +28,7 @@ const {
 				<a href="/tools/drip-recipe/" class="tool-full-link">専用ページで大きく使う →</a>
 			)}
 		</div>
-		<h3 class="tool-title">ハンドドリップ抽出レシピ＆湯量計算機</h3>
+		<TitleTag class="tool-title">ハンドドリップ抽出レシピ＆湯量計算機</TitleTag>
 		<p class="tool-subtitle">
 			高木まろやか式（2分蒸らし＋バイパス希釈）や標準ドリップ・フレンチプレス・水出しまで、杯数と好みの濃さに合わせて豆量・湯量配分・適正湯温を自動算出します。
 		</p>
@@ -101,10 +104,14 @@ const {
 
 	<div class="recipe-steps-panel">
 		<div class="steps-head">
-			<h4 class="steps-title" data-out="steps-heading">高木まろやか式 3ステップ配分</h4>
+			<SubTag class="steps-title" data-out="steps-heading">高木まろやか式 3ステップ配分（細口ケトル不要）</SubTag>
 			<button type="button" class="copy-btn" data-action="copy">📋 レシピをコピー</button>
 		</div>
-		<ol class="recipe-step-list" data-out="steps-list"></ol>
+		<ol class="recipe-step-list" data-out="steps-list">
+			<li><strong>【0:00〜2:00】少量蒸らし</strong>：粉全体が湿るお湯 <span class="step-highlight">27ml</span> を注ぎ、スプーンで軽く混ぜてペースト状にして<strong>2分間静置</strong>します。</li>
+			<li><strong>【2:00〜】一気出し</strong>：2分経ったら粉の嵩の約2倍を目安に <span class="step-highlight">99ml</span>（累計 126ml）を一気に注ぎ、落ちきるまで待ちます。</li>
+			<li><strong>【落ちきり後】バイパス希釈</strong>：サーバーに落ちた濃厚液へ、綺麗なお湯 <span class="step-highlight">99ml</span> を直接注いで割れば完成です（累計 225ml）。</li>
+		</ol>
 	</div>
 
 	<div class="timer-panel" data-out="timer-panel">
@@ -128,7 +135,7 @@ const {
 		<div class="timer-bar-wrap" aria-hidden="true">
 			<div class="timer-bar-fill" data-out="timer-bar"></div>
 		</div>
-		<p class="timer-hint" data-out="timer-hint"></p>
+		<p class="timer-hint" data-out="timer-hint">0:00〜2:00 蒸らし静置 → 2:00で一気出し（タイマー合計目安 2:45）</p>
 	</div>
 </section>
 

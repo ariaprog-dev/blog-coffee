@@ -6,6 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/k-online-shop/cabinet/09440415/imgrc0153417508.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:brewing-science'

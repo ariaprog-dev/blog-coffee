@@ -17,6 +17,9 @@ type Props = CollectionEntry<'blog'>['data'] & {
 
 const { title, description, pubDate, updatedDate, heroImage, genre, noindex, isEditorial, sidebarProducts, faq, rating, headings = [], readingTime, hideHeroImage = false } = Astro.props;
 
+// ドメイン評価回復中のため、サイドバーの楽天SPONSORED枠・商品ボタンを一時停止
+const PAUSE_SIDEBAR_SPONSORED = true;
+
 // 本文中にFAQ（よくある質問）見出しが存在する場合はアコーディオンとの二重表示を防止
 const hasBodyFaq = (headings || []).some((h) => /よくある質問|FAQ|Frequently Asked/i.test(h.text || ''));
 
@@ -1755,7 +1758,7 @@ const relatedPosts = Array.from(
 
 						<!-- E-E-A-T 著者プロフィールカード -->
 						<section class="author-card" aria-label="この記事の執筆者">
-							<img src="/images/profile-beans.png" alt="珈琲豆仙人" class="author-avatar" loading="lazy" />
+							<img src="/images/profile-beans.webp" alt="珈琲豆仙人" class="author-avatar" loading="lazy" />
 							<div class="author-info">
 								<div class="author-header">
 									<span class="author-label">WRITTEN BY</span>
@@ -1842,7 +1845,7 @@ const relatedPosts = Array.from(
 
 								<!-- E-E-A-T 著者プロフィールカード -->
 								<section class="author-card" aria-label="この記事の執筆者">
-									<img src="/images/profile-beans.png" alt="珈琲豆仙人" class="author-avatar" loading="lazy" />
+									<img src="/images/profile-beans.webp" alt="珈琲豆仙人" class="author-avatar" loading="lazy" />
 									<div class="author-info">
 										<div class="author-header">
 											<span class="author-label">WRITTEN BY</span>
@@ -1868,7 +1871,7 @@ const relatedPosts = Array.from(
 				<aside class="sidebar">
 					<div class="sidebar-sticky">
 						<div class="sidebar-sticky-inner">
-						{!isEditorial && (
+						{!isEditorial && !PAUSE_SIDEBAR_SPONSORED && (
 						<!-- 広告1: 特選おすすめ商品/バナー -->
 						<div class="sidebar-widget ad-widget">
 							<div class="ad-label">SPONSORED</div>
@@ -1941,7 +1944,7 @@ const relatedPosts = Array.from(
 				<button id="quick-toc-btn" style="background: rgba(255,255,255,0.95); color: #451a03; border: 1.5px solid #fde68a; border-radius: 9999px; padding: 6px 11px; font-size: 0.76rem; font-weight: 700; box-shadow: none; cursor: pointer; display: flex; align-items: center; gap: 4px; white-space: nowrap;">
 					<span>📋</span> 目次
 				</button>
-				{!isEditorial && (
+				{!isEditorial && !PAUSE_SIDEBAR_SPONSORED && (
 				<button id="quick-deal-btn" style="background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff; border: none; border-radius: 9999px; padding: 6px 11px; font-size: 0.76rem; font-weight: 700; box-shadow: 0 2px 6px rgba(255,153,0,0.25); cursor: pointer; display: flex; align-items: center; gap: 4px; white-space: nowrap;">
 					<span>🛒</span> 商品を見る
 				</button>

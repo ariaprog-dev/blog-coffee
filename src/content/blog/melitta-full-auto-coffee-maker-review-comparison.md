@@ -6,6 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/melittajapan/cabinet/biiino/item/new-main-image/imgrc0131909646.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:comparison'

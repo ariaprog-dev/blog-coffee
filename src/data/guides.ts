@@ -138,7 +138,7 @@ export function getRecommendedGuidesForPost(
 				label: '自家焙煎を始める',
 				title: '手網焙煎・自家焙煎の始め方完全ガイド',
 				description:
-					'1回100〜150gの適量、焙煎直前の生豆水洗い・湯洗い、Siセンサー対策、1ハゼ/2ハゼの見極めまで実践手順を解説。',
+					'1回100〜150gの適量、焙煎直前の生豆水洗い、Siセンサー対策、1ハゼ/2ハゼの見極めまで実践手順を解説。',
 				icon: '🍳',
 				role: 'primary',
 			},

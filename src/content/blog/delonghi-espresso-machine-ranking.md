@@ -6,6 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/delonghi/cabinet/06618479/item/12570740/0132126050.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'machine'
 tags:
   - 'angle:ranking'

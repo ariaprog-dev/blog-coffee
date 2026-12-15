@@ -6,6 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f462187-kirishima/cabinet/nt01/k-199_nt.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 featured: true
 featuredOrder: 4
 mediaType: 'grinder'

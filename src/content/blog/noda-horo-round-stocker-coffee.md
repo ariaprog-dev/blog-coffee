@@ -6,7 +6,8 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/gbft-ltd/cabinet/img04/nt-n13n-ur82.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'beans'
+noindex: true
+mediaType: 'dripper'
 tags:
   - 'angle:review'
 faq:

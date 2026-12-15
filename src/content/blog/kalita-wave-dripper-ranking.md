@@ -6,6 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/shopworld/cabinet/05902777/05932121/114360_main.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'dripper'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/shopworld/cabinet/05902777/05932121/114360_main.jpg?_ex=600x600'

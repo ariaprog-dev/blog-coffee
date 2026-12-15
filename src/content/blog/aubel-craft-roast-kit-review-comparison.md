@@ -6,7 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f232165-tokoname/cabinet/item3/10833667/tkdh-002_s01.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'beans'
+mediaType: 'machine'
 tags:
   - 'angle:comparison'
 faq:
@@ -134,7 +134,7 @@ sidebarProducts:
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ アウベルクラフトを「買わなくていい人」＆注意ポイント</p>
 <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
-<li><strong>10〜15分間ハンドルを回し続けるのが負担な人</strong>：基本200gをコンロ上で連続回転させるため、手首や肩の疲労・煙対策が必要です。まずは数千円の手網（<a href="/guide/home-roasting/" style="color: #9a3412; text-decoration: underline;">手網焙煎ガイド</a>）で感触を確かめるか、完全自動を望む場合は電動式（<a href="/blog/gene-cafe-cbr101a-roaster-review/" style="color: #9a3412; text-decoration: underline;">Gene Cafe等</a>）が合います。</li>
+<li><strong>10〜15分間ハンドルを回し続けるのが負担な人</strong>：基本200gをコンロ上で連続回転させるため、手首や肩の疲労・煙対策が必要です。まずは数千円の手網（<a href="/guide/home-roasting/" style="color: #9a3412; text-decoration: underline;">手網焙煎ガイド</a>）で感触を確かめるか、完全自動を望む場合は電動式（<a href="/blog/home-coffee-roaster-ranking/" style="color: #9a3412; text-decoration: underline;">家庭用焙煎機比較</a>）が合います。</li>
 <li><strong>家庭用Siセンサーコンロとの相性</strong>：安全センサーが解除できないコンロでは途中で自動弱火になるため、カセットコンロや解除機能付きコンロの有無を事前確認する必要があります。</li>
 </ul>
 </div>

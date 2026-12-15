@@ -6,7 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hrc/cabinet/tkg11/0727015322506_1.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'beans'
+mediaType: 'dripper'
 tags:
   - 'angle:guide'
 faq:
@@ -206,7 +206,7 @@ U字型の注ぎ口は液だれしにくく、ストレスなく注げる配慮�
 </ul>
 </div>
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/aeropress-coffee-maker-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">エアロプレス コーヒーメーカーの選び方ガイド｜モデル別比較と失敗しない抽出基準</a> ／ <a href="/blog/hario-cold-brew-dripper-shizuku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">HARIO 雫 SBS-5Bで激変！水出しコーヒーの味が決まる秘密と特徴解説</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/guide/brewing/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">抽出理論とおすすめの淹れ方（高木まろやか式）</a> ／ <a href="/tools/drip-recipe/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハンドドリップ＆フレンチプレス抽出レシピ計算機</a></p>
 
 ## フレンチプレス生活を始めるための最初のステップ
 

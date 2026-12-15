@@ -6,6 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/inter-c/cabinet/08642320/11403003/fs-pk-main.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'kettle'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/inter-c/cabinet/08642320/11403003/fs-pk-main.jpg?_ex=600x600'

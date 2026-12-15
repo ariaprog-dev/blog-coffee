@@ -6,6 +6,7 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/smartkitchen/cabinet/25/s10011927-001.jpg?_ex=600x600'
 genre: 'coffee'
+noindex: true
 mediaType: 'grinder'
 featured: true
 tags:

@@ -8,6 +8,9 @@ const {
 	compact = false,
 	showFullPageLink = true,
 } = Astro.props;
+
+const TitleTag = compact ? 'h3' : 'h2';
+const SubTag = compact ? 'h4' : 'h3';
 ---
 
 <section
@@ -22,7 +25,7 @@ const {
 				<a href="/tools/cost-calculator/" class="tool-full-link">専用ページで詳しく比較 →</a>
 			)}
 		</div>
-		<h3 class="tool-title">コーヒー1杯単価＆年間コスパシミュレーター</h3>
+		<TitleTag class="tool-title">コーヒー1杯単価＆年間コスパシミュレーター</TitleTag>
 		<p class="tool-subtitle">
 			生豆自家焙煎の「焙煎後の目減り（歩留まり率）」まで織り込んで、生豆・大容量豆・専門店豆・コンビニ/カフェの1杯原価と年間コスト・器具代の回収期間をリアルに比較できます。
 		</p>
@@ -30,7 +33,7 @@ const {
 
 	<div class="cost-controls-grid">
 		<div class="input-panel">
-			<h4 class="panel-title">1. あなたの飲むペース</h4>
+			<SubTag class="panel-title">1. あなたの飲むペース</SubTag>
 			<div class="field-row">
 				<label class="field-label">1日の杯数</label>
 				<div class="stepper-row">
@@ -65,7 +68,7 @@ const {
 		</div>
 
 		<div class="input-panel">
-			<h4 class="panel-title">2. 豆・外食の価格設定</h4>
+			<SubTag class="panel-title">2. 豆・外食の価格設定</SubTag>
 			<div class="field-row">
 				<span class="field-label">生豆 1kg 価格（自家焙煎）</span>
 				<div class="num-unit-wrap">
@@ -115,14 +118,51 @@ const {
 
 	<div class="comparison-results">
 		<div class="results-head">
-			<h4 class="panel-title">シミュレーション結果（月間 <span data-out="monthly-cups">60</span>杯 / 年間 <span data-out="yearly-cups">720</span>杯）</h4>
+			<SubTag class="panel-title">シミュレーション結果（月間 <span data-out="monthly-cups">60</span>杯 / 年間 <span data-out="yearly-cups">720</span>杯）</SubTag>
 		</div>
 
-		<div class="bar-chart-list" data-out="chart-list"></div>
+		<div class="bar-chart-list" data-out="chart-list">
+			<div class="cost-row">
+				<div class="cost-row-top">
+					<span class="cost-name">🔥 生豆1kg 自家焙煎</span>
+					<span class="cost-nums">1杯 48円 ／ 月 2,874円 ／ 年 34,490円</span>
+				</div>
+				<div class="cost-track">
+					<div class="cost-fill" style="width:32%;background:#b45309;"></div>
+				</div>
+			</div>
+			<div class="cost-row">
+				<div class="cost-row-top">
+					<span class="cost-name">📦 大容量市販豆 (1kg)</span>
+					<span class="cost-nums">1杯 36円 ／ 月 2,160円 ／ 年 25,920円</span>
+				</div>
+				<div class="cost-track">
+					<div class="cost-fill" style="width:24%;background:#059669;"></div>
+				</div>
+			</div>
+			<div class="cost-row">
+				<div class="cost-row-top">
+					<span class="cost-name">☕ 専門店・カルディ等 (200g)</span>
+					<span class="cost-nums">1杯 86円 ／ 月 5,130円 ／ 年 61,560円</span>
+				</div>
+				<div class="cost-track">
+					<div class="cost-fill" style="width:57%;background:#0284c7;"></div>
+				</div>
+			</div>
+			<div class="cost-row">
+				<div class="cost-row-top">
+					<span class="cost-name">🏪 コンビニ / カフェ</span>
+					<span class="cost-nums">1杯 150円 ／ 月 9,000円 ／ 年 108,000円</span>
+				</div>
+				<div class="cost-track">
+					<div class="cost-fill" style="width:100%;background:#64748b;"></div>
+				</div>
+			</div>
+		</div>
 
 		<div class="payback-panel">
 			<div class="payback-head">
-				<h4 class="panel-title">3. 初期道具代の回収目安（損益分岐点）</h4>
+				<SubTag class="panel-title">3. 初期道具代の回収目安（損益分岐点）</SubTag>
 				<div class="pill-group">
 					<button type="button" class="pill-btn is-active" data-gear="4000">手網セット (4,000円)</button>
 					<button type="button" class="pill-btn" data-gear="12000">手網＋手挽きミル (12,000円)</button>
@@ -139,13 +179,13 @@ const {
 				</div>
 				<div class="payback-stat is-highlight">
 					<span class="stat-label">外食・コンビニから自家焙煎へ切替で年間差額</span>
-					<strong class="stat-big" data-out="yearly-save-cafe">+0円</strong>
-					<span class="stat-sub" data-out="payback-cafe">回収期間：-</span>
+					<strong class="stat-big" data-out="yearly-save-cafe">+73,510円</strong>
+					<span class="stat-sub" data-out="payback-cafe">約 20日 で元が取れる</span>
 				</div>
 				<div class="payback-stat">
 					<span class="stat-label">専門店豆(200g)から自家焙煎で年間差額</span>
-					<strong class="stat-big" data-out="yearly-save-shop">+0円</strong>
-					<span class="stat-sub" data-out="payback-shop">回収期間：-</span>
+					<strong class="stat-big" data-out="yearly-save-shop">+27,070円</strong>
+					<span class="stat-sub" data-out="payback-shop">約 1.8ヶ月 で元が取れる</span>
 				</div>
 			</div>
 			<p class="cost-footnote">

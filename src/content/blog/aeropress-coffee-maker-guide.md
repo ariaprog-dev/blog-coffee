@@ -6,7 +6,8 @@ updatedDate: '2026-12-12'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/oc-shop/cabinet/item/09710650/imgrc0102524767.jpg?_ex=600x600'
 genre: 'coffee'
-mediaType: 'beans'
+noindex: true
+mediaType: 'dripper'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/oc-shop/cabinet/item/09710650/imgrc0102524767.jpg?_ex=600x600'
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/tsujimoto/cabinet/img/gear/g_aeropressgo/aeropressgo.jpg?_ex=600x600'

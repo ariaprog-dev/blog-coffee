@@ -159,14 +159,14 @@ sidebarProducts:
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ ナイスカットGを「買わなくていい人」＆維持の注意点</p>
 <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
-<li><strong>1日1〜2杯だけ・省スペース重視の人</strong>：本体重量2.3kg・電源コード必須で置き場所を取るため、1〜2杯分なら手挽きの <a href="/blog/timemore-c3-hand-grinder-guide/" style="color: #9a3412; text-decoration: underline;">タイムモアC3</a> の方が収納性と初期費用のバランスに優れます。</li>
+<li><strong>1日1〜2杯だけ・省スペース重視の人</strong>：本体重量2.3kg・電源コード必須で置き場所を取るため、1〜2杯分ならコンパクトな手挽きミルの方が収納性と初期費用のバランスに優れます。</li>
 <li><strong>家庭用エスプレッソ極細挽き目的</strong>：ドリップ〜フレンチプレス特化設計のため、本格エスプレッソ用の極細挽き用途には向きません。また替刃や安全ヒューズ交換等の部品対応も考慮に入れておくと長期運用で安心です。</li>
 </ul>
 </div>
 
 ---
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/timemore-c3-hand-grinder-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">タイムモア C3 手挽きミル選び方ガイド｜S2C660臼刃の特徴とC2・セラミック刃比較</a> ／ <a href="/blog/coffee-dripper-types-comparison-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【徹底比較】コーヒードリッパーの種類と味の違い完全ガイド！ペーパー・ネル・金属・陶器・V60の選び方</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/guide/equipment/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">おうちコーヒー器具の選び方と揃え方（刃の構造・投資の優先順位）</a> ／ <a href="/tools/drip-recipe/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハンドドリップ抽出レシピ＆タイマー計算機</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>カリタ ナイスカットG 電動コーヒーミル</strong></div>

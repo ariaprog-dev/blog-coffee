@@ -30,7 +30,7 @@ const mediaCoverMeta: Record<string, { eng: string; label: string; icon: string 
 	machine: { eng: 'ROASTER & MACHINE', label: '焙煎機・マシン検証', icon: '🔥' },
 };
 
-const genres = [
+const allGenres = [
 	{ id: 'all', label: 'すべて' },
 	{ id: 'beans', label: '☕ コーヒー豆・粉' },
 	{ id: 'grinder', label: '⚙ ミル・グラインダー' },
@@ -38,6 +38,8 @@ const genres = [
 	{ id: 'kettle', label: '🫖 ケトル・ポット' },
 	{ id: 'machine', label: '☕️ エスプレッソ・マシン' },
 ];
+const availableGenres = new Set(posts.map((p) => p.data.mediaType || p.data.genre || ''));
+const genres = allGenres.filter((g) => g.id === 'all' || availableGenres.has(g.id));
 
 const mediaBadgeMap: Record<string, { label: string; icon: string }> = {
 	beans: { label: '珈琲豆', icon: '☕' },
@@ -719,7 +721,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 						<figcaption>自家焙煎の実機検証記録</figcaption>
 					</figure>
 					<figure class="editorial-intro-photo">
-						<img src="/images/profile-beans.png" alt="自家焙煎したコーヒー豆を保管する自宅のキャニスター" loading="eager" />
+						<img src="/images/profile-beans.webp" alt="自家焙煎したコーヒー豆を保管する自宅のキャニスター" loading="eager" />
 						<figcaption>常温密封ビンでの保管・飲み頃検証</figcaption>
 					</figure>
 				</div>

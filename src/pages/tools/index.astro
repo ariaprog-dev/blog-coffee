@@ -7,6 +7,9 @@ import '../../styles/guide.css';
 	title="おうちコーヒー便利ツール一覧｜抽出レシピ・1杯単価計算機"
 	description="自家焙煎歴15年の管理人が実体験をもとに設計したおうちコーヒー専用無料Webツール。高木まろやか式対応の抽出レシピ＆タイマー計算機と、生豆歩留まり込みの1杯単価・年間コスパシミュレーターを使えます。"
 	pubDate={new Date('2026-12-07')}
+	updatedDate={new Date('2026-12-15')}
+	heroImage="/images/profile-beans.webp"
+	hideHeroImage={true}
 >
 	<div class="guide-article">
 		<div class="guide-lead">
@@ -35,16 +38,69 @@ import '../../styles/guide.css';
 			</a>
 		</div>
 
+		<h2>2つの計算ツールの使い分けと設計基準</h2>
+		<p>
+			当サイトのWebツールは、汎用レシピの平均値ではなく<strong>自家焙煎歴15年の実体験と抽出理論（標準マグ1杯＝豆15g：湯225ml、焙煎歩留まり78〜86%）</strong>をもとに組んでいます。登録不要・無料で、スマートフォンからキッチンでもそのまま操作できます。
+		</p>
+		<div class="guide-table-wrap">
+			<table class="guide-table">
+				<thead>
+					<tr>
+						<th>ツール名</th>
+						<th>主な用途・向いている場面</th>
+						<th>織り込んでいる固有条件</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td><strong><a href="/tools/drip-recipe/">抽出レシピ＆タイマー計算機</a></strong></td>
+						<td>毎朝のドリップ、来客時の2〜6杯まとめ淹れ、水出しやフレンチプレスの比率確認</td>
+						<td>高木まろやか式2分蒸らし＆バイパス希釈、焙煎度別湯温（82〜93℃）、粉の吸水ロス</td>
+					</tr>
+					<tr>
+						<td><strong><a href="/tools/cost-calculator/">1杯単価＆年間コスパ計算機</a></strong></td>
+						<td>生豆自家焙煎を始める前のコスト試算、コンビニ・カフェ通いとの年間差額比較</td>
+						<td>浅86%・中82%・深78%の焙煎歩留まり、燃料費（1円/杯）・フィルター代（3円/杯）・器具回収月数</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+		<h2>実践のヒント：まずは「1回100〜150gの少量焙煎」×「1:15抽出」から</h2>
+		<p>
+			手網焙煎でも家庭用焙煎機でも、最初は一度に大量に焼くより<strong>1回100〜150g単位で焼いて常温密封ビンで管理する</strong>方が焼きムラと酸化を防ぎやすくなります。また、抽出時は毎回豆と湯量をキッチンスケールで合わせるだけでも味のブレが劇的に減ります。
+		</p>
+
+		<div class="tools-photo-pair">
+			<figure class="guide-photo-card">
+				<img src="/images/original/roasted-beans-cooling-tray.webp" alt="焙煎直後に冷却した自家焙煎コーヒー豆" loading="lazy" />
+				<figcaption>1回100〜150g単位の自家焙煎なら、焼き上がり量や1杯単価も計算通りに管理しやすくなります。</figcaption>
+			</figure>
+			<figure class="guide-photo-card">
+				<img src="/images/original/diagram-dripper-structure.svg" alt="円すい形・台形・フラット底ドリッパーの構造図解" loading="lazy" />
+				<figcaption>計算機で基本の湯量（1:15）を決めた上で、お持ちのドリッパー形状に合わせて湯温を微調整できます。</figcaption>
+			</figure>
+		</div>
+
 		<div class="guide-callout guide-callout-tip">
 			<p class="guide-callout-title">📖 基礎知識ガイドとあわせて活用する</p>
 			<p>
-				計算機の理論背景や失敗しないコツは、<a href="/guide/brewing/">抽出理論とおすすめの淹れ方（高木まろやか式）</a> および <a href="/guide/home-roasting/">手網焙煎・自家焙煎の始め方</a> に詳しくまとめています。
+				計算機の理論背景や失敗しないコツは、<a href="/guide/brewing/">抽出理論とおすすめの淹れ方（高木まろやか式）</a>・<a href="/guide/home-roasting/">手網焙煎・自家焙煎の始め方</a>・<a href="/blog/home-roasting-log-insights/">自家焙煎15年の実験ログ</a> に詳しくまとめています。
 			</p>
 		</div>
 	</div>
 </Layout>
 
 <style>
+	.tools-photo-pair {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1.25rem;
+		margin: 1.25rem 0 1.75rem;
+	}
+	.tools-photo-pair .guide-photo-card {
+		margin: 0;
+	}
 	.tools-hub-grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
