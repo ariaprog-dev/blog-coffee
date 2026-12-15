@@ -34,9 +34,9 @@ const allGenres = [
 	{ id: 'all', label: 'すべて' },
 	{ id: 'beans', label: '☕ コーヒー豆・粉' },
 	{ id: 'grinder', label: '⚙ ミル・グラインダー' },
-	{ id: 'dripper', label: '🫗 ドリッパー・器具' },
+	{ id: 'dripper', label: '🫗 ドリッパー・抽出器具' },
 	{ id: 'kettle', label: '🫖 ケトル・ポット' },
-	{ id: 'machine', label: '☕️ エスプレッソ・マシン' },
+	{ id: 'machine', label: '🔥 焙煎機・マシン' },
 ];
 const availableGenres = new Set(posts.map((p) => p.data.mediaType || p.data.genre || ''));
 const genres = allGenres.filter((g) => g.id === 'all' || availableGenres.has(g.id));
@@ -44,9 +44,9 @@ const genres = allGenres.filter((g) => g.id === 'all' || availableGenres.has(g.i
 const mediaBadgeMap: Record<string, { label: string; icon: string }> = {
 	beans: { label: '珈琲豆', icon: '☕' },
 	grinder: { label: 'ミル', icon: '⚙' },
-	dripper: { label: 'ドリッパー', icon: '🫗' },
+	dripper: { label: '抽出器具', icon: '🫗' },
 	kettle: { label: 'ケトル', icon: '🫖' },
-	machine: { label: 'マシン', icon: '☕️' },
+	machine: { label: '焙煎・機器', icon: '🔥' },
 };
 
 interface ArticleTypeBadge {
@@ -798,7 +798,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 								featuredPosts.map((post, idx) => {
 									const media = post.data.mediaType ? mediaBadgeMap[post.data.mediaType] : null;
 									const tb = getArticleTypeBadge(post);
-									const ribbonLabel = idx === 0 ? '👑 殿堂入り' : idx === 1 ? '✨ 決定版' : '🔥 人気No.1';
+									const ribbonLabel = idx === 0 ? '👑 一次記録' : idx === 1 ? '✨ 決定版' : '📌 注目ガイド';
 									const cover = mediaCoverMeta[post.data.mediaType || 'beans'] || mediaCoverMeta.beans;
 									return (
 										<a
