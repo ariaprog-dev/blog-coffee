@@ -707,7 +707,7 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 					<span class="editorial-intro-badge">☕ 自家焙煎歴15年・一次記録＋公式仕様データ</span>
 					<h2 class="editorial-intro-title">手網から回転ドラム自作まで続けた実体験と、客観スペック検証の両輪でお届けします</h2>
 					<p class="editorial-intro-text">
-						「珈琲暮らし」は、手網焙煎・オーブン焙煎・ガス回転ドラムの実験記録から見えた雑味を減らす工夫と、未所持器具も含めたメーカー公表仕様の比較条件を整理した専門メディアです。まずは生豆の選び方や抽出計算ツールからご活用ください。
+						「珈琲暮らし」は、手網焙煎・オーブン焙煎・ガス回転ドラムの実験記録から見えた雑味を減らす工夫と、未所持器具も含めたメーカー公表仕様の比較条件を整理した個人ブログです。まずは生豆の選び方や抽出計算ツールからご活用ください。
 					</p>
 					<div class="editorial-intro-links">
 						<a href="/blog/home-roasting-log-insights/" class="editorial-intro-link">🔥 自家焙煎15年の実験ログを見る</a>
@@ -788,17 +788,17 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 					<section class="featured-section" id="featuredSection">
 						<div class="featured-header">
 							<div class="featured-header-top">
-								<h2 class="featured-heading">👑 編集部厳選の決定版ガイド</h2>
+								<h2 class="featured-heading">☕ まず読んでほしいおすすめ記事</h2>
 								<span class="swipe-hint">スワイプで全{featuredPosts.length}件 ➔</span>
 							</div>
-							<p class="featured-subheading">初めての一杯から極上の抽出器具まで。珈琲暮らし編集部が自信を持って推す必読レビュー</p>
+							<p class="featured-subheading">自家焙煎の実測ログや生豆の選び方、電動ミルの仕様比較など、最初に押さえておきたい中心記事をまとめました。</p>
 						</div>
 						<div class="featured-grid">
 							{
 								featuredPosts.map((post, idx) => {
 									const media = post.data.mediaType ? mediaBadgeMap[post.data.mediaType] : null;
 									const tb = getArticleTypeBadge(post);
-									const ribbonLabel = idx === 0 ? '👑 一次記録' : idx === 1 ? '✨ 決定版' : '📌 注目ガイド';
+									const ribbonLabel = idx === 0 ? '☕ 一次記録' : idx === 1 ? '📖 おすすめ' : '📌 注目ガイド';
 									const cover = mediaCoverMeta[post.data.mediaType || 'beans'] || mediaCoverMeta.beans;
 									return (
 										<a
