@@ -52,18 +52,28 @@ const resolvedImageUrl = heroImage
 	? new URL(heroImage, Astro.site || Astro.url).toString()
 	: (image ? new URL(image.src, Astro.url).toString() : undefined);
 
-const displayTitle = isHome ? SITE_TITLE : `${title} | ${SITE_TITLE}`;
+const displayTitle = isHome
+	? (title && title !== SITE_TITLE ? title : `${SITE_TITLE}｜自家焙煎・抽出理論・器具比較`)
+	: `${title} | ${SITE_TITLE}`;
 
 // 構造化データの作成
 let jsonLd: any = null;
 
 if (isHome) {
+	const siteOrigin = Astro.site?.toString() || canonicalURL.origin;
+	const aboutUrl = new URL('/about/', siteOrigin).toString();
 	jsonLd = {
 		"@context": "https://schema.org",
 		"@type": "WebSite",
 		"name": SITE_TITLE,
-		"url": Astro.site?.toString() || canonicalURL.origin,
-		"description": description
+		"url": siteOrigin,
+		"description": description,
+		"inLanguage": "ja",
+		"publisher": {
+			"@type": "Person",
+			"name": "珈琲豆仙人（「珈琲暮らし」管理人）",
+			"url": aboutUrl
+		}
 	};
 } else if (type === 'article' && !isGuideSubpage) {
 	const imageUrl = resolvedImageUrl;
@@ -139,6 +149,7 @@ if (isHome) {
 			"@type": "AboutPage",
 			"name": title,
 			"description": description,
+			"image": resolvedImageUrl,
 			"url": canonicalURL.toString(),
 			"mainEntity": {
 				"@type": "Person",
@@ -306,6 +317,7 @@ if (isHome) {
 			"@type": "WebApplication",
 			"name": title,
 			"description": description,
+			"image": resolvedImageUrl,
 			"url": canonicalURL.toString(),
 			"applicationCategory": "UtilityApplication",
 			"operatingSystem": "All",

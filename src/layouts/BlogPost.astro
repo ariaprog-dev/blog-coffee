@@ -12,9 +12,10 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	genre?: string;
 	headings?: Array<{ depth: number; slug: string; text: string }>;
 	readingTime?: number;
+	hideHeroImage?: boolean;
 };
 
-const { title, description, pubDate, updatedDate, heroImage, genre, noindex, isEditorial, sidebarProducts, faq, rating, headings = [], readingTime } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, genre, noindex, isEditorial, sidebarProducts, faq, rating, headings = [], readingTime, hideHeroImage = false } = Astro.props;
 
 // 本文中にFAQ（よくある質問）見出しが存在する場合はアコーディオンとの二重表示を防止
 const hasBodyFaq = (headings || []).some((h) => /よくある質問|FAQ|Frequently Asked/i.test(h.text || ''));
@@ -1636,7 +1637,7 @@ const relatedPosts = Array.from(
 							)}
 							<h1>{title}</h1>
 						</div>
-						{heroImage && (
+						{heroImage && !hideHeroImage && (
 							<div class="hero-image-container">
 								<div class="hero-image-frame">
 									<img src={heroImage} alt={title} loading="eager" class="hero-image-main" />

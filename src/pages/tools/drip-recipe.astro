@@ -19,6 +19,11 @@ const faq = [
 		answer:
 			'コーヒー粉は自重の約2倍前後のお湯を吸収して粉側に保持するため、225mlのお湯を注いでもサーバーに落ちる量は約195ml前後になります。本計算機ではその吸水ロスも考慮した目安を表示しています。',
 	},
+	{
+		question: '普通の電気ケトルややかんでも「高木まろやか式」は作れますか？',
+		answer:
+			'はい。蒸らし時に少量のお湯で粉全体を湿らせて混ぜ、2分後に一度にお湯を注ぐ方法のため、細い注ぎ口のドリップケトルがなくても湯量と時間さえ量れば再現しやすいレシピです。',
+	},
 ];
 ---
 
@@ -26,21 +31,131 @@ const faq = [
 	title="ハンドドリップ抽出レシピ＆タイマー計算機｜高木まろやか式・標準ドリップ対応"
 	description="杯数・カップサイズ・好みの濃さ・焙煎度を選ぶだけで、コーヒー豆(g)・総湯量(ml)・適正湯温(℃)・ステップ別注湯配分を自動計算。高木まろやか式2分蒸らしタイマー内蔵の無料Webツールです。"
 	pubDate={new Date('2026-12-07')}
+	updatedDate={new Date('2026-12-14')}
+	heroImage="/images/original/diagram-dripper-structure.svg"
+	hideHeroImage={true}
 	faq={faq}
 >
 	<div class="guide-article">
+		<div class="guide-lead">
+			<p>
+				同じ豆を使っていても、豆量・湯量・湯温のバランスが毎回ぶれると味わいが安定しません。このページでは、細口ケトルがなくても雑味を抑えやすい管理人おすすめの<strong>「高木まろやか式」</strong>をはじめ、標準ハンドドリップ・フレンチプレス・水出しのレシピと内蔵タイマーをまとめて使えます。
+			</p>
+		</div>
+
 		<DripRecipeCalculator defaultMethod="takagi" showFullPageLink={false} />
 
 		<h2>この抽出計算機の使い方と計算基準</h2>
 		<ul>
 			<li><strong>抽出スタイルの切替</strong>：細口ケトル不要の「高木まろやか式」、定番の「標準ハンドドリップ（4投）」、金属フィルター向けの「フレンチプレス」、アイス向けの「水出しコーヒー」をワンタップで切り替えられます。</li>
 			<li><strong>粉とお湯の黄金比（標準 1:15）</strong>：標準マグ1杯あたり「豆15g：投入湯量225ml（仕上がり目安約195ml）」を基準にし、スッキリ（1:16.5）・濃厚（1:13.5）や杯数（1〜6杯）に連動して即座に再計算します。</li>
+			<li><strong>吸水ロスの織り込み</strong>：透過式や水出しでは豆重量の約2.0倍、浸漬式のフレンチプレスでは約1.5倍のお湯が粉に残る前提で、実際の仕上がり量を表示しています。</li>
 			<li><strong>内蔵ガイドタイマー</strong>：高木まろやか式の「2:00 蒸らし静置」や標準ドリップの各投タイミングに合わせて経過時間を表示します。「ステップ通知音」にチェックを入れると切り替え時刻にお知らせ音が鳴ります。</li>
 		</ul>
+
+		<h2>【早見表】杯数別・抽出法別の豆量と仕上がり目安（標準マグ225ml・標準の濃さ）</h2>
+		<p>
+			ツールを開けないキッチン環境やメモ代わりにも使えるよう、計算機内部と同一ロジック（標準マグ 1杯＝投入湯量225ml、標準濃度）で算出した基本配分を一覧にまとめました。
+		</p>
+		<div class="guide-table-wrap">
+			<table class="guide-table">
+				<thead>
+					<tr>
+						<th>杯数（投入湯量）</th>
+						<th>高木式 / 標準ドリップ（1:15）</th>
+						<th>フレンチプレス（1:14.5）</th>
+						<th>水出しコーヒー（1:12）</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td><strong>1杯（225ml）</strong></td>
+						<td>豆 <strong>15.0g</strong> ／ 仕上がり約195ml</td>
+						<td>豆 <strong>15.5g</strong> ／ 仕上がり約202ml</td>
+						<td>豆 <strong>18.8g</strong> ／ 仕上がり約187ml</td>
+					</tr>
+					<tr>
+						<td><strong>2杯（450ml）</strong></td>
+						<td>豆 <strong>30.0g</strong> ／ 仕上がり約390ml</td>
+						<td>豆 <strong>31.0g</strong> ／ 仕上がり約404ml</td>
+						<td>豆 <strong>37.5g</strong> ／ 仕上がり約375ml</td>
+					</tr>
+					<tr>
+						<td><strong>3杯（675ml）</strong></td>
+						<td>豆 <strong>45.0g</strong> ／ 仕上がり約585ml</td>
+						<td>豆 <strong>46.6g</strong> ／ 仕上がり約605ml</td>
+						<td>豆 <strong>56.2g</strong> ／ 仕上がり約563ml</td>
+					</tr>
+					<tr>
+						<td><strong>4杯（900ml）</strong></td>
+						<td>豆 <strong>60.0g</strong> ／ 仕上がり約780ml</td>
+						<td>豆 <strong>62.1g</strong> ／ 仕上がり約807ml</td>
+						<td>豆 <strong>75.0g</strong> ／ 仕上がり約750ml</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+		<h2>高木まろやか式 3ステップ配分と焙煎度別の適正湯温</h2>
+		<p>
+			1杯（豆15.0g／総湯量225ml）の場合、<strong>「0:00〜2:00に蒸らし27mlで混ぜて2分静置 → 2:00に99ml（累計126ml）を一気に注いで落とし切り → 落ちた濃厚液へ綺麗なお湯99mlをバイパス希釈」</strong>という配分になります。後半の雑味が出やすい抽出液まで落とし切らず、純粋なお湯で割ることでクリーンな甘みを引き出せます。
+		</p>
+		<div class="guide-table-wrap">
+			<table class="guide-table">
+				<thead>
+					<tr>
+						<th>焙煎度</th>
+						<th>推奨湯温の目安</th>
+						<th>味づくりのポイント</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td><strong>浅煎り</strong></td>
+						<td><strong>90〜93℃</strong></td>
+						<td>高めの湯温で華やかな香り・果実感・甘みをしっかり引き出す</td>
+					</tr>
+					<tr>
+						<td><strong>中〜中深煎り</strong></td>
+						<td><strong>86〜89℃</strong></td>
+						<td>甘み・酸味・コクのバランスを取りやすい当ブログの標準帯</td>
+					</tr>
+					<tr>
+						<td><strong>深煎り</strong></td>
+						<td><strong>82〜85℃</strong></td>
+						<td>湯温を下げて過度な苦味・渋味・イガイガ感を抑え、甘みを残す</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+		<h2>管理人の実践知見：器具・挽き目で味が変わるときの微調整</h2>
+		<p>
+			レシピの数値はあくまでスタート地点です。ドリッパーの穴数やリブ構造によってお湯の抜け速度（滞留時間）が変わり、同じ比率で淹れても味の印象が変わります。たとえば抜けが速い円錐形はキレが出やすく、抜けが一定の台形・フラット底は穏やかなコクにまとまりやすい傾向があります。
+		</p>
+
+		<figure class="guide-photo-card">
+			<img src="/images/original/diagram-dripper-structure.svg" alt="円すい形・台形・フラット底ドリッパーの構造と湯抜けの違い図解" loading="lazy" />
+			<figcaption>
+				<strong>【抽出構造の図解】ドリッパー形状で同じレシピでも濃さが変わる：</strong>お湯の落ちるスピードが速い器具で薄く感じるときは湯温を2℃上げるか挽き目を少し細かくし、逆に渋みが出る場合は挽き目を粗くするか湯温を下げて調整します。
+			</figcaption>
+		</figure>
+
+		<p>
+			また、ミル（グラインダー）の「中挽き」「粗挽き」の表記は機種によって実際の粒度がかなり異なります。私自身が長年使ってきたデロンギの臼式グラインダーでも、ダイヤル上の粗め寄り（Coarse側）であってもプレス向けとしては十分細かく挽ける機種だったため、メーカー表記の番号だけで決め打ちせず<strong>「出た味で逆算して調整する」</strong>ことが欠かせません。
+		</p>
+
+		<figure class="guide-photo-card">
+			<img src="/images/original/grinder-delonghi-burr-dial.webp" alt="管理人が挽き目の基準確認に使っていたデロンギ臼式グラインダーの粒度ダイヤル" loading="lazy" />
+			<figcaption>
+				<strong>【実機メモ】ミルの粒度表記は機種差が大きい：</strong>同じ「Coarse／Medium」表記でも機種ごとに粒の大きさは異なります。もし計算機通りの分量で苦味・えぐみが出た場合は「湯温を下げる → 挽き目を1〜2段粗くする → お湯割の比率を少し増やす」の順に調整すると安定します。
+			</figcaption>
+		</figure>
 
 		<h2>あわせてチェックしたい解説ガイド・器具検証</h2>
 		<ul>
 			<li><a href="/guide/brewing/">抽出理論とおすすめの淹れ方（高木まろやか式の理論詳解）</a></li>
+			<li><a href="/blog/home-roasting-log-insights/">自家焙煎15年の試行錯誤ログから見えた、雑味を減らし甘みを残す5原則</a></li>
 			<li><a href="/blog/hario-v60-drip-in-review-comparison/">ハリオV60ドリップイン徹底解説｜円すい形スパイラルリブの抽出科学</a></li>
 			<li><a href="/blog/kalita-wave-dripper-ranking/">カリタ ウェーブドリッパー4モデル比較｜素材別の選び方</a></li>
 			<li><a href="/blog/french-press-double-wall-guide/">フレンチプレス ダブルウォールの選び方ガイド</a></li>
