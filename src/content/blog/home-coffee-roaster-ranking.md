@@ -2,7 +2,7 @@
 title: '家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方'
 description: '熱風式「THE ROASTER」と電熱直火式「SANDBOX SMART R2」の家庭用焙煎機2モデルを仕様比較。自家焙煎15年のドラム検証から見えた火力制御・排気・チャフ対策や初期費用の回収ラインも解説します。'
 pubDate: '2026-09-15'
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-16'
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/sandboxsmart/cabinet/listing/r2/listing_01.jpg?_ex=600x600'
 genre: 'coffee'
@@ -80,13 +80,17 @@ sidebarProducts:
 <div class="experience-column" style="margin: 22px 0; padding: 18px 20px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
 <p style="margin: 0 0 10px 0; font-weight: 700; color: #78350f; font-size: 0.98rem;">☕ 自家焙煎15年の経験から見る「熱の当て方・音・排気とチャフ対策」の重要性</p>
 <p style="margin: 0 0 12px 0; font-size: 0.92rem; line-height: 1.75; color: #334155;">私は手網焙煎などからスタートし、プロパンガス式の回転ドラム焙煎環境で長年検証を続けてきました。製作当初は下の写真のように<strong>パンチングメタル（穴あき鉄板）の直火ドラム</strong>で焼いていましたが、ガス火のゆらぎが豆に直撃するため仕上がりが安定せず、後に熱を面で伝える<strong>穴なしステンレス板（半熱風式風）</strong>へ作り直して現在も検証を重ねています。ところが構造を変えた直後は、<strong>穴が塞がったことで「1ハゼの音がほとんど聞こえない」状態になり、音待ちをした結果、火力ダウンが手遅れになる壁に直面</strong>しました。火力オーバーで焙煎が予定より進んでしまい、煙が滞留した結果、<strong>ピリピリとした雑味</strong>が出てしまったのです。</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 12px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
-<img src="/images/original/roaster-perforated-drum-setup.webp" alt="パンチングメタル製ドラム・上部駆動モーター・下部温度計口の構成写真" style="width: 100%; height: 220px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roaster-perforated-drum-setup.webp" alt="パンチングメタル製ドラム・上部駆動モーター・下部温度計口の構成写真" style="width: 100%; height: 200px; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">初期仕様のパンチングメタル製ドラム（上部にモーター、下側から温度計を挿入）。直火は外気・火力の揺れを受けやすい一方、穴なし化すると音や排気の設計が一変する。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
-<img src="/images/original/roaster-chaff-after-roast.webp" alt="焙煎後にバーナー周辺へ飛び散った大量のチャフの実態写真" style="width: 100%; height: 220px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーの実物写真" style="width: 100%; height: 200px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">後に作り直した穴なしステンレス板シリンダー。直火の揺れは和らぐ一方、遮音でハゼ音が聞こえにくくなるため温度計測と早めの制御が欠かせない。</figcaption>
+</figure>
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
+<img src="/images/original/roaster-chaff-after-roast.webp" alt="焙煎後にバーナー周辺へ飛び散った大量のチャフの実態写真" style="width: 100%; height: 200px; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">焙煎後に飛び散る大量のチャフ。チャフ回収機構や排気設計がない構造では、掃除の負担だけでなく煙のこもりにも気を配る必要がある。</figcaption>
 </figure>
 </div>

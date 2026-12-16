@@ -33,7 +33,7 @@ const faq = [
 	title="手網焙煎・自家焙煎の始め方｜道具・生豆洗い・手順"
 	description="これから自家焙煎を始めたい方向けの手網焙煎完全マニュアル。100〜150gの適量、Siセンサー対策とカセットコンロ、100均網での蓋工作、焙煎直前の生豆水洗いのコツまで詳しく解説します。"
 	pubDate={new Date('2026-11-20')}
-	updatedDate={new Date('2026-12-15')}
+	updatedDate={new Date('2026-12-16')}
 	heroImage="/images/original/roaster-base-takoyaki-plate.webp"
 	hideHeroImage={true}
 	faq={faq}
@@ -161,6 +161,27 @@ const faq = [
 			<li><strong>軍手または耐熱ミトン・キッチンタイマー</strong>：1ハゼや総焙煎時間の計測と火傷防止に役立ちます。</li>
 		</ul>
 
+		<div class="guide-photo-grid">
+			<figure class="guide-photo-card">
+				<img src="/images/original/roast-tool-cooling-strainer.webp" alt="焙煎直後の豆を受けてサーキュレーターで急冷するための金属ザル" loading="lazy" />
+				<figcaption>
+					<strong>冷却用ザル：</strong>焙煎が終わったらこのザルへ豆を出し、サーキュレーターやドライヤー冷風で一気に熱を奪います。
+				</figcaption>
+			</figure>
+			<figure class="guide-photo-card">
+				<img src="/images/original/roast-tool-aluminum-tray.webp" alt="生豆や焙煎後のハンドピックに使うアルミバット" loading="lazy" />
+				<figcaption>
+					<strong>ハンドピック用アルミバット：</strong>焙煎前後の選別に便利。平らに広げられるため、焦げ豆や欠点豆の見落としを減らせます。
+				</figcaption>
+			</figure>
+			<figure class="guide-photo-card">
+				<img src="/images/original/roast-tool-heat-gloves.webp" alt="焙煎直後の高温器具やドラム着脱に使用する革製の耐火グローブ" loading="lazy" />
+				<figcaption>
+					<strong>耐火グローブ：</strong>手網なら厚手の軍手やミトンでも足りますが、高温シリンダーを手動で外す運用では革製の耐火グローブが必須です。
+				</figcaption>
+			</figure>
+		</div>
+
 		<h2 id="prep">2. 最重要ポイント：生豆の量（100〜150g）と直前の水洗い</h2>
 		<h3>1回の生豆量は「100g〜150g」に抑える</h3>
 		<p>
@@ -280,6 +301,21 @@ const faq = [
 			</figcaption>
 		</figure>
 
+		<div class="guide-photo-grid">
+			<figure class="guide-photo-card">
+				<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で作製した半熱風寄りのシリンダー" loading="lazy" />
+				<figcaption>
+					<strong>穴なしステンレス板シリンダー：</strong>直火の揺れを抑えるために作り直したシリンダー。遮音により1ハゼ音が聞き取りにくくなる点に注意が要ります。
+				</figcaption>
+			</figure>
+			<figure class="guide-photo-card">
+				<img src="/images/original/roast-tool-thermocouple-thermometer.webp" alt="焙煎中のシリンダー内部へプローブを差し込んで温度を計測する熱電対温度計" loading="lazy" />
+				<figcaption>
+					<strong>シリンダー内温度計：</strong>焙煎中にプローブを差し込んで内部温度を測る熱電対温度計。音に頼らず減速タイミングを判断する基準になります。
+				</figcaption>
+			</figure>
+		</div>
+
 		<figure class="guide-photo-card">
 			<img src="/images/original/diagram-chimney-draft-science.svg" alt="ファンなし小型焙煎機の煙突効果（自然ドラフト）と直火・穴なし構造における気流と課題の比較図" loading="lazy" />
 			<figcaption>
@@ -323,5 +359,18 @@ const faq = [
 		color: #475569;
 		background: #f8fafc;
 		border-top: 1px solid #e2e8f0;
+	}
+	.guide-photo-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+		gap: 1rem;
+		margin: 1.25rem 0 1.75rem;
+	}
+	.guide-photo-grid .guide-photo-card {
+		margin: 0;
+	}
+	.guide-photo-grid .guide-photo-card img {
+		height: 195px;
+		object-fit: cover;
 	}
 </style>

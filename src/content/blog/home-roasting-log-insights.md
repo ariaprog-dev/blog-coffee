@@ -2,7 +2,7 @@
 title: '自家焙煎15年の試行錯誤ログから見えた、雑味を減らし甘みを残す5原則と保存・抽出の工夫'
 description: '手網からオーブントースター、オーブンレンジ、回転ドラム自作まで15年の自家焙煎と数年にわたる焙煎・試飲記録から見えた、生豆の水洗い・温度上昇ペース・後半の減速・常温密封ビンでの飲み頃と湯温バランスを実写真付きで解説します。'
 pubDate: '2026-12-10'
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-16'
 heroImage: '/images/original/green-beans-macro.webp'
 genre: 'coffee'
 mediaType: 'beans'
@@ -94,6 +94,17 @@ faq:
 
 なお、火力ダウンが遅れる落とし穴は「序盤の遅れを取り戻したい焦り」だけではありません。後にドラム側面の穴を塞いだステンレス板構造を試した際には、**遮音によって「1ハゼの音がほとんど聞こえない」状態になり、音待ちをしたせいで火力ダウンが手遅れになる**失敗も経験しました。その結果、火力オーバーで予定より焙煎が進みすぎてしまい、煙が滞留してピリピリした雑味が出てしまいました。
 
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 18px 0;">
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
+<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーとバネ式留め具" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">後に試作した穴なしステンレス板シリンダー。炎の直撃を抑えられる反面、遮音で1ハゼの音が聞き取りにくくなるため音待ちは禁物。</figcaption>
+</figure>
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
+<img src="/images/original/roast-tool-thermocouple-thermometer.webp" alt="焙煎中のシリンダー内部温度を計測する熱電対温度計と差し込みプローブ" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">焙煎中にシリンダーへ差し込んで内部温度を測る熱電対温度計。ハゼ音だけに頼らず、1分あたりの温度上昇ペースを数値で追うために活用している。</figcaption>
+</figure>
+</div>
+
 また排気の加減も極端は禁物で、ファンのない環境の上部開口部へ長さ約1mのダクト筒（煙突）を乗せた時には、温度差による上昇気流（煙突効果）で引きが強くなりすぎてテストスプーンの煙すら出ないほどになり、甘みや個性が抜けてしまった例もあります。排気は「抜けずに煙がこもってもダメ・引きすぎて熱や香気まで奪ってもダメ」というバランスが重要です。
 
 ## 3. 豆のタイプごとの火の入れ方（同じやり方に当てはめない）
@@ -113,6 +124,21 @@ faq:
 ## 4. 保存方法の前提と飲み頃、抽出条件の検証メモ
 
 私の環境では、焼き上がった豆をザル等でしっかり冷ましてハンドピックしたあと、**「常温で、密封できるガラスビンに保管する」** スタイルを基本としてきました。その前提で見えてきた保存のメリット・デメリットと、飲み頃・湯温の関係は次の通りです。
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 18px 0;">
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
+<img src="/images/original/roast-tool-heat-gloves.webp" alt="焙煎直後の高温シリンダーを手動で取り外すための革製耐火グローブ" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">焙煎直後の耐火グローブ。200℃超のシリンダーを手動で外して豆を取り出す必要があるため必須の装備。</figcaption>
+</figure>
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
+<img src="/images/original/roast-tool-cooling-strainer.webp" alt="焙煎終了直後の豆を出してサーキュレーターで急冷するための金属ザル" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">煎り止め直後の豆を受ける金属ザル。ここへ素早く移し、サーキュレーターの風を当てて一気に冷却する。</figcaption>
+</figure>
+<figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
+<img src="/images/original/roast-tool-aluminum-tray.webp" alt="冷却後の焙煎豆を広げてハンドピックを行うためのアルミバット" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">冷却後のハンドピックに使うアルミバット。豆を一面に広げやすく、焦げ豆や欠点豆を拾い出しやすい。</figcaption>
+</figure>
+</div>
 
 ### 常温・密封ガラスビン保存のメリットとデメリット
 * **メリット**：冷蔵庫保存のように庫内の食材の匂いが豆に移る心配や、出し入れの温度差による結露のリスクがありません。日々のキッチン動線に置きやすく、蓋を開けた瞬間の香りの変化やガス抜け具合を毎回確認できる扱いやすさも利点です。
