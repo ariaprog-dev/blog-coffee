@@ -101,7 +101,7 @@ faq:
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
 <img src="/images/original/roast-tool-thermocouple-thermometer.webp" alt="焙煎中のシリンダー内部温度を計測する熱電対温度計と差し込みプローブ" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
-<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">焙煎中にシリンダーへ差し込んで内部温度を測る熱電対温度計。ハゼ音だけに頼らず、1分あたりの温度上昇ペースを数値で追うために活用している。</figcaption>
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">写真上部の金属プローブをシリンダー下側から差し込み、内部温度を測る熱電対温度計。ハゼ音だけに頼らず、1分あたりの温度上昇ペースを数値で追うために活用してきた。</figcaption>
 </figure>
 </div>
 
@@ -121,14 +121,16 @@ faq:
 * **軟質豆系（ブラジルなど）**：1ハゼの音が非常に小さく、数十秒鳴っただけで静かになってしまうケースが多く見られました。他と同じ感覚で「はっきりしたハゼ音」を待っていると火力を落とすタイミングが遅れて後半が急加速し、苦味が強く出やすいため、音を待たず温度と時間を見て早めに火を落とす判断が有効です。
 * **浅〜中煎り狙いの豆（ハニープロセスなど）**：2ハゼに入らず1ハゼ終了後（焙煎全体の後半比率が15〜22%前後）で切り上げる専用スケジュールとして、中深煎りとは基準を切り分けて考える必要があります。
 
-## 4. 保存方法の前提と飲み頃、抽出条件の検証メモ
+## 4. 煎り止め・冷却から保存方法、飲み頃と抽出条件の検証メモ
 
-私の環境では、焼き上がった豆をザル等でしっかり冷ましてハンドピックしたあと、**「常温で、密封できるガラスビンに保管する」** スタイルを基本としてきました。その前提で見えてきた保存のメリット・デメリットと、飲み頃・湯温の関係は次の通りです。
+### 煎り止め直後の取り出し・冷却・ハンドピックの流れ
+
+私の環境では、焙煎が終わったら高温のシリンダーを外して金属ザルへ豆を移し、サーキュレーターで急冷してからアルミバットへ広げてハンドピックを行ったあと、**「常温で、密封できるガラスビンに保管する」** スタイルを基本としてきました。その前提で見えてきた保存のメリット・デメリットと、飲み頃・湯温の関係は次の通りです。
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 18px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
 <img src="/images/original/roast-tool-heat-gloves.webp" alt="焙煎直後の高温シリンダーを手動で取り外すための革製耐火グローブ" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
-<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">焙煎直後の耐火グローブ。200℃超のシリンダーを手動で外して豆を取り出す必要があるため必須の装備。</figcaption>
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">焙煎直後の熱い作業に使う革製の耐火グローブ。200℃超のシリンダーを手動で外して豆を取り出す必要があるため必須の装備。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
 <img src="/images/original/roast-tool-cooling-strainer.webp" alt="焙煎終了直後の豆を出してサーキュレーターで急冷するための金属ザル" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />

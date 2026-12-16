@@ -79,7 +79,7 @@ sidebarProducts:
 
 <div class="experience-column" style="margin: 22px 0; padding: 18px 20px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
 <p style="margin: 0 0 10px 0; font-weight: 700; color: #78350f; font-size: 0.98rem;">☕ 自家焙煎15年の経験から見る「熱の当て方・音・排気とチャフ対策」の重要性</p>
-<p style="margin: 0 0 12px 0; font-size: 0.92rem; line-height: 1.75; color: #334155;">私は手網焙煎などからスタートし、プロパンガス式の回転ドラム焙煎環境で長年検証を続けてきました。製作当初は下の写真のように<strong>パンチングメタル（穴あき鉄板）の直火ドラム</strong>で焼いていましたが、ガス火のゆらぎが豆に直撃するため仕上がりが安定せず、後に熱を面で伝える<strong>穴なしステンレス板（半熱風式風）</strong>へ作り直して現在も検証を重ねています。ところが構造を変えた直後は、<strong>穴が塞がったことで「1ハゼの音がほとんど聞こえない」状態になり、音待ちをした結果、火力ダウンが手遅れになる壁に直面</strong>しました。火力オーバーで焙煎が予定より進んでしまい、煙が滞留した結果、<strong>ピリピリとした雑味</strong>が出てしまったのです。</p>
+<p style="margin: 0 0 12px 0; font-size: 0.92rem; line-height: 1.75; color: #334155;">私は手網焙煎などからスタートし、プロパンガス式の回転ドラム焙煎環境で長年検証を続けてきました。製作当初は下の写真のように<strong>パンチングメタル（穴あき鉄板）の直火ドラム</strong>で焼いていましたが、ガス火のゆらぎが豆に直撃するため仕上がりが安定せず、後に熱を面で伝える<strong>穴なしステンレス板（伝導熱を軸とした半熱風に近い構造）</strong>へ作り直して現在も検証を重ねています。ところが構造を変えた直後は、<strong>穴が塞がったことで「1ハゼの音がほとんど聞こえない」状態になり、音待ちをした結果、火力ダウンが手遅れになる壁に直面</strong>しました。火力オーバーで焙煎が予定より進んでしまい、煙が滞留した結果、<strong>ピリピリとした雑味</strong>が出てしまったのです。</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 12px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
 <img src="/images/original/roaster-perforated-drum-setup.webp" alt="パンチングメタル製ドラム・上部駆動モーター・下部温度計口の構成写真" width="768" height="1024" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
