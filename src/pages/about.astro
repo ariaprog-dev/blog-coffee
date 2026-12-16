@@ -60,7 +60,7 @@ import Layout from '../layouts/BlogPost.astro';
 					<figcaption>焙煎直後の筐体内。無加工・直火系はチャフが大量に飛び散るため後処理と防火意識が不可欠</figcaption>
 				</figure>
 				<figure class="roaster-card">
-					<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で作り直した回転ドラム用シリンダー（バネ式留め具付き）" width="960" height="720" loading="lazy" />
+					<img class="img-contain" src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で作り直した回転ドラム用シリンダー（バネ式留め具付き）" width="720" height="870" loading="lazy" />
 					<figcaption>後に作り直した穴なしステンレス板シリンダー。伝導熱寄りの構造に変わる一方、遮音でハゼ音が聞き取りにくくなる難しさもある</figcaption>
 				</figure>
 				<figure class="roaster-card">
@@ -209,6 +209,11 @@ import Layout from '../layouts/BlogPost.astro';
 		height: auto;
 		object-fit: cover;
 		display: block;
+	}
+
+	.roaster-card img.img-contain {
+		object-fit: contain;
+		background: #f8fafc;
 	}
 	.roaster-card figcaption {
 		padding: 0.65rem 0.85rem;

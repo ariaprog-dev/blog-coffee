@@ -169,7 +169,7 @@ const faq = [
 				</figcaption>
 			</figure>
 			<figure class="guide-photo-card">
-				<img src="/images/original/roast-tool-aluminum-tray.webp" alt="生豆や焙煎後のハンドピックに使うアルミバット" width="960" height="720" loading="lazy" />
+				<img src="/images/original/roast-tool-aluminum-tray.webp" alt="生豆や焙煎後のハンドピックに使うアルミバット" width="800" height="600" loading="lazy" />
 				<figcaption>
 					<strong>ハンドピック用アルミバット：</strong>焙煎前後の選別に便利。平らに広げられるため、焦げ豆や欠点豆の見落としを減らせます。
 				</figcaption>
@@ -303,7 +303,7 @@ const faq = [
 
 		<div class="guide-photo-grid">
 			<figure class="guide-photo-card">
-				<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で作製した半熱風寄りのシリンダー" width="960" height="720" loading="lazy" />
+				<img class="img-contain" src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で作製した半熱風寄りのシリンダー" width="720" height="870" loading="lazy" />
 				<figcaption>
 					<strong>穴なしステンレス板シリンダー：</strong>直火の揺れを抑えるために作り直したシリンダー。遮音により1ハゼ音が聞き取りにくくなる点に注意が要ります。
 				</figcaption>
@@ -375,5 +375,10 @@ const faq = [
 		height: auto;
 		max-height: none;
 		object-fit: cover;
+	}
+
+	.guide-photo-grid .guide-photo-card img.img-contain {
+		object-fit: contain;
+		background: #f8fafc;
 	}
 </style>

@@ -86,7 +86,7 @@ sidebarProducts:
 <figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">初期仕様のパンチングメタル製ドラム（上部にモーター、下側から温度計を挿入）。直火は外気・火力の揺れを受けやすい一方、穴なし化すると音や排気の設計が一変する。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
-<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーの実物写真" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーの実物写真" width="720" height="870" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: contain; background: #f8fafc; display: block;" loading="lazy" />
 <figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">後に作り直した穴なしステンレス板シリンダー。直火の揺れは和らぐ一方、遮音でハゼ音が聞こえにくくなるため温度計測と早めの制御が欠かせない。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">

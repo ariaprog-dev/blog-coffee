@@ -96,7 +96,7 @@ faq:
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 18px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーとバネ式留め具" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーとバネ式留め具" width="720" height="870" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: contain; background: #f8fafc; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">後に試作した穴なしステンレス板シリンダー。炎の直撃を抑えられる反面、遮音で1ハゼの音が聞き取りにくくなるため音待ちは禁物。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
@@ -135,7 +135,7 @@ faq:
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">煎り止め直後の豆を受ける金属ザル。ここへ素早く移し、サーキュレーターの風を当てて一気に冷却する。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roast-tool-aluminum-tray.webp" alt="冷却後の焙煎豆を広げてハンドピックを行うためのアルミバット" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roast-tool-aluminum-tray.webp" alt="冷却後の焙煎豆を広げてハンドピックを行うためのアルミバット" width="800" height="600" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">冷却後のハンドピックに使うアルミバット。豆を一面に広げやすく、焦げ豆や欠点豆を拾い出しやすい。</figcaption>
 </figure>
 </div>
