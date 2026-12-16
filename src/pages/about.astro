@@ -44,27 +44,27 @@ import Layout from '../layouts/BlogPost.astro';
 
 			<div class="roaster-gallery">
 				<figure class="roaster-card">
-					<img src="/images/original/roaster-base-takoyaki-plate.webp" alt="改造ベースとなった新品のプロパンガス用たこ焼き機（鉄板装着状態）" loading="lazy" />
+					<img src="/images/original/roaster-base-takoyaki-plate.webp" alt="改造ベースとなった新品のプロパンガス用たこ焼き機（鉄板装着状態）" width="975" height="652" loading="lazy" />
 					<figcaption>ベースにした新品のプロパンガス式たこ焼き機（鉄板を外して熱源筐体として活用）</figcaption>
 				</figure>
 				<figure class="roaster-card">
-					<img src="/images/original/roaster-base-burner-unit.webp" alt="鉄板を外した状態のU字ガスバーナーとガスコック部" loading="lazy" />
+					<img src="/images/original/roaster-base-burner-unit.webp" alt="鉄板を外した状態のU字ガスバーナーとガスコック部" width="1024" height="768" loading="lazy" />
 					<figcaption>鉄板を外した本体内部のU字バーナーとガスコック（火力調整の要）</figcaption>
 				</figure>
 				<figure class="roaster-card">
-					<img src="/images/original/roaster-perforated-drum-setup.webp" alt="パンチングメタル製ドラム・上部モーター・下部温度計差し込み口の設置状態" loading="lazy" />
+					<img src="/images/original/roaster-perforated-drum-setup.webp" alt="パンチングメタル製ドラム・上部モーター・下部温度計差し込み口の設置状態" width="768" height="1024" loading="lazy" />
 					<figcaption>初期仕様のパンチングメタル製ドラム搭載時（上部が回転モーター、下側から温度計を挿入）</figcaption>
 				</figure>
 				<figure class="roaster-card">
-					<img src="/images/original/roaster-chaff-after-roast.webp" alt="焙煎直後にバーナー周辺や筐体底へ大量に飛び散ったコーヒー豆のチャフ" loading="lazy" />
+					<img src="/images/original/roaster-chaff-after-roast.webp" alt="焙煎直後にバーナー周辺や筐体底へ大量に飛び散ったコーヒー豆のチャフ" width="768" height="1024" loading="lazy" />
 					<figcaption>焙煎直後の筐体内。無加工・直火系はチャフが大量に飛び散るため後処理と防火意識が不可欠</figcaption>
 				</figure>
 				<figure class="roaster-card">
-					<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で作り直した回転ドラム用シリンダー（バネ式留め具付き）" loading="lazy" />
+					<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で作り直した回転ドラム用シリンダー（バネ式留め具付き）" width="960" height="720" loading="lazy" />
 					<figcaption>後に作り直した穴なしステンレス板シリンダー。伝導熱寄りの構造に変わる一方、遮音でハゼ音が聞き取りにくくなる難しさもある</figcaption>
 				</figure>
 				<figure class="roaster-card">
-					<img src="/images/original/roast-tool-thermocouple-thermometer.webp" alt="焙煎中にシリンダー内へ差し込んで温度を測る熱電対温度計と金属プローブ" loading="lazy" />
+					<img src="/images/original/roast-tool-thermocouple-thermometer.webp" alt="焙煎中にシリンダー内へ差し込んで温度を測る熱電対温度計と金属プローブ" width="960" height="720" loading="lazy" />
 					<figcaption>シリンダー下側から差し込んで内部温度をリアルタイム計測する熱電対温度計。音に頼らず上昇ペースを追うための要</figcaption>
 				</figure>
 			</div>
@@ -205,7 +205,8 @@ import Layout from '../layouts/BlogPost.astro';
 	}
 	.roaster-card img {
 		width: 100%;
-		height: 220px;
+		aspect-ratio: 4 / 3;
+		height: auto;
 		object-fit: cover;
 		display: block;
 	}

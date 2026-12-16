@@ -45,11 +45,11 @@ faq:
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 18px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/green-beans-washed-lot.webp" alt="中央の切れ目と薄皮の残りが確認できる水洗式コーヒー生豆" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/green-beans-washed-lot.webp" alt="中央の切れ目と薄皮の残りが確認できる水洗式コーヒー生豆" width="760" height="570" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">粒の揃った生豆の例。中央の溝（センターカット）に残る薄皮や欠け豆を焼く前に見極めるだけでも雑味の原因を減らせる。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/green-beans-variety-comparison.webp" alt="左の濃緑でやや不揃いな生豆と、右の白緑で大粒で張りのある生豆の比較写真" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/green-beans-variety-comparison.webp" alt="左の濃緑でやや不揃いな生豆と、右の白緑で大粒で張りのある生豆の比較写真" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">種類や精製法による生豆の見た目の違い。左は半水洗式（マンデリン系）らしい深い青緑と凹凸、右は白緑で大粒・張りのある水洗式豆の特徴が出ている。</figcaption>
 </figure>
 </div>
@@ -81,11 +81,11 @@ faq:
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 18px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roasted-beans-uneven-early.webp" alt="色味のばらつきや焼きムラが見られる試行錯誤期の深煎りコーヒー豆" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roasted-beans-uneven-early.webp" alt="色味のばらつきや焼きムラが見られる試行錯誤期の深煎りコーヒー豆" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">まだ調整を模索していた頃の深煎り豆の例。油は浮いているものの、赤茶色寄りの粒と黒褐色の粒が混ざり、少し焼きムラが残っている。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roasted-beans-cooling-tray.webp" alt="サーキュレーターで急冷したあと、ハンドピックと状態確認のために金属バットへ広げた深煎りコーヒー豆" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roasted-beans-cooling-tray.webp" alt="サーキュレーターで急冷したあと、ハンドピックと状態確認のために金属バットへ広げた深煎りコーヒー豆" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">ザルに入れた焙煎したての豆をサーキュレーターでしっかり冷やしたあと、ハンドピックやビン詰め前の整理のために金属バットへ広げた写真。表面のツヤと色調が均一に揃っているのが分かる。</figcaption>
 </figure>
 </div>
@@ -96,11 +96,11 @@ faq:
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 18px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーとバネ式留め具" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roaster-solid-drum-cylinder.webp" alt="穴なしステンレス板で製作した回転ドラム用シリンダーとバネ式留め具" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">後に試作した穴なしステンレス板シリンダー。炎の直撃を抑えられる反面、遮音で1ハゼの音が聞き取りにくくなるため音待ちは禁物。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roast-tool-thermocouple-thermometer.webp" alt="焙煎中のシリンダー内部温度を計測する熱電対温度計と差し込みプローブ" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roast-tool-thermocouple-thermometer.webp" alt="焙煎中のシリンダー内部温度を計測する熱電対温度計と差し込みプローブ" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">焙煎中にシリンダーへ差し込んで内部温度を測る熱電対温度計。ハゼ音だけに頼らず、1分あたりの温度上昇ペースを数値で追うために活用している。</figcaption>
 </figure>
 </div>
@@ -127,15 +127,15 @@ faq:
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 18px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roast-tool-heat-gloves.webp" alt="焙煎直後の高温シリンダーを手動で取り外すための革製耐火グローブ" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roast-tool-heat-gloves.webp" alt="焙煎直後の高温シリンダーを手動で取り外すための革製耐火グローブ" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">焙煎直後の耐火グローブ。200℃超のシリンダーを手動で外して豆を取り出す必要があるため必須の装備。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roast-tool-cooling-strainer.webp" alt="焙煎終了直後の豆を出してサーキュレーターで急冷するための金属ザル" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roast-tool-cooling-strainer.webp" alt="焙煎終了直後の豆を出してサーキュレーターで急冷するための金属ザル" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">煎り止め直後の豆を受ける金属ザル。ここへ素早く移し、サーキュレーターの風を当てて一気に冷却する。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
-<img src="/images/original/roast-tool-aluminum-tray.webp" alt="冷却後の焙煎豆を広げてハンドピックを行うためのアルミバット" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roast-tool-aluminum-tray.webp" alt="冷却後の焙煎豆を広げてハンドピックを行うためのアルミバット" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">冷却後のハンドピックに使うアルミバット。豆を一面に広げやすく、焦げ豆や欠点豆を拾い出しやすい。</figcaption>
 </figure>
 </div>
