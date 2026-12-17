@@ -2,11 +2,11 @@
 title: 'コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性'
 description: '自宅焙煎向けコーヒー生豆1kgの選び方を解説。コロンビア・ブラジルなど生産国別の味わい傾向、精製法や等級のチェック基準、目的別のおすすめ生豆3銘柄と保管・焙煎の基本を整理します。'
 pubDate: '2026-09-14'
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-16'
 experienceVerified: true
 featured: true
 featuredOrder: 2
-heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/8coffee/cabinet/compass1730964130.jpg?_ex=600x600'
+heroImage: '/images/original/green-beans-variety-comparison.webp'
 genre: 'coffee'
 mediaType: 'beans'
 tags:
@@ -37,35 +37,6 @@ sidebarProducts:
 自家焙煎を始めると、市販の焙煎豆ではなかなか出会えない産地や煎り加減を自分で試せるようになります。ただ、いざ生豆を買おうとしても種類が多く、最初の1kgに何を選べばいいか迷いやすいのも事実です。
 
 この記事では、自家焙煎をこれから始める方が生豆選びでつまずきやすい点と、産地・精製法・等級から絞り込む基準を整理します。
-
-<div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
-<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
-<div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/8coffee/cabinet/compass1730964130.jpg?_ex=600x600" alt="コーヒー生豆 ブラジル プレミアムショコラ 1kg" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
-</div>
-<div style="flex: 1 1 280px;">
-<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">🌱 焙煎用生豆 1kg</span><span style="color: #64748b; font-size: 0.75rem;">家庭用・自家焙煎向け</span></div>
-<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">コーヒー生豆 ブラジル プレミアムショコラ 1kg</h4>
-
-<div class="live-price-box" data-product-key="コーヒー生豆-ブラジル-プレミアムショコラ-1kg" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
-</div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2594%259F%25E8%25B1%2586%2520%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25B3%25E3%2583%25A9%25201kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px;">
-<a href="https://hb.afl.rakuten.co.jp/hgc/g00s9rc1.ve2q5c3a.g00s9rc1.ve2q6c40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F8coffee%2F8coffee-bra-01-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F8coffee%2Fi%2F10005731%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #bf0000, #9e0000); color: #ffffff !important;">🔴 楽天市場（楽天ポイント還元）</a>
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2594%259F%25E8%25B1%2586%2520%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25B3%25E3%2583%25A9%25201kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
-
-</div>
-</div>
-</div>
-</div>
-<div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
-</div>
 
 ## 初心者が陥りがちな「生豆選び」の落とし穴
 
@@ -138,9 +109,33 @@ sidebarProducts:
 
 深煎りに寄せるとチョコレート系のコクがさらに引き立ち、ミルクとの相性も良いため、カフェオレやラテ用としても重宝します。
 
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ブラジル プレミアムショコラ</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25B3%25E3%2583%25A9" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00s9rc1.ve2q5c3a.g00s9rc1.ve2q6c40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F8coffee%2F8coffee-bra-01-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F8coffee%2Fi%2F10005731%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25B3%25E3%2583%25A9" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
+<div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
+<div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/8coffee/cabinet/compass1730964130.jpg?_ex=600x600" alt="コーヒー生豆 ブラジル プレミアムショコラ 1kg" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+</div>
+<div style="flex: 1 1 280px;">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">🌱 焙煎用生豆 1kg</span><span style="color: #64748b; font-size: 0.75rem;">家庭用・自家焙煎向け</span></div>
+<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">コーヒー生豆 ブラジル プレミアムショコラ 1kg</h4>
+
+<div class="live-price-box" data-product-key="コーヒー生豆-ブラジル-プレミアムショコラ-1kg" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
+</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2594%259F%25E8%25B1%2586%2520%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25B3%25E3%2583%25A9%25201kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px;">
+<a href="https://hb.afl.rakuten.co.jp/hgc/g00s9rc1.ve2q5c3a.g00s9rc1.ve2q6c40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F8coffee%2F8coffee-bra-01-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F8coffee%2Fi%2F10005731%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #bf0000, #9e0000); color: #ffffff !important;">🔴 楽天市場（楽天ポイント還元）</a>
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2594%259F%25E8%25B1%2586%2520%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B8%25E3%2583%25AB%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25B3%25E3%2583%25A9%25201kg" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
+
+</div>
+</div>
+</div>
+</div>
+<div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
 </div>
 
 ### 個性的な香りを楽しみたい人向け：ベトナム RADAR FARM Dungさんのアラビカ カティモール アナエロビック Natural
@@ -159,15 +154,15 @@ sidebarProducts:
 <p style="margin: 0 0 12px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">実際に複数種類の生豆を焼き比べてみると、精製法や産地によって粒のサイズ・張り・薄皮の付き方が大きく異なります。さらに焼く前のひと手間として<strong>「洗わずに焼く」「お湯で洗う」「常温の水で洗う」</strong>を比べたところ、無洗浄では焦げた薄皮による渋みが混ざりやすく、逆にお湯洗いではチャフはよく落ちるものの甘みの乗りがやや大人しくなる傾向がありました。最もバランスが良かったのは、<strong>常温の水で手早く薄皮と汚れを流し、ザルでしっかり水気を切ってすぐ焼く方法</strong>です。</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
-<img src="/images/original/green-beans-washed-lot.webp" alt="中央の切れ目に残る薄皮が確認できる水洗式コーヒー生豆の実物写真" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
-<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">粒の揃った水洗式生豆。中央の溝に残る薄皮や汚れを焼く前に常温水で軽く流すだけで後味が整いやすい。</figcaption>
+<img src="/images/original/green-beans-washed-lot.webp" alt="中央の切れ目に残る薄皮が確認できる水洗式コーヒー生豆の実物写真" width="760" height="570" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
+<figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">粒の揃った水洗式生豆。中央の溝に残る薄皮や汚れを焼く前に常温水で軽く流すだけで後味が整いやすい（<a href="/blog/coffee-green-beans-washing-experiment/" style="color: #92400e; text-decoration: underline;">無洗浄・お湯洗いとの比較検証はこちら</a>）。</figcaption>
 </figure>
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
-<img src="/images/original/green-beans-variety-comparison.webp" alt="左の濃緑でやや不揃いな生豆と、右の白緑で大粒で張りのある生豆の比較写真" style="width: 100%; height: 195px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/green-beans-variety-comparison.webp" alt="左の濃緑でやや不揃いな生豆と、右の白緑で大粒で張りのある生豆の比較写真" width="960" height="720" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">産地・精製法による見た目の違い（左は半水洗式らしい深い青緑、右は白緑で大粒・張りのある水洗式豆）。</figcaption>
 </figure>
 </div>
-<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">また、定番で人気の<strong>ブラジルなどの軟質豆</strong>を焼く際は、他と同じつもりで「はっきりした1ハゼの音」を待っていると<strong>1ハゼが非常に小さく数十秒で静かになってしまい、火力ダウンが遅れて後半が急加速・苦味過多になる</strong>ケースが多くありました。音だけを当てにせず、香りや色づき・経過時間を見て早めに火力を落とす意識を持つと失敗が大きく減ります（※豆種別の詳細データや保存・抽出手順は <a href="/blog/home-roasting-log-insights/" style="color: #92400e; text-decoration: underline;">自家焙煎ログのまとめ記事</a> にも整理しています）。</p>
+<p style="margin: 0; font-size: 0.88rem; line-height: 1.7; color: #475569;">また、定番で人気の<strong>ブラジルなどの軟質豆</strong>を焼く際は、他と同じつもりで「はっきりした1ハゼの音」を待っていると<strong>1ハゼが非常に小さく数十秒で静かになってしまい、火力ダウンが遅れて後半が急加速・苦味過多になる</strong>ケースが多くありました。音だけを当てにせず、香りや色づき・経過時間を見て早めに火力を落とす意識を持つと失敗が大きく減ります（※詳しい対策は <a href="/blog/brazil-coffee-first-crack-roasting/" style="color: #92400e; text-decoration: underline;">ブラジル豆の1ハゼが聞こえない原因と焼き分け方</a>、全体データは <a href="/blog/home-roasting-log-insights/" style="color: #92400e; text-decoration: underline;">自家焙煎ログのまとめ記事</a> も参照）。</p>
 </div>
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">

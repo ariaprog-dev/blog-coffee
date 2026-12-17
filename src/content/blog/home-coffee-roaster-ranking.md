@@ -4,7 +4,7 @@ description: '熱風式「THE ROASTER」と電熱直火式「SANDBOX SMART R2」
 pubDate: '2026-09-15'
 updatedDate: '2026-12-16'
 experienceVerified: true
-heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/sandboxsmart/cabinet/listing/r2/listing_01.jpg?_ex=600x600'
+heroImage: '/images/original/roaster-perforated-drum-setup.webp'
 genre: 'coffee'
 mediaType: 'machine'
 tags:
@@ -31,35 +31,6 @@ sidebarProducts:
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
-
-<div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
-<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
-<div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/sandboxsmart/cabinet/listing/r2/listing_01.jpg?_ex=600x600" alt="SANDBOX SMART R2 コーヒー焙煎機" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
-</div>
-<div style="flex: 1 1 280px;">
-<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">🔥 家庭用電動焙煎機</span><span style="color: #64748b; font-size: 0.75rem;">電熱直火式・アプリ連携</span></div>
-<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">SANDBOX SMART R2 コーヒー焙煎機</h4>
-
-<div class="live-price-box" data-product-key="sandbox-smart-r2-コーヒー焙煎機" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
-</div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSANDBOX%2520SMART%2520R2%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E6%25A9%259F" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px;">
-<a href="https://hb.afl.rakuten.co.jp/hgc/g00ujmt1.ve2q5d99.g00ujmt1.ve2q6b70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsandboxsmart%2Fr2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsandboxsmart%2Fi%2F10000000%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #bf0000, #9e0000); color: #ffffff !important;">🔴 楽天市場（楽天ポイント還元）</a>
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSANDBOX%2520SMART%2520R2%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E6%25A9%259F" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
-
-</div>
-</div>
-</div>
-</div>
-<div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
-</div>
 
 ## 家庭用コーヒー焙煎機：厳選2モデルを比較
 
@@ -113,9 +84,33 @@ sidebarProducts:
 
 価格帯は高価ですが、アプリ制御と550g容量を備える高機能モデルとして位置づけられます。ただし、ショップによっては「返品不可」や「クラック音未操作での保証対象外」といった注意点があるため、購入前に保証条件を確認しておく必要があります。
 
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>SANDBOX SMART R2 コーヒーロースター</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSANDBOX%2520SMART%2520R2%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00ujmt1.ve2q5d99.g00ujmt1.ve2q6b70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsandboxsmart%2Fr2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsandboxsmart%2Fi%2F10000000%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSANDBOX%2520SMART%2520R2%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
+<div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
+<div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/sandboxsmart/cabinet/listing/r2/listing_01.jpg?_ex=600x600" alt="SANDBOX SMART R2 コーヒー焙煎機" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+</div>
+<div style="flex: 1 1 280px;">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">🔥 家庭用電動焙煎機</span><span style="color: #64748b; font-size: 0.75rem;">電熱直火式・アプリ連携</span></div>
+<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">SANDBOX SMART R2 コーヒー焙煎機</h4>
+
+<div class="live-price-box" data-product-key="sandbox-smart-r2-コーヒー焙煎機" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
+</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSANDBOX%2520SMART%2520R2%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E6%25A9%259F" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px;">
+<a href="https://hb.afl.rakuten.co.jp/hgc/g00ujmt1.ve2q5d99.g00ujmt1.ve2q6b70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsandboxsmart%2Fr2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsandboxsmart%2Fi%2F10000000%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #bf0000, #9e0000); color: #ffffff !important;">🔴 楽天市場（楽天ポイント還元）</a>
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSANDBOX%2520SMART%2520R2%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E6%25A9%259F" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
+
+</div>
+</div>
+</div>
+</div>
+<div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
 </div>
 
 ## 第2位：家庭用コーヒー焙煎機 THE ROASTER
@@ -132,7 +127,7 @@ sidebarProducts:
 
 Lite版は上位モデルから一部機能をシンプル化し、メーカー1年保証やサンプル生豆を省くことで価格を抑えています。そのため、保証は初期不良のみの対応となる点には注意が必要です。コンパクトなデザインのため、キッチンの限られたスペースにも設置しやすい設計です。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-roasting-log-insights/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎15年の試行錯誤ログから見えた、雑味を減らし甘みを残す5原則</a> ／ <a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">アウベルクラフト遠赤コーヒー焙煎キットの徹底解説</a> ／ <a href="/blog/green-coffee-beans-roast-1kg-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-roasting-log-insights/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎15年の試行錯誤ログから見えた、雑味を減らし甘みを残す5原則</a> ／ <a href="/blog/oven-toaster-coffee-roasting-experience/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">オーブントースター・オーブンレンジ焙煎は30分かけても意外と甘い？長時間焙煎のメリットと限界</a> ／ <a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">アウベルクラフト遠赤コーヒー焙煎キットの徹底解説</a> ／ <a href="/blog/green-coffee-beans-roast-1kg-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー生豆（焙煎用1kg）の選び方ガイド</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>家庭用コーヒー焙煎機 THE ROASTER</strong></div>

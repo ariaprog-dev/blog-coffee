@@ -2,7 +2,8 @@
 title: 'フレンチプレス ダブルウォールの選び方ガイド｜保温力・微粉対策・おすすめ3選'
 description: 'ステンレス二重構造（ダブルウォール）フレンチプレスのメリットと選び方を解説。割れにくさ・保温性能・金属メッシュの洗いやすさ別に注目モデルを比較します。'
 pubDate: '2026-10-04'
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-16'
+noindex: true
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hrc/cabinet/tkg11/0727015322506_1.jpg?_ex=600x600'
 genre: 'coffee'

@@ -2,12 +2,12 @@
 title: 'カリタ ナイスカットG 選び方ガイド｜構造的特徴とネクストG2・みるっこ比較'
 description: 'カリタ（Kalita）ナイスカットGの選び方ガイド。毎分約400回転の低速カッティング平刃の仕組み、ネクストG2やみるっことの仕様比較、ダイヤル目安や静電気対策（RDT）・日常の手入れ方法まで整理します。'
 pubDate: '2026-10-09'
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-16'
+noindex: true
 experienceVerified: true
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/mitenekakakubamboo/cabinet/03168880/03952843/04062394/61119.jpg?_ex=600x600'
 genre: 'coffee'
 mediaType: 'grinder'
-featured: true
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/mitenekakakubamboo/cabinet/03168880/03952843/04062394/61119.jpg?_ex=600x600'
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/auc-uemachicoffee/cabinet/kalita/nicecutg-pb480.jpg?_ex=600x600'

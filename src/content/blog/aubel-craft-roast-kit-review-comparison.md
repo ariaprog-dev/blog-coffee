@@ -2,9 +2,9 @@
 title: '自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由'
 description: 'アウベルクラフト遠赤コーヒー焙煎キットの構造と仕様を詳しく解説。四角い焙煎カゴと羽根・遠赤ネットによる焼きムラ抑制の仕組み、手回し焙煎ならではの注意点や1杯あたりのコスパ目安を整理します。'
 pubDate: '2026-09-21'
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-16'
 experienceVerified: true
-heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f232165-tokoname/cabinet/item3/10833667/tkdh-002_s01.jpg?_ex=600x600'
+heroImage: '/images/original/roaster-base-burner-unit.webp'
 genre: 'coffee'
 mediaType: 'machine'
 tags:
@@ -35,35 +35,6 @@ sidebarProducts:
 「自宅で焙煎したてのコーヒーを飲みたい」という方に向け、アウベルクラフト 遠赤コーヒー焙煎キットは手軽さと本格的な構造を両立した手回し焙煎器です。豆の均一な加熱と熱の伝わり方に配慮された設計になっており、手回し式の弱点を補いやすいのが特徴です。
 
 一般的な手回し焙煎機では「焼きムラが出やすい」点が課題になりがちですが、このキットは素材と形状の工夫でムラを抑えるアプローチをとっています。初めて自宅焙煎に挑戦する方はもちろん、手網から一段ステップアップして安定した仕上がりを狙いたい方にも扱いやすい構造です。
-
-<div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
-<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
-<div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/f232165-tokoname/cabinet/item3/10833667/tkdh-002_s01.jpg?_ex=600x600" alt="遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
-</div>
-<div style="flex: 1 1 280px;">
-<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">🔥 手回し遠赤焙煎キット</span><span style="color: #64748b; font-size: 0.75rem;">ステンレス製・直火用</span></div>
-<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器</h4>
-
-<div class="live-price-box" data-product-key="遠赤-コーヒー焙煎キット-アウベルクラフト-焙煎器" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
-<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
-<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
-</div>
-<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%2581%25A0%25E8%25B5%25A4%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520%25E7%2584%2599%25E7%2585%258E%25E5%2599%25A8" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px;">
-<a href="https://hb.afl.rakuten.co.jp/hgc/g00u30q1.ve2q5a1b.g00u30q1.ve2q6ce5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff232165-tokoname%2Fdh002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff232165-tokoname%2Fi%2F10000734%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #bf0000, #9e0000); color: #ffffff !important;">🔴 楽天市場（楽天ポイント還元）</a>
-<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E9%2581%25A0%25E8%25B5%25A4%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520%25E7%2584%2599%25E7%2585%258E%25E5%2599%25A8" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
-
-</div>
-</div>
-</div>
-</div>
-<div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
-</div>
 
 ## なぜこの焙煎機は豆を均一に焼き上げ、クリアな風味を生むのか
 
@@ -112,11 +83,11 @@ sidebarProducts:
 <p style="margin: 0 0 12px 0; font-size: 0.91rem; line-height: 1.75; color: #334155;">私は手網や自作のプロパンガス式ドラム焙煎機を15年ほど運用してきましたが、<strong>穴あきのパンチングメタル筒でそのまま直火焙煎をすると、炎の強弱が豆に直接当たって焼き加減が安定しにくい</strong>という壁にぶつかりました（のちに穴なしステンレス板シリンダーでの半熱風に近い構造も試していますが、遮音でハゼ音が聞き取りにくくなると火力ダウンが遅れて煙が滞留しやすいなど、構造ごとに別の難しさがあります）。その点、本製品が「風防＋遠赤ネット」で炎の直撃を和らげつつ、「四角いカゴ＋内部の羽根」で強制的に豆を撹拌する設計は、直火手回しの弱点を構造面で補う合理的なアプローチと言えます。</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 10px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
-<img src="/images/original/roaster-chaff-after-roast.webp" alt="直火ドラム焙煎後にバーナー周辺へ落ちたチャフの実例写真" style="width: 100%; height: 210px; object-fit: cover; display: block;" loading="lazy" />
+<img src="/images/original/roaster-chaff-after-roast.webp" alt="直火ドラム焙煎後にバーナー周辺へ落ちたチャフの実例写真" width="768" height="1024" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
 <figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">ガス火の上で網や筒を回すとチャフが熱源周りへ落ちやすく、コンロ周りの掃除や事前ケアが大切です。</figcaption>
 </figure>
 </div>
-<p style="margin: 0; font-size: 0.87rem; line-height: 1.7; color: #475569;">また、ガスコンロ上での直火・網式焙煎はチャフがコンロ周りへ落ちやすいため、焼く前の水洗いなどの下準備と換気が味と掃除の両面で効いてきます（手網・直火焙煎の下準備は <a href="/guide/home-roasting/" style="color: #92400e; text-decoration: underline;">手網焙煎・自家焙煎の始め方ガイド</a> もあわせて参考にしてください。なお、本記事のアウベルクラフト製品の仕様解説は公式・公開情報に基づいています）。</p>
+<p style="margin: 0; font-size: 0.87rem; line-height: 1.7; color: #475569;">また、ガスコンロ上での直火・網式焙煎はチャフがコンロ周りへ落ちやすいため、焼く前の<a href="/blog/coffee-green-beans-washing-experiment/" style="color: #92400e; text-decoration: underline;">常温水洗いなどの下準備</a>と換気が味と掃除の両面で効いてきます（手網・直火焙煎の全体手順は <a href="/guide/home-roasting/" style="color: #92400e; text-decoration: underline;">手網焙煎・自家焙煎の始め方ガイド</a> もあわせて参考にしてください。なお、本記事のアウベルクラフト製品の仕様解説は公式・公開情報に基づいています）。</p>
 </div>
 
 この手間はマイナス面ばかりではなく、自分の手で豆の変化を見ながら焼き上げる工程そのものを楽しめる点でもあります。
@@ -171,11 +142,35 @@ sidebarProducts:
 
 初期費用（最新の寄付金額・販売価格は各ショップで確認）は手網に比べると高めですが、手網からのステップアップ先や、電動式ほど複雑でない直火手回し機を探しているなら、有力な候補になります。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方</a> ／ <a href="/blog/green-coffee-beans-roast-1kg-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方</a> ／ <a href="/blog/green-coffee-beans-roast-1kg-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性</a> ／ <a href="/blog/oven-toaster-coffee-roasting-experience/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">オーブントースター・オーブンレンジ焙煎の体験まとめ</a></p>
 
-<div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">
-<div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器</strong></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 8px; font-size: 0.82rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%2581%25A0%25E8%25B5%25A4%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520%25E7%2584%2599%25E7%2585%258E%25E5%2599%25A8" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/g00u30q1.ve2q5a1b.g00u30q1.ve2q6ce5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff232165-tokoname%2Fdh002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff232165-tokoname%2Fi%2F10000734%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E9%2581%25A0%25E8%25B5%25A4%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520%25E7%2584%2599%25E7%2585%258E%25E5%2599%25A8" target="_blank" rel="sponsored noopener noreferrer" style="display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; width: 100%; min-height: 38px; padding: 8px 10px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a></div>
+<div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
+<div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/f232165-tokoname/cabinet/item3/10833667/tkdh-002_s01.jpg?_ex=600x600" alt="遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+</div>
+<div style="flex: 1 1 280px;">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">🔥 手回し遠赤焙煎キット</span><span style="color: #64748b; font-size: 0.75rem;">ステンレス製・直火用</span></div>
+<h4 style="margin: 0 0 10px 0; font-size: 1.15rem; font-weight: 700; color: #1a202c; line-height: 1.4;">遠赤 コーヒー焙煎キット アウベルクラフト 焙煎器</h4>
+
+<div class="live-price-box" data-product-key="遠赤-コーヒー焙煎キット-アウベルクラフト-焙煎器" style="margin: 8px 0 12px 0; padding: 10px 14px; background: #f8fafc; border-radius: 8px; border: 1px solid #edf2f7;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+<span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">販売価格・在庫</span>
+<span class="live-price-display" style="font-size: 1.1rem; font-weight: 800; color: #dc2626;">最新価格は各ショップで確認</span>
+</div>
+<div class="live-price-disclaimer" style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">※最新の価格・在庫・ポイント還元率は各ストアの商品ページでご確認ください。</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%2581%25A0%25E8%25B5%25A4%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520%25E7%2584%2599%25E7%2585%258E%25E5%2599%25A8" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff9900, #e68a00); color: #ffffff !important; font-size: 0.95rem; min-height: 46px; box-shadow: 0 3px 8px rgba(255,153,0,0.25);">🛒 Amazonで価格・在庫をチェック（プライム対応）</a>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px;">
+<a href="https://hb.afl.rakuten.co.jp/hgc/g00u30q1.ve2q5a1b.g00u30q1.ve2q6ce5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff232165-tokoname%2Fdh002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff232165-tokoname%2Fi%2F10000734%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #bf0000, #9e0000); color: #ffffff !important;">🔴 楽天市場（楽天ポイント還元）</a>
+<a href="https://af.moshimo.com/af/c/click?a_id=5750806&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E9%2581%25A0%25E8%25B5%25A4%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%2584%2599%25E7%2585%258E%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2595%25E3%2583%2588%2520%25E7%2584%2599%25E7%2585%258E%25E5%2599%25A8" target="_blank" rel="noopener noreferrer sponsored" style="padding: 10px 8px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; text-align: center; text-decoration: none !important; display: flex; align-items: center; justify-content: center; min-height: 42px; word-break: keep-all; overflow-wrap: break-word; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: transform 0.15s, box-shadow 0.15s; background: linear-gradient(135deg, #ff0033, #cc0029); color: #ffffff !important;">🟣 Yahoo!（PayPayポイント）</a>
+
+</div>
+</div>
+</div>
+</div>
+<div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
 </div>
 
 ### よくある質問
