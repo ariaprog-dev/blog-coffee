@@ -5,6 +5,7 @@ pubDate: '2026-09-15'
 updatedDate: '2026-12-16'
 experienceVerified: true
 heroImage: '/images/original/roaster-perforated-drum-setup.webp'
+hideHeroImage: true
 genre: 'coffee'
 mediaType: 'machine'
 tags:

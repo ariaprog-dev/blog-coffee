@@ -4,6 +4,7 @@ description: 'ブラジル産など軟質豆の自家焙煎で「1ハゼが小�
 pubDate: '2026-12-16'
 updatedDate: '2026-12-16'
 heroImage: '/images/original/roast-tool-thermocouple-thermometer.webp'
+hideHeroImage: true
 genre: 'coffee'
 mediaType: 'beans'
 experienceVerified: true

@@ -7,6 +7,7 @@ experienceVerified: true
 featured: true
 featuredOrder: 2
 heroImage: '/images/original/green-beans-variety-comparison.webp'
+hideHeroImage: true
 genre: 'coffee'
 mediaType: 'beans'
 tags:

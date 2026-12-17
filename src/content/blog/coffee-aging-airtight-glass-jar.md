@@ -4,6 +4,7 @@ description: '焙煎したコーヒー豆を「常温・密封できるガラス
 pubDate: '2026-12-16'
 updatedDate: '2026-12-16'
 heroImage: '/images/original/roasted-beans-glass-jars.webp'
+hideHeroImage: true
 genre: 'coffee'
 mediaType: 'beans'
 experienceVerified: true

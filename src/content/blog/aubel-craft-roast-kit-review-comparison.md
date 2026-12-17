@@ -5,6 +5,7 @@ pubDate: '2026-09-21'
 updatedDate: '2026-12-16'
 experienceVerified: true
 heroImage: '/images/original/roaster-base-burner-unit.webp'
+hideHeroImage: true
 genre: 'coffee'
 mediaType: 'machine'
 tags:

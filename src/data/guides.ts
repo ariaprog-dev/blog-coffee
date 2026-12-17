@@ -108,7 +108,7 @@ export const HOME_ROASTING_AFFILIATE_LINKS = {
 	},
 } as const;
 
-const RE_HOME_ROASTING = /生豆|green-coffee-beans|roaster|roast-kit|焙煎機|焙煎キット|手網/i;
+const RE_HOME_ROASTING = /生豆|green-coffee-beans|roaster|roast-kit|自家焙煎|first-crack|1ハゼ|oven.*roast|焙煎機|焙煎キット|手網/i;
 const RE_STORAGE = /stocker|ストッカー|canister|キャニスター|保存容器/i;
 const RE_MACHINE_PRIORITY =
 	/espresso|エスプレッソ|全自動|full-?auto|portafilter|ポルタフィルター|knock-box|ノックボックス|delonghi|デロンギ/i;
@@ -356,6 +356,15 @@ export function getRecommendedToolForPost(
 			cta: '計算機＆タイマーを開く →',
 		};
 	}
+	if (/grind-settings|挽き目|aging|飲み頃|ガラスビン/.test(text)) {
+		return {
+			href: '/tools/drip-recipe/',
+			badge: '🧮 抽出計算機＆タイマー',
+			title: 'ハンドドリップ抽出レシピ＆湯量計算機',
+			description: '杯数や好みの濃さに合わせた豆(g)・湯量(ml)・適正湯温(℃)を即算出し、2分蒸らしタイマーも使えます。',
+			cta: 'レシピを計算してみる →',
+		};
+	}
 	if (
 		/roast|green-coffee|生豆|焙煎|kaldi|カルディ|grinder|mill|ミル|ナイスカット|espresso|melitta|stocker/.test(text) ||
 		mediaType === 'grinder' ||
@@ -395,7 +404,7 @@ export function filterPostsForGuide(
 
 			if (guideId === 'home-roasting') {
 				if (RE_HOME_ROASTING.test(text)) score += 100;
-				else if (/自家焙煎|home-roasted|生豆/i.test(text)) score += 40;
+				else if (/home-roasted|roasting|焙煎|生豆/i.test(text)) score += 40;
 				else if (/dark-roast|light-roast|深煎り|浅煎り/i.test(text)) score += 15;
 			} else if (guideId === 'beans') {
 				if (RE_HOME_ROASTING.test(text)) score -= 20;
@@ -407,12 +416,16 @@ export function filterPostsForGuide(
 			} else if (guideId === 'roasting') {
 				if (RE_STORAGE.test(text)) score += 80;
 				if (RE_ROAST_FOCUS.test(text)) score += 70;
+				if (/first-crack|1ハゼ|aging|飲み頃|oven.*roast|長時間焙煎/i.test(text)) score += 50;
 				if (RE_HOME_ROASTING.test(text)) score += 30;
 				if (mediaType === 'beans') score += 10;
 			} else if (guideId === 'brewing') {
 				if (RE_BREWING_GEAR.test(text) && !RE_BEANS_OR_PACK.test(text)) score += 60;
 				else if (!RE_BEANS_OR_PACK.test(text) && (mediaType === 'dripper' || mediaType === 'kettle')) score += 45;
 				if (/cold-brew|水出し|aeropress|french-press|v60|kalita-wave/i.test(text)) score += 30;
+				if (!/green-coffee|生豆/.test(text) && /extraction|抽出|ドリップ|プレス|挽き目|grind|飲み頃|aging/i.test(text)) {
+					score += 45;
+				}
 			} else if (guideId === 'equipment') {
 				if (!RE_BEANS_OR_PACK.test(text) && RE_EQUIPMENT.test(text)) score += 70;
 				else if (!RE_BEANS_OR_PACK.test(text) && (mediaType === 'grinder' || mediaType === 'machine')) score += 55;
@@ -420,7 +433,7 @@ export function filterPostsForGuide(
 				if (!RE_BEANS_OR_PACK.test(text) && (mediaType === 'dripper' || mediaType === 'kettle')) score += 20;
 			}
 
-			if (post.data.featured) score += 8;
+			if (score > 0 && post.data.featured) score += 8;
 			return { post, score };
 		})
 		.filter((item) => item.score > 0)
