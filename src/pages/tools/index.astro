@@ -21,7 +21,7 @@ import '../../styles/guide.css';
 		<div class="tools-hub-grid">
 			<a href="/tools/drip-recipe/" class="tools-hub-card">
 				<span class="tools-hub-badge">🧮 抽出・タイマー</span>
-				<h2>ハンドドリップ抽出レシピ＆湯量計算機</h2>
+				<div class="tools-hub-title">ハンドドリップ抽出レシピ＆湯量計算機</div>
 				<p>
 					細口ケトル不要で雑味を抑えやすい<strong>「高木まろやか式（2分静置蒸らし＋一気出し＋バイパス希釈）」</strong>をはじめ、標準ハンドドリップ（4投）・フレンチプレス・水出しまで、杯数・サイズ・濃さ・焙煎度に応じた豆量・注湯量・適正湯温を自動算出します。ステップ通知音対応のタイマー付き。
 				</p>
@@ -30,37 +30,37 @@ import '../../styles/guide.css';
 
 			<a href="/tools/cost-calculator/" class="tools-hub-card">
 				<span class="tools-hub-badge">💰 原価・コスパ比較</span>
-				<h2>コーヒー1杯単価＆年間コスパシミュレーター</h2>
+				<div class="tools-hub-title">コーヒー1杯単価＆年間コスパシミュレーター</div>
 				<p>
-					見落とされがちな<strong>「生豆の焙煎による目減り（歩留まり約78〜86%）」</strong>やペーパー代・燃料目安まで織り込んで、生豆自家焙煎・大容量市販豆・専門店豆(200g)・コンビニ/カフェの1杯単価と年間節約額、初期道具代の回収月数を計算できます。
+					見落とされがちな<strong>「生豆の焙煎による目減り（歩留まり約78〜86%）」</strong>やペーパーフィルター代・燃料目安まで織り込んで、生豆自家焙煎・大容量市販豆・専門店豆(200g)・コンビニ/カフェの1杯単価と年間節約額、初期道具代の回収月数を計算できます。
 				</p>
 				<span class="tools-hub-cta">コスパを計算してみる →</span>
 			</a>
 		</div>
 
-		<h2>2つの計算ツールの使い分けと設計基準</h2>
+		<h2>2つのツールの設計基準と前提条件</h2>
 		<p>
-			当サイトのWebツールは、汎用レシピのざっくりした平均値ではなく<strong>自家焙煎歴15年の実体験と抽出理論（標準マグ1杯＝豆15g：投入湯量225ml、焙煎歩留まり78〜86%）</strong>をもとに組んでいます。まずは今の目的に合わせてどちらかを開いてみてください。
+			当サイトのWebツールは、汎用レシピの平均値ではなく<strong>自家焙煎歴15年の実体験と抽出理論（標準マグ1杯＝豆15g：投入湯量225ml、焙煎歩留まり78〜86%）</strong>をもとに計算条件を組んでいます。ツールごとに織り込んでいる基準値は以下の通りです。
 		</p>
 		<div class="guide-table-wrap">
 			<table class="guide-table">
 				<thead>
 					<tr>
 						<th>ツール名</th>
-						<th>主な用途・向いている場面</th>
-						<th>織り込んでいる固有条件</th>
+						<th>対応シーン・比較対象</th>
+						<th>計算に組み込んでいる固有条件</th>
 					</tr>
 				</thead>
 				<tbody>
 					<tr>
 						<td><strong><a href="/tools/drip-recipe/">抽出レシピ＆タイマー計算機</a></strong></td>
-						<td>毎朝のドリップ、来客時の2〜6杯まとめ淹れ、水出しやフレンチプレスの比率確認</td>
+						<td>1〜6杯の配分決定、来客時のまとめ淹れ、フレンチプレス・水出しの比率確認</td>
 						<td>高木まろやか式2分蒸らし＆バイパス希釈、焙煎度別湯温（82〜93℃）、粉の吸水ロス</td>
 					</tr>
 					<tr>
 						<td><strong><a href="/tools/cost-calculator/">1杯単価＆年間コスパ計算機</a></strong></td>
-						<td>生豆自家焙煎を始める前のコスト試算、コンビニ・カフェ通いとの年間差額比較</td>
-						<td>浅86%・中82%・深78%の焙煎歩留まり、燃料費（1円/杯）・フィルター代（3円/杯）・器具回収月数</td>
+						<td>生豆自家焙煎と大容量市販豆・専門店豆・コンビニ/カフェのコスト比較</td>
+						<td>浅86%・中82%・深78%の焙煎歩留まり、燃料費（1円/杯）・ペーパーフィルター代（3円/杯）・器具回収月数</td>
 					</tr>
 				</tbody>
 			</table>
@@ -112,7 +112,7 @@ import '../../styles/guide.css';
 			生豆から焼くコストを計算するとき、多くの初心者が陥りやすいのが<strong>「生豆1kgの値段をそのまま杯数で割ってしまう」</strong>ミスです。実際には焙煎中の水分蒸発などにより、焼き上がりの重さは<strong>浅煎りで約86%（約860g）・中煎りで約82%（約820g）・深煎りで約78%（約780g）</strong>へと目減りします。
 		</p>
 		<p>
-			たとえば「生豆1kg＝2,400円・中煎り(82%)・1杯15g（約54杯分）」で計算すると、豆代だけで1杯約44円、そこにフィルター代（約3円）とコンロ燃料目安（約1円）を足して<strong>実質約48円/杯</strong>になります（年720杯で34,490円）。単純な最安値だけを見れば市販の大容量1kg焙煎豆（2,200円/kg前後なら1杯約36円）の方がさらに安く済みますが、生豆は半年〜1年ほど常温冷暗所で鮮度を保てるため、<strong>「1回100〜150gずつ必要な分だけ焼き、飲み頃の6〜15日目に使い切る鮮度の良さ」</strong>まで含めてコスト比較するのが現実的です。
+			たとえば「生豆1kg＝2,400円・中煎り(82%)・1杯15g（約54杯分）」で計算すると、豆代だけで1杯約44円（端数込み約43.9円）、そこにペーパーフィルター代（約3円）とコンロ燃料目安（約1円）を足して<strong>実質約48円/杯</strong>になります（1日2杯・月30日＝年720杯の計算機初期値では小数点込みで年34,490円）。単純な最安値だけを見れば市販の大容量1kg焙煎豆（2,200円/kg前後なら1杯約36円）の方がさらに安く済みますが、生豆は半年〜1年ほど常温冷暗所で鮮度を保てるため、<strong>「1回100〜150gずつ必要な分だけ焼き、飲み頃の6〜15日目に使い切る鮮度の良さ」</strong>まで含めてコスト比較するのが現実的です。
 		</p>
 
 		<h2>実践のヒント：まずは「1回100〜150gの少量焙煎」×「スケール計量」から</h2>
@@ -141,7 +141,7 @@ import '../../styles/guide.css';
 		<div class="guide-callout guide-callout-tip">
 			<p class="guide-callout-title">📖 あわせて活用したい基礎知識・実測記事</p>
 			<p>
-				計算機の背景にある抽出理論や実測データは、<a href="/guide/brewing/">抽出理論とおすすめの淹れ方（高木まろやか式）</a>・<a href="/guide/home-roasting/">手網焙煎・自家焙煎の始め方</a>・<a href="/blog/home-roasting-log-insights/">自家焙煎15年の実験ログ</a>・<a href="/blog/coffee-green-beans-washing-experiment/">生豆水洗い実験</a>・<a href="/blog/brazil-coffee-first-crack-roasting/">ブラジル豆の1ハゼ対策</a> にも詳しくまとめています。
+				計算機の背景にある抽出理論や実測データは、<a href="/guide/brewing/">抽出理論とおすすめの淹れ方（高木まろやか式）</a>・<a href="/guide/home-roasting/">手網焙煎・自家焙煎の始め方</a>・<a href="/blog/home-roasting-log-insights/">自家焙煎15年の試行錯誤ログ</a>・<a href="/blog/coffee-green-beans-washing-experiment/">生豆水洗い実験</a>・<a href="/blog/brazil-coffee-first-crack-roasting/">ブラジル豆の1ハゼ対策</a> にも詳しくまとめています。
 			</p>
 		</div>
 	</div>
@@ -192,12 +192,13 @@ import '../../styles/guide.css';
 		font-size: 0.78rem;
 		font-weight: 700;
 	}
-	.tools-hub-card h2 {
-		margin: 0 !important;
-		border: none !important;
-		padding: 0 !important;
-		font-size: 1.18rem !important;
-		color: #451a03 !important;
+	.tools-hub-title {
+		margin: 0;
+		font-family: 'Noto Serif JP', serif;
+		font-weight: 700;
+		line-height: 1.4;
+		font-size: 1.18rem;
+		color: #451a03;
 	}
 	.tools-hub-card p {
 		margin: 0;

@@ -66,6 +66,7 @@ const normalizedPathname = Astro.url.pathname.endsWith('/') ? Astro.url.pathname
 const isBlogArticle = /^\/blog\/[^/]+/.test(Astro.url.pathname);
 const isGuideSubpage = normalizedPathname.startsWith('/guide/') && normalizedPathname !== '/guide/';
 const isToolSubpage = normalizedPathname.startsWith('/tools/') && normalizedPathname !== '/tools/';
+const isToolsHub = normalizedPathname === '/tools/';
 const excludeId = currentId || (allPosts.length > 0 ? allPosts[0].id : null);
 const candidatePosts = allPosts.filter(post => post.id !== excludeId);
 const sidebarPosts = candidatePosts.slice(0, 10);
@@ -1821,7 +1822,7 @@ const relatedPosts = Array.from(
 							</>
 						)}
 
-						{(isGuideSubpage || isToolSubpage) && (
+						{(isGuideSubpage || isToolSubpage || isToolsHub) && (
 							<>
 								{faq && faq.length > 0 && !hasBodyFaq && (
 									<section class="faq-section">

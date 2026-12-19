@@ -2,7 +2,7 @@
 title: '家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方'
 description: '熱風式「THE ROASTER」と電熱直火式「SANDBOX SMART R2」の家庭用焙煎機2モデルを仕様比較。自家焙煎15年のドラム検証から見えた火力制御・排気・チャフ対策や初期費用の回収ラインも解説します。'
 pubDate: '2026-09-15'
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-19'
 experienceVerified: true
 heroImage: '/images/original/roaster-perforated-drum-setup.webp'
 hideHeroImage: true
@@ -37,7 +37,7 @@ sidebarProducts:
 
 自宅でコーヒーを淹れる楽しみをもう一歩広げたいと考えたとき、選択肢に上がってくるのが生豆から自分で焼く「自家焙煎」です。煎りたての豆を淹れると、市販の焙煎豆とはひと味違う、立ち上がる香りとふっくらした膨らみを楽しめます。
 
-ただ、家庭用焙煎機は価格帯も加熱方式も幅が広く、自分のスタイルに合う機種を見極めるのは簡単ではありません。この記事では、加熱方式も価格帯も異なる代表的な2モデルを取り上げ、それぞれの仕様と向き不向きを比較します。本格的に温度管理までこだわりたい方にも、まずは手軽に試してみたい方にも判断材料になるよう整理しました。
+ただ、家庭用焙煎機は価格帯も加熱方式も幅が広く、自分のスタイルに合う機種を見極めるのは簡単ではありません。ここでは加熱方式も価格帯も異なる代表的な2モデルを取り上げ、温度管理まで追い込みたい場合と手軽に始めたい場合の選び分け基準を整理しています。
 
 ## 家庭用コーヒー焙煎機の選び方
 
@@ -51,7 +51,7 @@ sidebarProducts:
 
 <div class="experience-column" style="margin: 22px 0; padding: 18px 20px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #b45309; border-radius: 10px;">
 <p style="margin: 0 0 10px 0; font-weight: 700; color: #78350f; font-size: 0.98rem;">☕ 自家焙煎15年の経験から見る「熱の当て方・音・排気とチャフ対策」の重要性</p>
-<p style="margin: 0 0 12px 0; font-size: 0.92rem; line-height: 1.75; color: #334155;">私は手網焙煎などからスタートし、プロパンガス式の回転ドラム焙煎環境で長年検証を続けてきました。製作当初は下の写真のように<strong>パンチングメタル（穴あき鉄板）の直火ドラム</strong>で焼いていましたが、ガス火のゆらぎが豆に直撃するため仕上がりが安定せず、後に熱を面で伝える<strong>穴なしステンレス板（伝導熱を軸とした半熱風に近い構造）</strong>へ作り直して現在も検証を重ねています。ところが構造を変えた直後は、<strong>穴が塞がったことで「1ハゼの音がほとんど聞こえない」状態になり、音待ちをした結果、火力ダウンが手遅れになる壁に直面</strong>しました。火力オーバーで焙煎が予定より進んでしまい、煙が滞留した結果、<strong>ピリピリとした雑味</strong>が出てしまったのです。</p>
+<p style="margin: 0 0 12px 0; font-size: 0.92rem; line-height: 1.75; color: #334155;">私は手網焙煎からプロパンガス式の回転ドラム環境まで長年検証を続けてきました。パンチングメタルの直火ドラムでは火加減が揺らぎやすく、熱を面で伝える穴なしステンレス板へ作り直すと今度は遮音で1ハゼ音が聞こえにくくなり、音待ちから火力オーバー・煙滞留の雑味が出やすくなるなど、方式ごとの制御に苦労してきました（実測ログの詳細は <a href="/blog/home-roasting-log-insights/" style="color: #92400e; text-decoration: underline;">自家焙煎15年の試行錯誤ログ</a> 参照）。</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 12px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
 <img src="/images/original/roaster-perforated-drum-setup.webp" alt="パンチングメタル製ドラム・上部駆動モーター・下部温度計口の構成写真" width="768" height="1024" style="width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block;" loading="lazy" />
@@ -137,6 +137,8 @@ Lite版は上位モデルから一部機能をシンプル化し、メーカー1
 
 ## 家庭用コーヒー焙煎機 比較表
 
+2モデルの加熱方式・最大容量・操作性・保証面の違いを一覧にまとめました。
+
 | 項目 | **SANDBOX SMART R2 コーヒーロースター** | **家庭用コーヒー焙煎機 THE ROASTER** |
 | :--- | :--- | :--- |
 | **保証・維持の注意点** | ショップにより初期条件要確認 / フィルター・トレイ掃除 | Lite版は初期不良のみ / チャフブラシ清掃 |
@@ -160,9 +162,7 @@ Lite版は上位モデルから一部機能をシンプル化し、メーカー1
 
 もし中古品を検討する場合は、相場をよく調べ、信頼できる販売元から購入することが重要です。
 
-## まとめ：自家焙煎機の選択
-
-今回は、家庭用コーヒー焙煎機を2機種紹介しました。
+## 用途に合う一台を選ぶ判断軸
 
 「SANDBOX SMART R2」は高価格帯ですが、最大550gの容量とアプリ連携によるプロファイル管理が強みです。温度カーブや再現性にこだわって焙煎を続けたい方に向いています。
 
