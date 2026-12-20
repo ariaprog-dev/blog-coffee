@@ -16,7 +16,7 @@ const featuredPosts = posts
 	.filter((post) => post.data.featured)
 	.sort((a, b) => (a.data.featuredOrder ?? 99) - (b.data.featuredOrder ?? 99));
 
-// 看板記事との重複表示を防ぎつつ全記事（計19件）を網羅
+// 看板記事との重複表示を防ぎつつ公開対象の全記事を網羅
 const featuredIds = new Set(featuredPosts.map((p) => p.id));
 const gridPosts = posts.filter((p) => !featuredIds.has(p.id));
 

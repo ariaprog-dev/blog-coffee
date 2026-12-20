@@ -2,7 +2,7 @@
 title: '家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方'
 description: '熱風式「THE ROASTER」と電熱直火式「SANDBOX SMART R2」の家庭用焙煎機2モデルを仕様比較。自家焙煎15年のドラム検証から見えた火力制御・排気・チャフ対策や初期費用の回収ラインも解説します。'
 pubDate: '2026-09-15'
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-20'
 experienceVerified: true
 heroImage: '/images/original/roaster-perforated-drum-setup.webp'
 hideHeroImage: true
@@ -25,10 +25,6 @@ sidebarProducts:
   - title: '家庭用コーヒー焙煎機 THE ROASTER 自宅で簡単ロースト・自家焙煎入門モデル ボルテックス熱風式 ウィーロースト 挽きたて コーヒー 珈琲 生豆 コーヒーロースター コーヒー焙煎機'
     url: 'https://hb.afl.rakuten.co.jp/hgc/g00u2tg1.ve2q5221.g00u2tg1.ve2q6010/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsunagu-marche%2Fweroas-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsunagu-marche%2Fi%2F10000165%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
     imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tsunagu-marche/cabinet/rakuup/rakuup1/r1706_0914_0003.jpg?_ex=600x600'
-    microCopy: '詳細を見る'
-  - title: '【中古】【未使用】コーヒー焙煎機 SANDBOX SMART R2 コーヒーロースター R2 珈琲焙煎機 コーヒー豆 焙煎器 生豆 コーヒー 自家焙煎 家庭用焙煎機'
-    url: 'https://hb.afl.rakuten.co.jp/hgc/g00tywq1.ve2q50f4.g00tywq1.ve2q643b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajimura4861%2Fsb0b49jvgyz%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajimura4861%2Fi%2F12823328%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
-    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ajimura4861/cabinet/20220401-1/b0b49jvgyz.jpg?_ex=600x600'
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -142,11 +138,13 @@ Lite版は上位モデルから一部機能をシンプル化し、メーカー1
 | 項目 | **SANDBOX SMART R2 コーヒーロースター** | **家庭用コーヒー焙煎機 THE ROASTER** |
 | :--- | :--- | :--- |
 | **保証・維持の注意点** | ショップにより初期条件要確認 / フィルター・トレイ掃除 | Lite版は初期不良のみ / チャフブラシ清掃 |
-| **加熱方式** | 電熱直火式 (石英ヒーター、遠赤外線) | 熱風式 |
-| **最大焙煎量** | 550g | 公式ショップで確認 |
+| **加熱方式** | 電熱直火式（石英管ヒーター4本・遠赤外線） | 熱風式（ボルテックス熱風） |
+| **最大焙煎量** | 200g〜550g | 最大70g（公式案内ベース・販売ページ要確認） |
 | **操作性** | アプリ連携 (プロファイル設定)、マニュアル調整 | タイマー設定のみ (シンプル操作) |
 | **特徴** | 大容量、均一加熱、チャフ収集機能、静音設計 | 手軽な入門モデル、クラフト感、短時間焙煎 |
 | **対象ユーザー** | 本格的な自家焙煎を追求する方、プロレベルを目指す方 | 自家焙煎を手軽に始めたい方、初心者 |
+
+※仕様・最大容量・付属品の最新情報は、[Sandbox Smart 公式サイト](https://www.sandboxsmart.com/)および [weroast 公式サイト](https://weroast.co.jp/)（同ブランド HOME ROASTER 系仕様）をご確認ください。
 
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 電動焙煎機を「買わなくていい人」＆回収ラインの現実</p>
@@ -166,7 +164,7 @@ Lite版は上位モデルから一部機能をシンプル化し、メーカー1
 
 「SANDBOX SMART R2」は高価格帯ですが、最大550gの容量とアプリ連携によるプロファイル管理が強みです。温度カーブや再現性にこだわって焙煎を続けたい方に向いています。
 
-一方の「weroast THE ROASTER」は、初期費用を抑えつつ自家焙煎を始めてみたい入門モデルです。タイマー操作だけで動かせる手軽さがあり、豆の色やハゼ音を見ながら自分のペースで焼き加減を覚えていけます。
+一方の「weroast THE ROASTER（Lite版）」は、初期費用を抑えつつ自家焙煎を始めてみたい入門モデルです。タイマー操作だけで動かせる手軽さがあり、豆の色やハゼ音を見ながら自分のペースで焼き加減を覚えていけます。
 
 予算・設置場所・換気条件・1日の杯数を踏まえたうえで、無理なく使い続けられる一台を選んでみてください。
 
