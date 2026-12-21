@@ -151,7 +151,7 @@ const relatedPosts = Array.from(
 
 <html lang="ja">
 	<head>
-		<BaseHead title={title} description={description} heroImage={heroImage} pubDate={pubDate} updatedDate={updatedDate} noindex={noindex} faq={faq} rating={rating} products={products} />
+		<BaseHead title={title} description={description} heroImage={heroImage} pubDate={pubDate} updatedDate={updatedDate} noindex={noindex} faq={hasBodyFaq ? undefined : faq} rating={rating} products={products} />
 		<style>
 			main {
 				width: 100%;

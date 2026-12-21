@@ -1,8 +1,8 @@
 ---
-title: 'オーブントースター・オーブンレンジ焙煎は30分かけても意外と甘い？長時間焙煎のメリットと限界'
+title: 'トースター・オーブンレンジ焙煎は30分でも甘い？長所と限界'
 description: '手網焙煎から回転ドラム自作に至る途中に経験した、オーブントースター焙煎機やオーブンレンジのオーブン機能での実体験まとめ。30分弱かかる長時間焙煎・不十分な撹拌でも意外と雑味が少なく甘く焼けた理由と、構造的な限界・安全上の注意を整理します。'
 pubDate: '2026-12-16'
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-21'
 heroImage: '/images/original/roasted-beans-uneven-early.webp'
 hideHeroImage: true
 genre: 'coffee'

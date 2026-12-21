@@ -2,7 +2,7 @@
 // You can import this data from anywhere in your site by using the `import` keyword.
 
 export const SITE_TITLE = '珈琲暮らし';
-export const SITE_DESCRIPTION = 'おうちコーヒーを最高の一杯に。コーヒー豆、ドリップ器具、エスプレッソマシンの仕様比較・抽出理論・客観評価ブログ。';
+export const SITE_DESCRIPTION = '自家焙煎歴15年の実測記録と公式仕様データで読み解くおうちコーヒーブログ。生豆の選び方、手網・自家焙煎の手順、高木まろやか式ドリップ、ミル比較、無料レシピ・単価計算ツールを公開中。';
 
 // Google Analytics 4 測定ID
 export const PUBLIC_GA_TRACKING_ID = import.meta.env.PUBLIC_GA_TRACKING_ID || 'G-4S3JW07SRW';

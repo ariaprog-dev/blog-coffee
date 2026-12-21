@@ -1,8 +1,8 @@
 ---
-title: '自家焙煎15年の試行錯誤ログから見えた、雑味を減らし甘みを残す5原則と保存・抽出の工夫'
+title: '自家焙煎15年の記録で分かった、雑味を減らし甘みを残す5原則'
 description: '手網からオーブントースター、オーブンレンジ、回転ドラム自作まで15年の自家焙煎と数年にわたる焙煎・試飲記録から見えた、生豆の水洗い・温度上昇ペース・後半の減速・常温密封ビンでの飲み頃と湯温バランスを実写真付きで解説します。'
 pubDate: '2026-12-10'
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-21'
 heroImage: '/images/original/green-beans-macro.webp'
 genre: 'coffee'
 mediaType: 'beans'

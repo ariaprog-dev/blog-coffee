@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">おうちコーヒー基礎知識5テーマ 全体マップ</title>
+  <desc>豆の基礎知識、焙煎の科学、手網・自家焙煎、抽出理論（高木まろやか式）、器具の選び方の5テーマと無料Webツールのつながりを示す図解</desc>
+  <defs>
+    <style>
+      .bg { fill: #fffdf9; }
+      .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.5; }
+      .hd { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; fill: #451a03; }
+      .sub { font-family: 'Noto Sans JP', sans-serif; font-size: 12px; fill: #64748b; }
+      .num { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 11px; fill: #ffffff; }
+      .ct { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 13.5px; fill: #451a03; }
+      .tx { font-family: 'Noto Sans JP', sans-serif; font-size: 11px; fill: #475569; }
+      .ft { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 11.5px; fill: #78350f; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="840" height="340" rx="14" />
+  <rect x="0" y="0" width="840" height="6" fill="#a16207" />
+  <text x="28" y="38" class="hd">おうちコーヒーを安定させる「5つの基礎知識」全体マップ</text>
+  <text x="28" y="58" class="sub">珈琲暮らし 学習ガイド｜豆選びから焙煎・保存・抽出・道具投資まで、目的に合わせてどこからでも始められます</text>
+
+  <!-- Step 1 -->
+  <rect class="card" x="24" y="82" width="144" height="162" rx="12" />
+  <rect x="36" y="96" width="52" height="20" rx="10" fill="#059669" />
+  <text x="62" y="110" text-anchor="middle" class="num">STEP 1</text>
+  <text x="96" y="140" text-anchor="middle" class="ct">豆の基礎知識</text>
+  <text x="96" y="164" text-anchor="middle" class="tx">品種・標高・精製</text>
+  <text x="96" y="182" text-anchor="middle" class="tx">グレード・欠点豆</text>
+  <text x="96" y="200" text-anchor="middle" class="tx">クロップの違い</text>
+  <rect x="36" y="212" width="120" height="20" rx="6" fill="#ecfdf5" />
+  <text x="96" y="226" text-anchor="middle" class="tx" font-weight="700" fill="#047857">好みの味を逆算</text>
+
+  <!-- Arrow 1 -->
+  <path d="M171 163 L183 163" stroke="#a16207" stroke-width="2.2" />
+  <polygon points="181,158 189,163 181,168" fill="#a16207" />
+
+  <!-- Step 2 -->
+  <rect class="card" x="188" y="82" width="144" height="162" rx="12" />
+  <rect x="200" y="96" width="52" height="20" rx="10" fill="#b45309" />
+  <text x="226" y="110" text-anchor="middle" class="num">STEP 2</text>
+  <text x="260" y="140" text-anchor="middle" class="ct">焙煎の科学</text>
+  <text x="260" y="164" text-anchor="middle" class="tx">浅煎り〜深煎り</text>
+  <text x="260" y="182" text-anchor="middle" class="tx">1ハゼ・2ハゼ</text>
+  <text x="260" y="200" text-anchor="middle" class="tx">常温ビン・飲み頃</text>
+  <rect x="200" y="212" width="120" height="20" rx="6" fill="#fffbeb" />
+  <text x="260" y="226" text-anchor="middle" class="tx" font-weight="700" fill="#92400e">苦味・鮮度を理解</text>
+
+  <!-- Arrow 2 -->
+  <path d="M335 163 L347 163" stroke="#a16207" stroke-width="2.2" />
+  <polygon points="345,158 353,163 345,168" fill="#a16207" />
+
+  <!-- Step 3 -->
+  <rect class="card" x="352" y="82" width="144" height="162" rx="12" />
+  <rect x="364" y="96" width="52" height="20" rx="10" fill="#c2410c" />
+  <text x="390" y="110" text-anchor="middle" class="num">STEP 3</text>
+  <text x="424" y="140" text-anchor="middle" class="ct">手網・自家焙煎</text>
+  <text x="424" y="164" text-anchor="middle" class="tx">100〜150gの適量</text>
+  <text x="424" y="182" text-anchor="middle" class="tx">常温水洗い・下処理</text>
+  <text x="424" y="200" text-anchor="middle" class="tx">換気と発火対策</text>
+  <rect x="364" y="212" width="120" height="20" rx="6" fill="#fff7ed" />
+  <text x="424" y="226" text-anchor="middle" class="tx" font-weight="700" fill="#9a3412">自分で焼いてみる</text>
+
+  <!-- Arrow 3 -->
+  <path d="M499 163 L511 163" stroke="#a16207" stroke-width="2.2" />
+  <polygon points="509,158 517,163 509,168" fill="#a16207" />
+
+  <!-- Step 4 -->
+  <rect class="card" x="516" y="82" width="144" height="162" rx="12" />
+  <rect x="528" y="96" width="52" height="20" rx="10" fill="#0369a1" />
+  <text x="554" y="110" text-anchor="middle" class="num">STEP 4</text>
+  <text x="588" y="140" text-anchor="middle" class="ct">抽出・淹れ方</text>
+  <text x="588" y="164" text-anchor="middle" class="tx">高木まろやか式</text>
+  <text x="588" y="182" text-anchor="middle" class="tx">湯温80〜93℃帯</text>
+  <text x="588" y="200" text-anchor="middle" class="tx">味ズレ修正ルール</text>
+  <rect x="528" y="212" width="120" height="20" rx="6" fill="#f0f9ff" />
+  <text x="588" y="226" text-anchor="middle" class="tx" font-weight="700" fill="#0369a1">雑味を減らして抽出</text>
+
+  <!-- Arrow 4 -->
+  <path d="M663 163 L675 163" stroke="#a16207" stroke-width="2.2" />
+  <polygon points="673,158 681,163 673,168" fill="#a16207" />
+
+  <!-- Step 5 -->
+  <rect class="card" x="680" y="82" width="136" height="162" rx="12" />
+  <rect x="692" y="96" width="52" height="20" rx="10" fill="#78350f" />
+  <text x="718" y="110" text-anchor="middle" class="num">STEP 5</text>
+  <text x="748" y="140" text-anchor="middle" class="ct">器具の選び方</text>
+  <text x="748" y="164" text-anchor="middle" class="tx">ミル・スケール優先</text>
+  <text x="748" y="182" text-anchor="middle" class="tx">ドリッパー形状差</text>
+  <text x="748" y="200" text-anchor="middle" class="tx">予算別スターター</text>
+  <rect x="692" y="212" width="112" height="20" rx="6" fill="#fdf6e2" />
+  <text x="748" y="226" text-anchor="middle" class="tx" font-weight="700" fill="#78350f">無駄買いを防ぐ</text>
+
+  <!-- Bottom Tools Strip -->
+  <rect x="24" y="264" width="792" height="52" rx="10" fill="#fdf6e2" stroke="#fde68a" stroke-width="1.5" />
+  <text x="420" y="286" text-anchor="middle" class="ft">実践に使える無料Webツール ＆ 実測検証ログ</text>
+  <text x="420" y="304" text-anchor="middle" class="tx">抽出レシピ＆2分蒸らしタイマー計算機 ／ 生豆歩留まり込み1杯単価シミュレーター ／ 自家焙煎15年の実験ログ</text>
+</svg>
