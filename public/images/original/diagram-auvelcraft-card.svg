@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 472" width="840" height="472" role="img" aria-labelledby="title desc">
+  <title id="title">アウベルクラフト 遠赤コーヒー焙煎キット 構造イラスト</title>
+  <desc>四角い焙煎カゴと内側の2枚羽根、風防、遠赤ネットを備えた直火・手回し式焙煎キットのイメージ図</desc>
+  <defs>
+    <style>
+      .bg { fill: #fffdf9; }
+      .hd { font-family: 'Noto Sans JP', sans-serif; font-weight: 800; font-size: 32px; fill: #451a03; }
+      .sub { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 17px; fill: #78350f; }
+      .lb { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 15px; fill: #475569; }
+      .pill { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 15px; fill: #5c4028; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="840" height="472" />
+  <rect x="0" y="0" width="840" height="8" fill="#a16207" />
+
+  <!-- Title -->
+  <text x="420" y="60" text-anchor="middle" class="hd">アウベルクラフト 焙煎キット</text>
+  <text x="420" y="92" text-anchor="middle" class="sub">四角いカゴ × 2枚羽根 × 遠赤ネット</text>
+
+  <!-- Main Single Centered Illustration Card -->
+  <rect x="110" y="118" width="620" height="266" rx="18" fill="#ffffff" stroke="#fde68a" stroke-width="2.5" />
+
+  <!-- Wind shield walls -->
+  <line x1="255" y1="158" x2="255" y2="338" stroke="#475569" stroke-width="7" stroke-linecap="round" />
+  <line x1="585" y1="158" x2="585" y2="338" stroke="#475569" stroke-width="7" stroke-linecap="round" />
+  <text x="234" y="252" text-anchor="end" class="lb">風防</text>
+
+  <!-- Square roasting cage (slightly rotated to show tumbling) -->
+  <g transform="translate(420 226) rotate(18)">
+    <rect x="-64" y="-64" width="128" height="128" rx="4" fill="#fffbeb" stroke="#b45309" stroke-width="5" />
+    <!-- 2 inner stirring vanes -->
+    <line x1="-64" y1="-6" x2="-22" y2="-6" stroke="#92400e" stroke-width="7" stroke-linecap="round" />
+    <line x1="22" y1="6" x2="64" y2="6" stroke="#92400e" stroke-width="7" stroke-linecap="round" />
+    <!-- Roasted coffee beans tumbling inside -->
+    <ellipse cx="-26" cy="34" rx="10" ry="6.5" transform="rotate(-30 -26 34)" fill="#78350f" />
+    <ellipse cx="14" cy="-28" rx="10" ry="6.5" transform="rotate(20 14 -28)" fill="#78350f" />
+    <ellipse cx="32" cy="24" rx="10" ry="6.5" transform="rotate(15 32 24)" fill="#78350f" />
+    <ellipse cx="-18" cy="-22" rx="10" ry="6.5" transform="rotate(-12 -18 -22)" fill="#92400e" />
+    <ellipse cx="4" cy="38" rx="10" ry="6.5" transform="rotate(8 4 38)" fill="#78350f" />
+  </g>
+
+  <!-- Rotation arrow -->
+  <path d="M326 176 A 104 104 0 0 1 510 172" fill="none" stroke="#d97706" stroke-width="3.2" stroke-linecap="round" />
+  <polygon points="504,162 517,175 500,178" fill="#d97706" />
+
+  <!-- Labels pointing to cage & net -->
+  <text x="606" y="216" class="lb">四角いカゴ</text>
+  <text x="606" y="236" class="lb" font-size="13" fill="#78350f">＋2枚羽根</text>
+
+  <!-- Far-infrared net -->
+  <line x1="286" y1="322" x2="554" y2="322" stroke="#c2410c" stroke-width="5.5" stroke-dasharray="10,6" stroke-linecap="round" />
+  <text x="606" y="328" class="lb" fill="#9a3412">遠赤ネット</text>
+
+  <!-- Gentle heat waves -->
+  <path d="M340 364 Q347 348 340 336" fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M380 364 Q387 348 380 336" fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M420 364 Q427 348 420 336" fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M460 364 Q467 348 460 336" fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M500 364 Q507 348 500 336" fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linecap="round" />
+
+  <!-- Bottom crisp feature pills -->
+  <rect x="110" y="406" width="186" height="40" rx="20" fill="#fdf6e2" stroke="#fde68a" stroke-width="1.5" />
+  <text x="203" y="432" text-anchor="middle" class="pill">直火・手回し式</text>
+
+  <rect x="327" y="406" width="186" height="40" rx="20" fill="#fdf6e2" stroke="#fde68a" stroke-width="1.5" />
+  <text x="420" y="432" text-anchor="middle" class="pill">焼きムラを抑制</text>
+
+  <rect x="544" y="406" width="186" height="40" rx="20" fill="#fdf6e2" stroke="#fde68a" stroke-width="1.5" />
+  <text x="637" y="432" text-anchor="middle" class="pill">部品交換に対応</text>
+</svg>

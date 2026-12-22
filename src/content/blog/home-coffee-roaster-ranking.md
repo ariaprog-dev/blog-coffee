@@ -135,6 +135,11 @@ Lite版は上位モデルから一部機能をシンプル化し、メーカー1
 
 2モデルの加熱方式・最大容量・操作性・保証面の違いを一覧にまとめました。
 
+<figure style="margin: 18px 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
+<img src="/images/original/diagram-roaster-heating-types.svg" alt="電熱直火式（石英ヒーター＋回転ドラム）と熱風式（ボルテックス熱風）の比較図解" style="width: 100%; height: auto; display: block;" loading="lazy" />
+<figcaption style="padding: 9px 12px; font-size: 0.8rem; line-height: 1.55; color: #475569; background: #f8fafc;">家庭用焙煎機で代表的な2方式の違い。大容量とプロファイル制御なら電熱直火式、少量から手軽に始めるなら熱風式が向く。</figcaption>
+</figure>
+
 | 項目 | **SANDBOX SMART R2 コーヒーロースター** | **家庭用コーヒー焙煎機 THE ROASTER** |
 | :--- | :--- | :--- |
 | **保証・維持の注意点** | ショップにより初期条件要確認 / フィルター・トレイ掃除 | Lite版は初期不良のみ / チャフブラシ清掃 |

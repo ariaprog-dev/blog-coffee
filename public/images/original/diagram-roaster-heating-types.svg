@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 472" width="840" height="472" role="img" aria-labelledby="title desc">
+  <title id="title">家庭用コーヒー焙煎機 電熱直火式と熱風式の比較図</title>
+  <desc>石英管ヒーターによる電熱直火式（ドラム回転・大容量向き）と、ボルテックス熱風式（少量・手軽な入門向き）の加熱構造と特徴の違い</desc>
+  <defs>
+    <style>
+      .bg { fill: #fffdf9; }
+      .hd { font-family: 'Noto Sans JP', sans-serif; font-weight: 800; font-size: 30px; fill: #451a03; }
+      .sub { font-family: 'Noto Sans JP', sans-serif; font-size: 16px; fill: #64748b; }
+      .ct-a { font-family: 'Noto Sans JP', sans-serif; font-weight: 800; font-size: 24px; fill: #78350f; }
+      .ct-b { font-family: 'Noto Sans JP', sans-serif; font-weight: 800; font-size: 24px; fill: #0c4a6e; }
+      .pt { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; fill: #334155; }
+      .bdg { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 14px; fill: #ffffff; }
+      .lb { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 13px; fill: #78350f; }
+      .lb-b { font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 13px; fill: #0369a1; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="840" height="472" />
+  <rect x="0" y="0" width="840" height="8" fill="#a16207" />
+  <text x="420" y="54" text-anchor="middle" class="hd">電熱直火式 vs 熱風式</text>
+  <text x="420" y="82" text-anchor="middle" class="sub">家庭用コーヒー焙煎機 2つの加熱方式と選び方</text>
+
+  <!-- Left Card: Electric Direct Heat (Quartz + Drum) -->
+  <rect x="30" y="106" width="370" height="332" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2.5" />
+  <rect x="52" y="128" width="142" height="28" rx="14" fill="#b45309" />
+  <text x="123" y="147" text-anchor="middle" class="bdg">本格・大容量向き</text>
+  <text x="215" y="192" text-anchor="middle" class="ct-a">電熱直火式</text>
+
+  <!-- Drum + Quartz heater illustration -->
+  <circle cx="215" cy="264" r="52" fill="#fffbeb" stroke="#b45309" stroke-width="3.5" />
+  <circle cx="215" cy="264" r="10" fill="#ea580c" />
+  <circle cx="195" cy="264" r="5.5" fill="#ea580c" />
+  <circle cx="235" cy="264" r="5.5" fill="#ea580c" />
+  <circle cx="215" cy="244" r="5.5" fill="#ea580c" />
+  <circle cx="215" cy="284" r="5.5" fill="#ea580c" />
+  <!-- Beans around drum -->
+  <ellipse cx="182" cy="288" rx="6" ry="4" transform="rotate(-25 182 288)" fill="#78350f" />
+  <ellipse cx="246" cy="288" rx="6" ry="4" transform="rotate(25 246 288)" fill="#78350f" />
+  <ellipse cx="196" cy="298" rx="6" ry="4" fill="#78350f" />
+  <ellipse cx="232" cy="298" rx="6" ry="4" fill="#78350f" />
+  <text x="215" y="335" text-anchor="middle" class="lb">石英ヒーター＋回転ドラム</text>
+
+  <!-- Points -->
+  <text x="66" y="370" class="pt">・200〜550g の大容量</text>
+  <text x="66" y="398" class="pt">・アプリや手動で制御</text>
+  <text x="66" y="424" class="pt">・コクと香ばしさ重視</text>
+
+  <!-- VS Badge -->
+  <circle cx="420" cy="272" r="24" fill="#451a03" />
+  <text x="420" y="279" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-weight="800" font-size="16" fill="#ffffff">VS</text>
+
+  <!-- Right Card: Hot Air (Vortex) -->
+  <rect x="440" y="106" width="370" height="332" rx="16" fill="#ffffff" stroke="#bae6fd" stroke-width="2.5" />
+  <rect x="462" y="128" width="142" height="28" rx="14" fill="#0369a1" />
+  <text x="533" y="147" text-anchor="middle" class="bdg">手軽・入門モデル</text>
+  <text x="625" y="192" text-anchor="middle" class="ct-b">熱風式</text>
+
+  <!-- Vortex chamber illustration -->
+  <polygon points="574,218 676,218 656,306 594,306" fill="#f0f9ff" stroke="#0369a1" stroke-width="3.5" />
+  <!-- Swirling air arrows -->
+  <path d="M606 300 Q644 282 606 266 Q644 248 612 230" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round" />
+  <polygon points="610,224 606,235 619,233" fill="#0284c7" />
+  <!-- Floating beans -->
+  <ellipse cx="640" cy="250" rx="6" ry="4" transform="rotate(20 640 250)" fill="#78350f" />
+  <ellipse cx="608" cy="276" rx="6" ry="4" transform="rotate(-15 608 276)" fill="#78350f" />
+  <ellipse cx="636" cy="284" rx="6" ry="4" transform="rotate(10 636 284)" fill="#78350f" />
+  <text x="625" y="335" text-anchor="middle" class="lb-b">熱風で豆を舞わせて加熱</text>
+
+  <!-- Points -->
+  <text x="476" y="370" class="pt">・少量（最大70g）で手軽</text>
+  <text x="476" y="398" class="pt">・タイマー操作でシンプル</text>
+  <text x="476" y="424" class="pt">・焼きムラが少なく軽やか</text>
+</svg>
