@@ -84,7 +84,7 @@ _collectStaticPageDates(_pagesDir);
 const _fallbackLastmodIso = _latestLastmodMs > 0 ? new Date(_latestLastmodMs).toISOString() : undefined;
 
 export default defineConfig({
-	site: 'https://coffeegurasi.ariawriter.com',
+	site: 'https://itsumonokurashi.fyi',
 	integrations: [mdx(), sitemap({
 		filter: (page) => {
 			if (page.includes('/archive/') || page.includes('/404') || page.includes('/contact/') || page.includes('/privacy/') || page.includes('/disclaimer/')) {
@@ -106,7 +106,7 @@ export default defineConfig({
 			const _matchedLastmod = _postLastmodMap.get(_pathname) || _postLastmodMap.get(_pathname.toLowerCase()) || _fallbackLastmodIso;
 			if (_matchedLastmod) { item.lastmod = _matchedLastmod; } else { delete item.lastmod; }
 			item.changefreq = 'weekly';
-			item.priority = item.url === 'https://coffeegurasi.ariawriter.com/' || item.url === 'https://saikyotakutore.ariawriter.com/' || item.url === 'https://yohukashinomeisakudana.ariawriter.com/' || item.url === 'https://en-manga.ariawriter.com/' ? 1.0 : 0.8;
+			item.priority = item.url === 'https://itsumonokurashi.fyi/' ? 1.0 : 0.8;
 			return item;
 		}
 	})],
