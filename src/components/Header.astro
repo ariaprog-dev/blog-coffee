@@ -8,11 +8,9 @@ import HeaderLink from './HeaderLink.astro';
 		<h2><a href="/">{SITE_TITLE}</a></h2>
 		<div class="internal-links">
 			<HeaderLink href="/">ホーム</HeaderLink>
-			<HeaderLink href="/guide/">基礎知識</HeaderLink>
 			<HeaderLink href="/tools/">便利ツール</HeaderLink>
-			<HeaderLink href="/about/">プロフィール</HeaderLink>
+			<HeaderLink href="/guide/">基礎知識</HeaderLink>
 			<HeaderLink href="/archive/">記事一覧</HeaderLink>
-			<HeaderLink href="/contact/">お問い合わせ</HeaderLink>
 		</div>
 	</nav>
 </header>
@@ -23,70 +21,88 @@ import HeaderLink from './HeaderLink.astro';
 		z-index: 100;
 		margin: 0;
 		padding: 0 1.5rem;
-		background: rgba(255, 255, 255, 0.8);
-		backdrop-filter: blur(12px);
-		-webkit-backdrop-filter: blur(12px);
-		border-bottom: 1px solid rgba(15, 23, 42, 0.06);
-		box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.01);
+		background: rgba(250, 249, 246, 0.92);
+		backdrop-filter: blur(10px);
+		-webkit-backdrop-filter: blur(10px);
+		border-bottom: 1px solid rgba(120, 53, 15, 0.1);
 	}
 	h2 {
 		margin: 0;
-		font-size: 1.15em;
+		font-size: 1.12rem;
 		font-weight: 700;
-		letter-spacing: -0.02em;
+		letter-spacing: 0.02em;
 	}
-
 	h2 a,
 	h2 a.active {
 		text-decoration: none;
-		color: #0f172a;
+		color: #2c1810;
+		font-family: 'Noto Serif JP', serif;
+		white-space: nowrap;
 	}
 	nav {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
+		gap: 1rem;
 		max-width: 1120px;
 		margin: 0 auto;
-		height: 4.5rem;
+		height: 3.75rem;
 	}
 	.internal-links {
 		display: flex;
-		gap: 1.5rem;
+		align-items: center;
+		gap: 1.4rem;
 	}
 	nav a {
-		padding: 0.5rem 0;
-		color: #475569;
+		padding: 0.4rem 0;
+		color: #5c524a;
 		font-weight: 500;
 		text-decoration: none;
 		border-bottom: 2px solid transparent;
 		transition: color 0.2s ease, border-color 0.2s ease;
-		font-size: 0.95em;
+		font-size: 0.9rem;
+		white-space: nowrap;
 	}
 	nav a.active {
 		color: var(--accent);
 		border-bottom-color: var(--accent);
 	}
 	nav a:hover {
-		color: var(--accent);
+		color: var(--accent-dark);
 	}
 	@media (max-width: 720px) {
 		header {
-			padding: 0 1rem;
+			padding: 0 0.85rem;
 		}
 		nav {
 			height: auto;
-			flex-direction: column;
-			padding: 1rem 0;
-			gap: 0.75rem;
+			padding: 0.65rem 0;
+			gap: 0.5rem;
+			justify-content: space-between;
+		}
+		h2 {
+			font-size: 1rem;
 		}
 		.internal-links {
-			gap: 1rem;
-			flex-wrap: wrap;
-			justify-content: center;
+			gap: 0.85rem;
 		}
 		nav a {
-			font-size: 0.85em;
+			font-size: 0.82rem;
 			padding: 0.25rem 0;
+		}
+	}
+	@media (max-width: 460px) {
+		nav {
+			flex-wrap: wrap;
+			justify-content: space-between;
+			gap: 0.35rem 0.6rem;
+		}
+		.internal-links {
+			gap: 0.65rem;
+			flex-wrap: wrap;
+		}
+		nav a {
+			font-size: 0.8rem;
 		}
 	}
 </style>

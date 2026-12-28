@@ -101,7 +101,7 @@ faq:
 </figure>
 </div>
 
-また排気の加減も極端は禁物です。ファンのない環境の上部開口部へ長さ約1mのダクト筒（煙突）を乗せた時には、温度差による上昇気流（煙突効果）で引きが強くなりすぎてテストスプーン（焙煎中に豆を少量抜き出して色や香りを確認する器具）の煙すら出ないほどになり、甘みや個性が抜けてしまった例もあります。排気は「抜けずに煙がこもってもダメ・引きすぎて熱や香気まで奪ってもダメ」というバランスが重要です。
+また排気の加減も極端は禁物です。ファンのない環境の上部開口部へ長さ約1mのダクト筒（煙突）を乗せた時には、温度差による上昇気流（煙突効果）で引きが強くなりすぎてテストスプーン（焙煎中に豆を少量抜き出して色や香りを確認する器具）の煙すら出ないほどになり、甘みや個性が抜けてしまった例もあります。排気は「抜けずに煙がこもってもダメ・引きすぎて熱や香気まで奪ってもダメ」というバランスが重要です（煙突効果と直火・穴なし半熱風の違いは[ファンなし焙煎機の「煙突効果」と排気の科学](/blog/roaster-chimney-draft-direct-vs-semi-hot-air/)に詳解しています）。
 
 ## 豆のタイプごとの火の入れ方（同じ基準に当てはめない）
 
@@ -121,7 +121,7 @@ faq:
 
 ### 煎り止め直後の取り出し・冷却・ハンドピックの流れ
 
-私の環境では、焙煎が終わったら高温のシリンダーを外して金属ザルへ豆を移し、サーキュレーターで急冷してからアルミバットへ広げてハンドピックを行っています。
+私の環境では、焙煎が終わったら高温のシリンダーを外して金属ザルへ豆を移し、サーキュレーターで急冷してからアルミバットへ広げてハンドピックを行っています（各道具の選び方と代用できるもの・専用品が要るものの線引きは[自家焙煎の周辺道具5選](/blog/home-roasting-essential-tools-5-items/)にまとめています）。
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 18px 0;">
 <figure style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
@@ -148,7 +148,7 @@ faq:
 
 なお、オーブントースターやオーブン機能での長時間焙煎で「なぜ意外と甘く焼けたのか」を振り返った記録は[トースター・オーブン焙煎の体験記](/blog/oven-toaster-coffee-roasting-experience/)から確認できます。
 
-<p class="internal-related-note" style="margin: 18px 0; padding: 12px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.9rem; line-height: 1.7; color: #334155;">🔗 <strong>あわせて読みたい関連検証・ツール</strong>：<a href="/guide/home-roasting/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">手網焙煎・自家焙煎の始め方完全ガイド（排気・安全対策）</a> ／ <a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用コーヒー焙煎機2モデル比較</a> ／ <a href="/tools/drip-recipe/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハンドドリップ抽出レシピ計算機</a> ／ <a href="/guide/roasting/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">焙煎と味わいの科学（基礎ガイド）</a></p>
+<p class="internal-related-note" style="margin: 18px 0; padding: 12px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.9rem; line-height: 1.7; color: #334155;">🔗 <strong>あわせて読みたい関連検証・ツール</strong>：<a href="/guide/home-roasting/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">手網焙煎・自家焙煎の始め方完全ガイド（排気・安全対策）</a> ／ <a href="/blog/roaster-chimney-draft-direct-vs-semi-hot-air/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">煙突効果と直火 vs 半熱風の比較</a> ／ <a href="/blog/coffee-roasting-weight-loss-yield-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">生豆の歩留まり目安と焼きムラ判定</a> ／ <a href="/blog/home-roasting-essential-tools-5-items/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の周辺道具5選</a> ／ <a href="/blog/home-coffee-roaster-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">家庭用コーヒー焙煎機2モデル比較</a> ／ <a href="/tools/roast-yield/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">焙煎歩留まり計算機</a> ／ <a href="/tools/drip-recipe/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ハンドドリップ抽出レシピ計算機</a> ／ <a href="/guide/roasting/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">焙煎と味わいの科学（基礎ガイド）</a></p>
 
 ## 道具が変わっても「後半を急がない」だけで味は安定する
 

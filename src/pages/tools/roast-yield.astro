@@ -1,0 +1,153 @@
+---
+import Layout from '../../layouts/BlogPost.astro';
+import RoastYieldCalculator from '../../components/tools/RoastYieldCalculator.astro';
+import '../../styles/guide.css';
+
+const faq = [
+	{
+		question: '「歩留まり率」と「重量減少率」はどちらを記録すればよいですか？',
+		answer:
+			'2つは合計100%になる表裏の指標です。欲しい杯数から生豆を逆算するときは「歩留まり率（78〜86%目安）」、水抜きや煎り度の進み具合を確認するときは「重量減少率（14〜22%目安）」が見やすく、本ツールのメモコピーでは両方を同時に出力できます。',
+	},
+	{
+		question: '「1杯あたりの豆代」が1杯単価シミュレーターの試算額と違うのはなぜですか？',
+		answer:
+			'本ツールの単価欄はその1バッチの「生豆代のみ」をハンドピック除外後の実杯数で割った値です。ガス・電気代やペーパーフィルター代を含めた年間コスパの比較は、1杯単価＆年間コスパシミュレーター側で確認できます。',
+	},
+	{
+		question: '飲み頃カレンダーの日付はどのような保管環境を前提にしていますか？',
+		answer:
+			'焙煎・急冷後に最初の1日弱だけ蓋を軽く緩めてガスと煙臭を逃がしたうえで、「常温・冷暗所の密封ガラスビン」へ収めた実測記録に基づく目安です（6〜10日目：バランス期、11〜15日目：香りピーク）。',
+	},
+];
+---
+
+<Layout
+	title="焙煎歩留まり計算機｜生豆の目減り(g)・減少率(%)から煎り度と杯数を算出"
+	description="生豆と焙煎後の重さ(g)から歩留まり率・重量減少率・推定焙煎度・杯数・常温密封ビンの飲み頃日を即算出。飲みたい杯数からの必要生豆(g)逆算や焙煎メモコピーにも対応した自家焙煎向け無料Webツールです。"
+	pubDate={new Date('2026-12-26')}
+	updatedDate={new Date('2026-12-26')}
+	heroImage="/images/original/green-beans-macro.webp"
+	hideHeroImage={true}
+	faq={faq}
+>
+	<div class="guide-article">
+		<div class="guide-lead">
+			<p>
+				自家焙煎で豆の色やハゼ音だけを頼りにすると、照明の明るさや豆の種類（音が小さい軟質豆など）で毎回仕上がりがズレやすくなります。この計算機では<strong>生豆と焙煎後の重さ(g)から「歩留まり率・重量減少率・推定焙煎度・杯数・飲み頃日」</strong>をすぐ確認でき、さらに「焼く前の逆算」モードで欲しい杯数に必要な乾燥生豆量も算出できます。
+			</p>
+		</div>
+
+		<RoastYieldCalculator showFullPageLink={false} />
+
+		<h2>この計算機の計算式と2つのモードの使い分け</h2>
+		<p>
+			本ツールでは、入力された数値を以下の4つの基本式でそのまま算出しています。特別なサーバー通信は行わず、ブラウザ上で即座に計算が完了します。
+		</p>
+		<ul>
+			<li><strong>歩留まり率（%）</strong> ＝ <code>焙煎・冷却後の重さ ÷ 乾燥生豆の重さ × 100</code></li>
+			<li><strong>重量減少率（%）</strong> ＝ <code>100 − 歩留まり率</code>（色やハゼ音と並べて煎り度の進み具合を確認する指標）</li>
+			<li><strong>抽出可能杯数（杯）</strong> ＝ <code>（焙煎・冷却後の重さ − ハンドピック除外量）÷ 1杯の豆使用量</code></li>
+			<li><strong>必要乾燥生豆量（g）</strong> ＝ <code>目標の焙煎豆量 ÷（想定歩留まり率 ÷ 100）×（1 ＋ 予備マージン）</code>（小数点以下切り上げ）</li>
+		</ul>
+		<p>
+			用途に応じて上部のタブで2つのモードを切り替えて使ってください。
+		</p>
+		<ul>
+			<li><strong>焼いた後の判定モード</strong>：6段階ゲージで煎り度目安と推奨湯温を判定し、常温・密封ガラスビン保管前提の飲み頃カレンダーと1行ログを自動生成します。「焙煎メモをコピー」ボタンでそのままスプレッドシートやメモ帳へ貼り付け可能です。</li>
+			<li><strong>焼く前の逆算モード</strong>：飲みたい杯数または目標グラム数から乾燥生豆の必要量を逆算します。必要量が150gを超える場合は、手網焙煎の上限目安（1回100〜150g）に基づく分割バッチ案も自動で提示します。</li>
+		</ul>
+
+		<h2>【早見表】生豆投入量×焙煎度別の焼き上がり重量と杯数（1杯15g換算）</h2>
+		<p>
+			キッチンでの計量目安として、代表的な生豆投入量ごとに<strong>浅煎り（歩留まり86%）・中煎り（82%）・深煎り（78%）</strong>の焼き上がり重量と抽出可能杯数（ハンドピック除外前・1杯15g換算）を一覧にしました。
+		</p>
+		<div class="guide-table-wrap">
+			<table class="guide-table">
+				<thead>
+					<tr>
+						<th>生豆の投入量</th>
+						<th>浅煎り（86% / 減少14%）</th>
+						<th>中煎り（82% / 減少18%）</th>
+						<th>深煎り（78% / 減少22%）</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td><strong>100g</strong></td>
+						<td>約86g（約5.7杯）</td>
+						<td>約82g（約5.5杯）</td>
+						<td>約78g（約5.2杯）</td>
+					</tr>
+					<tr>
+						<td><strong>120g（標準少量）</strong></td>
+						<td>約103.2g（約6.9杯）</td>
+						<td>約98.4g（約6.6杯）</td>
+						<td>約93.6g（約6.2杯）</td>
+					</tr>
+					<tr>
+						<td><strong>150g（手網上限目安）</strong></td>
+						<td>約129g（約8.6杯）</td>
+						<td>約123g（約8.2杯）</td>
+						<td>約117g（約7.8杯）</td>
+					</tr>
+					<tr>
+						<td><strong>200g</strong></td>
+						<td>約172g（約11.5杯）</td>
+						<td>約164g（約10.9杯）</td>
+						<td>約156g（約10.4杯）</td>
+					</tr>
+					<tr>
+						<td><strong>500g</strong></td>
+						<td>約430g（約28.7杯）</td>
+						<td>約410g（約27.3杯）</td>
+						<td>約390g（約26.0杯）</td>
+					</tr>
+					<tr>
+						<td><strong>1kg（1,000g）</strong></td>
+						<td>約860g（約57.3杯）</td>
+						<td>約820g（約54.7杯）</td>
+						<td>約780g（約52.0杯）</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+		<p>
+			水抜き不足・焼きムラ・焼きすぎといった原因別の切り分けや、水洗い・季節差で数値がズレる落とし穴については、<a href="/blog/coffee-roasting-weight-loss-yield-guide/">解説記事「コーヒー生豆は焙煎で何グラム減る？煎り度別の歩留まり目安と焼きムラ判定」</a>にまとめています。
+		</p>
+
+		<div class="tools-photo-pair">
+			<figure class="guide-photo-card">
+				<img src="/images/original/green-beans-macro.webp" alt="計量基準となる焙煎前の乾いたコーヒー生豆マクロ写真" loading="lazy" />
+				<figcaption>水洗いを行う場合でも、歩留まりの基準に使うのは必ず「洗う前の乾いた生豆」の重さです。</figcaption>
+			</figure>
+			<figure class="guide-photo-card">
+				<img src="/images/original/roast-tool-aluminum-tray.webp" alt="冷却後に焙煎豆を広げてハンドピックを行うアルミバット" loading="lazy" />
+				<figcaption>急冷後にアルミバットへ広げて焦げ豆や欠点豆を除き、除外量を差し引くと実質杯数が正確に把握できます。</figcaption>
+			</figure>
+		</div>
+
+		<h2>あわせて活用したい解説記事・ツール</h2>
+		<ul>
+			<li><a href="/blog/coffee-roasting-weight-loss-yield-guide/">コーヒー生豆は焙煎で何グラム減る？煎り度別の歩留まり目安と焼きムラ判定</a></li>
+			<li><a href="/blog/home-roasting-log-insights/">自家焙煎15年の記録で分かった、雑味を減らし甘みを残す5原則</a></li>
+			<li><a href="/blog/coffee-green-beans-washing-experiment/">コーヒー生豆は洗うべき？無洗浄・お湯洗い・常温水洗いを飲み比べた結論</a></li>
+			<li><a href="/blog/coffee-aging-airtight-glass-jar/">自家焙煎豆の飲み頃はいつ？常温・密封ガラスビンで1日目〜3週間を飲み比べた変化</a></li>
+			<li><a href="/tools/cost-calculator/">💰 コーヒー1杯単価＆年間コスパシミュレーター</a></li>
+			<li><a href="/tools/drip-recipe/">🧮 ハンドドリップ抽出レシピ＆タイマー計算機</a></li>
+		</ul>
+	</div>
+</Layout>
+
+<style>
+	.tools-photo-pair {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1.25rem;
+		margin: 1.25rem 0 1.75rem;
+	}
+	.tools-photo-pair .guide-photo-card {
+		margin: 0;
+	}
+</style>

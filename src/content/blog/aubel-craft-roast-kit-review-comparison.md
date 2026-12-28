@@ -85,7 +85,7 @@ sidebarProducts:
 <figcaption style="padding: 8px 10px; font-size: 0.78rem; line-height: 1.5; color: #475569; background: #f8fafc;">ガス火の上で網や筒を回すとチャフが熱源周りへ落ちるため、コンロ周りの掃除や事前ケアが欠かせません。</figcaption>
 </figure>
 </div>
-<p style="margin: 0; font-size: 0.87rem; line-height: 1.7; color: #475569;">また、ガスコンロ上での直火・網式焙煎はチャフがコンロ周りへ落ちやすいため、焼く前の<a href="/blog/coffee-green-beans-washing-experiment/" style="color: #92400e; text-decoration: underline;">常温水洗いなどの下準備</a>と換気が味と掃除の両面で効いてきます（手網・直火焙煎の全体手順は <a href="/guide/home-roasting/" style="color: #92400e; text-decoration: underline;">手網焙煎・自家焙煎の始め方ガイド</a> もあわせて参考にしてください。なお、本記事のアウベルクラフト製品の仕様解説は公式・公開情報に基づいています）。</p>
+<p style="margin: 0; font-size: 0.87rem; line-height: 1.7; color: #475569;">また、ガスコンロ上での直火・網式焙煎はチャフがコンロ周りへ落ちやすいため、焼く前の<a href="/blog/coffee-green-beans-washing-experiment/" style="color: #92400e; text-decoration: underline;">常温水洗いなどの下準備</a>と換気が味と掃除の両面で効いてきます（直火と半熱風の熱伝達や排気の違いは <a href="/blog/roaster-chimney-draft-direct-vs-semi-hot-air/" style="color: #92400e; text-decoration: underline;">煙突効果と直火・半熱風の比較記録</a>、全体手順は <a href="/guide/home-roasting/" style="color: #92400e; text-decoration: underline;">手網焙煎・自家焙煎の始め方ガイド</a> もあわせて参考にしてください。なお、本記事のアウベルクラフト製品の仕様解説は公式・公開情報に基づいています）。</p>
 </div>
 
 この手間はマイナス面ばかりではなく、自分の手で豆の変化を見ながら焼き上げる工程そのものを楽しめる点でもあります。

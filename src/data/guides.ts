@@ -108,7 +108,7 @@ export const HOME_ROASTING_AFFILIATE_LINKS = {
 	},
 } as const;
 
-const RE_HOME_ROASTING = /生豆|green-coffee-beans|roaster|roast-kit|自家焙煎|first-crack|1ハゼ|oven.*roast|焙煎機|焙煎キット|手網/i;
+const RE_HOME_ROASTING = /生豆|green-coffee-beans|roaster|roast-kit|自家焙煎|first-crack|1ハゼ|oven.*roast|焙煎機|焙煎キット|手網|chimney|煙突|weight-loss|歩留まり|roasting-essential-tools|周辺道具/i;
 const RE_STORAGE = /stocker|ストッカー|canister|キャニスター|保存容器/i;
 const RE_MACHINE_PRIORITY =
 	/espresso|エスプレッソ|全自動|full-?auto|portafilter|ポルタフィルター|knock-box|ノックボックス|delonghi|デロンギ/i;
@@ -363,6 +363,15 @@ export function getRecommendedToolForPost(
 			title: 'ハンドドリップ抽出レシピ＆湯量計算機',
 			description: '杯数や好みの濃さに合わせた豆(g)・湯量(ml)・適正湯温(℃)を即算出し、2分蒸らしタイマーも使えます。',
 			cta: 'レシピを計算してみる →',
+		};
+	}
+	if (/weight-loss|yield|歩留まり|目減り|chimney|煙突|essential-tools|周辺道具|roasting-log-insights|washing-experiment|first-crack|oven-toaster/.test(text)) {
+		return {
+			href: '/tools/roast-yield/',
+			badge: '🔥 焙煎歩留まり計算機',
+			title: '焙煎歩留まり＆必要生豆 計算機',
+			description: '生豆と焙煎後の重さ(g)から減少率・推定焙煎度・杯数・飲み頃日を即算出。杯数からの必要生豆量逆算や焙煎メモコピーにも対応しています。',
+			cta: '歩留まりを計算してみる →',
 		};
 	}
 	if (

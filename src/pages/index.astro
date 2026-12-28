@@ -4,36 +4,77 @@ import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+import { SITE_DESCRIPTION } from '../consts';
 import { GUIDE_PAGES } from '../data/guides';
-import { getArticleKindLabel, groupPostsByTheme } from '../data/categories';
+import { ARTICLE_GROUPS, getArticleGroupId, getArticleKindLabel } from '../data/categories';
 
 const posts = (await getCollection('blog'))
 	.filter((post) => !post.data.noindex)
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-// 編集部厳選の看板キラー記事（3列整列のため上位3件を表示）
-const allFeaturedPosts = posts
+// 看板キラー記事（3列整列のため上位3件）
+const featuredPosts = posts
 	.filter((post) => post.data.featured)
-	.sort((a, b) => (a.data.featuredOrder ?? 99) - (b.data.featuredOrder ?? 99));
-const featuredPosts = allFeaturedPosts.slice(0, 3);
+	.sort((a, b) => (a.data.featuredOrder ?? 99) - (b.data.featuredOrder ?? 99))
+	.slice(0, 3);
 
-// 看板記事との重複表示を防ぎつつ公開対象の全記事を網羅（現在9件＝3＋6の端数なし）
 const featuredIds = new Set(featuredPosts.map((p) => p.id));
 const gridPosts = posts.filter((p) => !featuredIds.has(p.id));
 
-// 記事数が少ない間は検索窓・絞り込みタブを非表示にしてすっきり見せる
-const showFilterUI = posts.length >= 12;
+// テーマ別分類（1軸に統合）
+const groupCounts: Record<string, number> = { all: posts.length };
+for (const g of ARTICLE_GROUPS) {
+	groupCounts[g.id] = posts.filter((p) => getArticleGroupId(p) === g.id).length;
+}
 
-const getRibbonLabel = getArticleKindLabel;
-const themeGroups = groupPostsByTheme(posts);
+const groupShortLabelMap: Record<string, string> = {
+	'roast-log': '焙煎の記録',
+	'brew-mill': '保存・抽出・ミル',
+	guides: '選び方・ガイド',
+};
 
-const chipLabelMap: Record<string, string> = {
-	beans: '豆の基礎',
-	roasting: '焙煎の科学',
-	'home-roasting': '手網焙煎',
-	brewing: '淹れ方',
-	equipment: '器具選び',
+const filterTabs = [
+	{ id: 'all', label: 'すべて', count: groupCounts.all },
+	...ARTICLE_GROUPS.map((g) => ({
+		id: g.id,
+		label: groupShortLabelMap[g.id] || g.label,
+		count: groupCounts[g.id] || 0,
+	})),
+];
+
+const toolCards = [
+	{
+		href: '/tools/roast-yield/',
+		icon: '🔥',
+		label: '焙煎計量・逆算',
+		title: '焙煎歩留まり＆必要生豆 計算機',
+		desc: '焼く前後の重さから減少率・煎り度・飲み頃日を算出。杯数からの生豆逆算にも対応。',
+		accent: '#b45309',
+	},
+	{
+		href: '/tools/drip-recipe/',
+		icon: '🧮',
+		label: '抽出レシピ・タイマー',
+		title: 'ハンドドリップ抽出計算機',
+		desc: '杯数と焙煎度から豆量・湯量・湯温と2分蒸らしタイマーを自動計算。',
+		accent: '#0369a1',
+	},
+	{
+		href: '/tools/cost-calculator/',
+		icon: '💰',
+		label: '原価・コスパ比較',
+		title: '1杯単価＆年間コスパ比較',
+		desc: '生豆の歩留まり込みで、自家焙煎と市販豆・カフェの1杯原価を比較。',
+		accent: '#15803d',
+	},
+];
+
+const guideShortSummary: Record<string, string> = {
+	beans: '品種・産地・精製法・グレードの基本',
+	roasting: '焙煎度による味変化と保存・鮮度管理',
+	'home-roasting': '道具・生豆水洗い・コンロ・煎り止め手順',
+	brewing: '高木まろやか式と焙煎度別の湯温・挽き目',
+	equipment: 'ミル・ドリッパー・焙煎機の揃え方',
 };
 
 const isLocalImage = (url?: string) => Boolean(url && url.startsWith('/'));
@@ -63,696 +104,450 @@ const getCardImage = (post: { id: string; data: { heroImage?: string } }) => {
 
 const mediaCoverMeta: Record<string, { eng: string; label: string; icon: string }> = {
 	beans: { eng: 'COFFEE BEANS', label: 'コーヒー豆・生豆・粉', icon: '☕' },
-	grinder: { eng: 'GRINDER & MILL', label: 'ミル・グラインダー検証', icon: '⚙️' },
+	grinder: { eng: 'GRINDER & MILL', label: 'ミル・グラインダー', icon: '⚙️' },
 	dripper: { eng: 'DRIPPER & BREW', label: 'ドリッパー・抽出器具', icon: '🫗' },
-	kettle: { eng: 'KETTLE & POT', label: 'ケトル・ドリップポット', icon: '🫖' },
-	machine: { eng: 'ROASTER & MACHINE', label: '焙煎機・マシン検証', icon: '🔥' },
+	kettle: { eng: 'KETTLE & POT', label: 'ケトル・ポット', icon: '🫖' },
+	machine: { eng: 'ROASTER & MACHINE', label: '焙煎機・器具', icon: '🔥' },
 };
-
-const allGenres = [
-	{ id: 'all', label: 'すべて' },
-	{ id: 'beans', label: '☕ コーヒー豆・粉' },
-	{ id: 'grinder', label: '⚙ ミル・グラインダー' },
-	{ id: 'dripper', label: '🫗 ドリッパー・抽出器具' },
-	{ id: 'kettle', label: '🫖 ケトル・ポット' },
-	{ id: 'machine', label: '🔥 焙煎機・マシン' },
-];
-const availableGenres = new Set(posts.map((p) => p.data.mediaType || p.data.genre || ''));
-const genres = allGenres.filter((g) => g.id === 'all' || availableGenres.has(g.id));
-
-const mediaBadgeMap: Record<string, { label: string; icon: string }> = {
-	beans: { label: '珈琲豆', icon: '☕' },
-	grinder: { label: 'ミル', icon: '⚙' },
-	dripper: { label: '抽出器具', icon: '🫗' },
-	kettle: { label: 'ケトル', icon: '🫖' },
-	machine: { label: '焙煎・機器', icon: '🔥' },
-};
-
-interface ArticleTypeBadge {
-	type: 'ranking' | 'comparison' | 'guide' | 'review';
-	label: string;
-	icon: string;
-	className: string;
-}
-
-function getArticleTypeBadge(post: { id: string; data: { title: string } }): ArticleTypeBadge {
-	const slug = post.id.toLowerCase();
-	const title = post.data.title.toLowerCase();
-
-	if (slug.includes('ranking') || title.includes('ランキング') || title.includes('ranking') || title.includes('top5') || title.includes('top10')) {
-		return { type: 'ranking', label: 'ランキング', icon: '👑', className: 'badge-type-ranking' };
-	}
-	if (slug.includes('vs') || slug.includes('comparison') || title.includes(' vs ') || title.includes('比較') || title.includes('どっち') || title.includes('徹底比較') || title.includes('対比')) {
-		return { type: 'comparison', label: '徹底比較', icon: '⚖️', className: 'badge-type-comparison' };
-	}
-	if (slug.includes('guide') || title.includes('ガイド') || title.includes('選び方') || title.includes('入門') || title.includes('初心者')) {
-		return { type: 'guide', label: '選び方ガイド', icon: '📖', className: 'badge-type-guide' };
-	}
-	return { type: 'review', label: '解説・分析', icon: '🔍', className: 'badge-type-review' };
-}
 ---
 
 <!doctype html>
 <html lang="ja">
 	<head>
 		<BaseHead
-			title="珈琲暮らし｜自家焙煎・抽出理論・器具比較"
+			title="珈琲暮らし｜自家焙煎の記録・抽出・計算ツール"
 			description={SITE_DESCRIPTION}
 			heroImage="/images/original/green-beans-macro.webp"
 		/>
 		<style>
-			.portal-hero {
+			/* --------------------------------------------------
+			   Craft Journal & Lab Notes Theme (Option B)
+			-------------------------------------------------- */
+			main.home-main {
+				width: 1120px;
+				max-width: calc(100% - 2rem);
+				margin: 0 auto;
+				padding: 2rem 1rem 3.5rem;
+			}
+
+			/* 1. コンパクト・ヒーロー（雑誌扉風） */
+			.craft-hero {
 				display: grid;
-				grid-template-columns: 1.55fr 1fr;
-				gap: 1.75rem;
+				grid-template-columns: 1.45fr 1fr;
+				gap: 2.25rem;
 				align-items: center;
-				text-align: left;
-				padding: 1.75rem 2rem;
-				background: linear-gradient(135deg, #fffdf7 0%, #fdf6e2 100%);
-				border-radius: 1.25rem;
-				margin-bottom: 1.25rem;
-				border: 1px solid rgba(120, 53, 15, 0.14);
-				box-shadow: 0 3px 14px rgba(120, 53, 15, 0.04);
+				padding: 0.75rem 0 2.25rem;
+				margin-bottom: 2.25rem;
+				border-bottom: 1px solid rgba(120, 53, 15, 0.14);
 			}
 			.hero-eyebrow {
 				display: inline-block;
 				font-size: 0.78rem;
-				font-weight: 700;
+				font-weight: 600;
+				letter-spacing: 0.08em;
 				color: #78350f;
-				letter-spacing: 0.02em;
-				margin-bottom: 0.45rem;
+				margin-bottom: 0.55rem;
 			}
-			.portal-hero h1 {
-				font-size: 2rem;
+			.craft-hero h1 {
+				font-family: 'Noto Serif JP', serif;
+				font-size: 2.35rem;
+				font-weight: 700;
 				line-height: 1.2;
-				color: #451a03;
-				margin: 0 0 0.6rem;
-				letter-spacing: -0.02em;
+				color: #2c1810;
+				margin: 0 0 0.75rem;
+				letter-spacing: 0.03em;
 			}
-			.portal-hero p {
+			.hero-lead {
 				font-size: 0.96rem;
+				line-height: 1.85;
 				color: #5c524a;
-				max-width: 540px;
-				margin: 0 0 1.1rem;
-				line-height: 1.7;
+				margin: 0 0 1.25rem;
+				max-width: 520px;
 			}
 			.hero-actions {
 				display: flex;
 				flex-wrap: wrap;
-				gap: 0.65rem;
+				align-items: center;
+				gap: 0.65rem 0.9rem;
 			}
 			.hero-btn-primary,
 			.hero-btn-secondary {
 				display: inline-flex;
 				align-items: center;
-				font-size: 0.85rem;
+				font-size: 0.86rem;
 				font-weight: 700;
-				padding: 0.5rem 1.05rem;
+				padding: 0.55rem 1.15rem;
 				border-radius: 9999px;
 				text-decoration: none;
-				transition: background 0.15s ease, transform 0.15s ease;
+				transition: background 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
 			}
 			.hero-btn-primary {
-				background: #78350f;
-				color: #ffffff;
-				border: 1px solid #78350f;
+				background: #3e2723;
+				color: #faf9f6;
+				border: 1px solid #3e2723;
 			}
 			.hero-btn-primary:hover {
-				background: #451a03;
+				background: #5c3a21;
+				border-color: #5c3a21;
+				color: #ffffff;
 				transform: translateY(-1px);
 			}
 			.hero-btn-secondary {
 				background: #ffffff;
-				color: #78350f;
-				border: 1px solid rgba(120, 53, 15, 0.3);
+				color: #4e342e;
+				border: 1px solid rgba(120, 53, 15, 0.25);
 			}
 			.hero-btn-secondary:hover {
-				background: #fef3c7;
+				background: #fdf6e2;
+				border-color: #78350f;
+				color: #2c1810;
 				transform: translateY(-1px);
+			}
+			.hero-text-link {
+				font-size: 0.83rem;
+				font-weight: 600;
+				color: #78350f;
+				text-decoration: none;
+				padding: 0.25rem 0.1rem;
+				border-bottom: 1px solid rgba(120, 53, 15, 0.3);
+			}
+			.hero-text-link:hover {
+				color: #2c1810;
+				border-bottom-color: #2c1810;
 			}
 			.hero-photo {
 				margin: 0;
-				border-radius: 0.9rem;
+				border-radius: 12px;
 				overflow: hidden;
-				border: 1px solid rgba(120, 53, 15, 0.15);
-				background: #ffffff;
+				border: 1px solid rgba(120, 53, 15, 0.14);
+				background: #f5efe6;
 			}
 			.hero-photo img {
 				width: 100%;
 				aspect-ratio: 16 / 10;
 				object-fit: cover;
 				display: block;
+				border-radius: 0;
+				box-shadow: none;
 			}
 
-			/* 基礎知識ガイド＆便利ツール帯（1行に収まるすっきり版） */
-			.guide-banner-strip {
+			/* 共通セクション見出し */
+			.section-head {
 				display: flex;
-				flex-wrap: wrap;
-				align-items: center;
-				justify-content: space-between;
-				gap: 0.75rem;
-				background: #ffffff;
-				border: 1px solid rgba(120, 53, 15, 0.12);
-				border-radius: 12px;
-				padding: 0.7rem 1.1rem;
-				margin-bottom: 2rem;
-			}
-			.guide-banner-label {
-				font-size: 0.84rem;
-				font-weight: 700;
-				color: #451a03;
-				white-space: nowrap;
-			}
-			.guide-banner-all {
-				font-size: 0.8rem;
-				font-weight: 700;
-				color: #78350f;
-				text-decoration: none;
-				white-space: nowrap;
-			}
-			.guide-banner-all:hover {
-				text-decoration: underline;
-				color: #451a03;
-			}
-			.guide-banner-chips {
-				display: flex;
-				flex-wrap: wrap;
-				align-items: center;
-				gap: 0.45rem;
-				flex: 1;
-			}
-			.guide-chip {
-				display: inline-flex;
-				align-items: center;
-				background: #faf6ee;
-				border: 1px solid #eadcc5;
-				color: #5c4028;
-				font-size: 0.8rem;
-				font-weight: 600;
-				padding: 0.3rem 0.78rem;
-				border-radius: 9999px;
-				text-decoration: none;
-				white-space: nowrap;
-				transition: background 0.15s ease, border-color 0.15s ease;
-			}
-			.guide-chip:hover {
-				background: #fef3c7;
-				border-color: #d97706;
-				color: #451a03;
-			}
-			.guide-chip-tool {
-				background: #f0f9ff;
-				border-color: #bae6fd;
-				color: #0369a1;
-			}
-			.guide-chip-tool:hover {
-				background: #e0f2fe;
-				border-color: #0284c7;
-				color: #0c4a6e;
-			}
-
-			/* 検索 & フィルターバー */
-			.filter-section {
-				margin-bottom: 2.5rem;
-			}
-			.search-box-wrapper {
-				max-width: 540px;
-				margin: 0 auto 1.5rem;
-				position: relative;
-			}
-			.search-input {
-				width: 100%;
-				box-sizing: border-box;
-				padding: 0.85rem 1.2rem 0.85rem 2.8rem;
-				border: 1.5px solid rgba(140, 120, 105, 0.25);
-				border-radius: 9999px;
-				font-size: 0.95rem;
-				background: #ffffff;
-				color: #443c35;
-				outline: none;
-				box-shadow: 0 2px 8px rgba(120, 53, 15, 0.04);
-				transition: all 0.2s ease;
-			}
-			.search-input:focus {
-				border-color: #78350f;
-				box-shadow: 0 0 0 3px rgba(120, 53, 15, 0.12);
-			}
-			.search-icon {
-				position: absolute;
-				left: 1rem;
-				top: 50%;
-				transform: translateY(-50%);
-				color: #8c7869;
-				font-size: 1.1rem;
-				pointer-events: none;
-			}
-
-			/* ジャンルタブ */
-			.genre-tabs {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 0.5rem;
-				justify-content: center;
-				margin-bottom: 1rem;
-			}
-			.genre-btn {
-				background: #ffffff;
-				border: 1px solid rgba(140, 120, 105, 0.2);
-				color: #5c524a;
-				padding: 0.45rem 1rem;
-				border-radius: 9999px;
-				font-size: 0.88rem;
-				font-weight: 500;
-				cursor: pointer;
-				transition: all 0.2s ease;
-			}
-			.genre-btn:hover {
-				background: #fdf6e2;
-				border-color: #78350f;
-				color: #78350f;
-			}
-			.genre-btn.active {
-				background: #78350f;
-				border-color: #78350f;
-				color: #ffffff;
-				font-weight: 600;
-				box-shadow: 0 2px 6px rgba(120, 53, 15, 0.2);
-			}
-			.count-display {
-				text-align: center;
-				font-size: 0.85rem;
-				color: #8c7869;
-				margin-top: 0.5rem;
-			}
-
-			/* 編集部厳選の決定版ガイド（Featured Posts） */
-			.featured-section {
-				margin-bottom: 2.5rem;
-			}
-			.featured-header {
-				margin-bottom: 1rem;
-				text-align: left;
-			}
-			.featured-header-top {
-				display: flex;
-				justify-content: space-between;
 				align-items: baseline;
+				justify-content: space-between;
 				gap: 0.75rem;
-			}
-			.featured-heading {
-				font-size: 1.25rem;
-				color: #451a03;
-				margin: 0;
-				font-weight: 800;
-				letter-spacing: -0.01em;
+				margin-bottom: 1.1rem;
 				padding-bottom: 0.45rem;
-				border-bottom: 2px solid rgba(120, 53, 15, 0.14);
-				flex: 1;
+				border-bottom: 1px solid rgba(120, 53, 15, 0.16);
 			}
-			.swipe-hint {
-				display: none;
+			.section-title {
+				font-family: 'Noto Serif JP', serif;
+				font-size: 1.2rem;
+				font-weight: 700;
+				color: #2c1810;
+				margin: 0;
+				padding: 0;
+				border: none;
+				letter-spacing: 0.01em;
 			}
-			.featured-subheading {
-				display: none;
+			.section-more {
+				font-size: 0.82rem;
+				font-weight: 600;
+				color: #78350f;
+				text-decoration: none;
+				white-space: nowrap;
 			}
-			.featured-grid {
+			.section-more:hover {
+				color: #2c1810;
+				text-decoration: underline;
+			}
+
+			/* 2. 実用計算ツール ショーケース帯 */
+			.tools-showcase {
+				margin-bottom: 2.75rem;
+				scroll-margin-top: 4.5rem;
+			}
+			.tools-grid {
 				display: grid;
 				grid-template-columns: repeat(3, minmax(0, 1fr));
-				gap: 1.25rem;
+				gap: 1rem;
 			}
-			.featured-card-item {
-				background: #ffffff;
-				border-radius: 0.9rem;
-				overflow: hidden;
-				border: 1px solid rgba(120, 53, 15, 0.16);
-				box-shadow: 0 2px 10px rgba(120, 53, 15, 0.04);
-				text-decoration: none;
-				color: inherit;
+			.tool-card {
 				display: flex;
 				flex-direction: column;
-				position: relative;
-				transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+				gap: 0.45rem;
+				padding: 1.1rem 1.2rem;
+				background: #ffffff;
+				border: 1px solid rgba(120, 53, 15, 0.14);
+				border-top: 3px solid var(--tool-accent, #78350f);
+				border-radius: 10px;
+				text-decoration: none;
+				color: inherit;
+				transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 			}
-			.featured-card-item:hover {
-				transform: translateY(-3px);
-				box-shadow: 0 10px 24px rgba(120, 53, 15, 0.1);
-				border-color: rgba(120, 53, 15, 0.35);
+			.tool-card:hover {
+				transform: translateY(-2px);
+				box-shadow: 0 8px 20px rgba(44, 24, 16, 0.07);
+				border-color: rgba(120, 53, 15, 0.28);
 			}
-			.featured-ribbon {
-				position: absolute;
-				top: 0.65rem;
-				left: 0.65rem;
-				z-index: 2;
-				background: #451a03;
-				color: #ffffff;
-				font-size: 0.72rem;
-				font-weight: 700;
-				padding: 0.2rem 0.65rem;
-				border-radius: 9999px;
-				letter-spacing: 0.04em;
-			}
-			.featured-ribbon.is-guide {
-				background: #0369a1;
-			}
-			.card-meta-line {
+			.tool-card-top {
 				display: flex;
 				align-items: center;
 				gap: 0.45rem;
 				font-size: 0.74rem;
 				font-weight: 700;
-				color: #78350f;
-				margin-bottom: 0.45rem;
+				color: var(--tool-accent, #78350f);
+				letter-spacing: 0.03em;
 			}
-			.card-kind-pill {
+			.tool-card-icon {
+				font-size: 1rem;
+				line-height: 1;
+			}
+			.tool-card-title {
+				font-family: 'Noto Serif JP', serif;
+				font-size: 0.98rem;
+				font-weight: 700;
+				color: #2c1810;
+				line-height: 1.4;
+			}
+			.tool-card-desc {
+				margin: 0;
+				font-size: 0.82rem;
+				line-height: 1.65;
+				color: #6b5f55;
+				flex-grow: 1;
+			}
+			.tool-card-cta {
+				font-size: 0.78rem;
+				font-weight: 700;
+				color: var(--tool-accent, #78350f);
+				margin-top: 0.2rem;
+			}
+
+			/* 3. 1軸フィルタバー（タブ＋ミニ検索） */
+			.library-section {
+				margin-bottom: 3rem;
+			}
+			.library-toolbar {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 0.85rem 1rem;
+				flex-wrap: wrap;
+				padding: 0.75rem 0;
+				margin-bottom: 1.5rem;
+				border-top: 1px solid rgba(120, 53, 15, 0.14);
+				border-bottom: 1px solid rgba(120, 53, 15, 0.14);
+			}
+			.group-tabs {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 0.4rem;
+			}
+			.group-tab-btn {
+				appearance: none;
+				display: inline-flex;
+				align-items: center;
+				gap: 0.35rem;
+				padding: 0.38rem 0.85rem;
+				border-radius: 9999px;
+				border: 1px solid rgba(120, 53, 15, 0.18);
+				background: #ffffff;
+				color: #5c524a;
+				font-size: 0.82rem;
+				font-weight: 600;
+				cursor: pointer;
+				transition: all 0.15s ease;
+				white-space: nowrap;
+			}
+			.group-tab-btn:hover {
+				background: #fdf6e2;
+				border-color: #78350f;
+				color: #2c1810;
+			}
+			.group-tab-btn.is-active {
+				background: #3e2723;
+				border-color: #3e2723;
+				color: #faf9f6;
+			}
+			.tab-count {
+				font-size: 0.72rem;
+				opacity: 0.78;
+			}
+			.mini-search-wrap {
+				position: relative;
+				width: 230px;
+				max-width: 100%;
+			}
+			.mini-search-icon {
+				position: absolute;
+				left: 0.7rem;
+				top: 50%;
+				transform: translateY(-50%);
+				font-size: 0.8rem;
+				color: #8c7869;
+				pointer-events: none;
+			}
+			.mini-search-input {
+				width: 100%;
+				box-sizing: border-box;
+				height: 36px;
+				padding: 0 0.8rem 0 2rem;
+				border: 1px solid rgba(120, 53, 15, 0.2);
+				border-radius: 9999px;
+				background: #ffffff;
+				color: #2c2520;
+				font-size: 0.82rem;
+				outline: none;
+				box-shadow: none;
+				transition: border-color 0.15s ease, box-shadow 0.15s ease;
+			}
+			.mini-search-input:focus {
+				border-color: #78350f;
+				box-shadow: 0 0 0 2px rgba(120, 53, 15, 0.12);
+			}
+			.filter-status {
+				margin: -0.75rem 0 1.25rem;
+				font-size: 0.8rem;
+				color: #786a5e;
+				display: flex;
+				align-items: center;
+				gap: 0.65rem;
+			}
+			.filter-status[hidden] {
+				display: none;
+			}
+			.filter-clear-link {
+				appearance: none;
+				background: none;
+				border: none;
+				padding: 0;
+				color: #78350f;
+				font-size: 0.8rem;
+				font-weight: 700;
+				text-decoration: underline;
+				cursor: pointer;
+			}
+
+			/* 4. 記事グリッド（クラフト誌の静かなカード設計） */
+			.featured-block {
+				margin-bottom: 2.5rem;
+			}
+			.cards-grid {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 1.35rem;
+			}
+			.article-card {
+				display: flex;
+				flex-direction: column;
+				background: #ffffff;
+				border: 1px solid rgba(120, 53, 15, 0.13);
+				border-radius: 10px;
+				overflow: hidden;
+				text-decoration: none;
+				color: inherit;
+				transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+			}
+			.article-card:hover {
+				transform: translateY(-2px);
+				box-shadow: 0 10px 24px rgba(44, 24, 16, 0.07);
+				border-color: rgba(120, 53, 15, 0.28);
+			}
+			.article-card.is-featured {
+				border-color: rgba(120, 53, 15, 0.22);
+			}
+			.card-thumb-wrap {
+				position: relative;
+				overflow: hidden;
+				background: #f5efe6;
+				aspect-ratio: 16 / 10;
+				border-bottom: 1px solid rgba(120, 53, 15, 0.08);
+			}
+			.card-thumb {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				display: block;
+				border-radius: 0;
+				box-shadow: none;
+				transition: transform 0.35s ease;
+			}
+			.card-thumb.is-contain {
+				object-fit: contain;
+			}
+			.article-card:hover .card-thumb {
+				transform: scale(1.03);
+			}
+			.card-body {
+				padding: 0.95rem 1.05rem 1rem;
+				display: flex;
+				flex-direction: column;
+				flex-grow: 1;
+			}
+			.card-meta {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 0.5rem;
+				margin-bottom: 0.5rem;
+			}
+			.kind-tag {
 				display: inline-block;
+				font-size: 0.7rem;
+				font-weight: 700;
+				padding: 0.1rem 0.5rem;
+				border-radius: 4px;
 				background: #f5efe6;
 				color: #5c4028;
-				padding: 0.12rem 0.5rem;
-				border-radius: 4px;
+				letter-spacing: 0.04em;
 			}
-			.card-kind-pill.is-guide {
+			.kind-tag.is-guide {
 				background: #e0f2fe;
 				color: #0369a1;
 			}
-			.card-media-text {
-				color: #8c7869;
-				font-weight: 600;
-			}
-			.featured-card-img-wrap {
-				position: relative;
-				overflow: hidden;
-				background: #f5efe6;
-				aspect-ratio: 16 / 9;
-			}
-			.card-img-contain {
-				object-fit: contain;
-			}
-			.featured-card-img {
-				width: 100%;
-				height: 100%;
-				object-fit: cover;
-				transition: transform 0.35s ease;
-			}
-			.featured-card-item:hover .featured-card-img {
-				transform: scale(1.05);
-			}
-			.featured-card-body {
-				padding: 1rem 1.1rem;
-				display: flex;
-				flex-direction: column;
-				flex-grow: 1;
-			}
-			.featured-card-title {
-				font-size: 1.05rem;
-				color: #2c2520;
-				line-height: 1.5;
-				margin: 0 0 0.65rem;
-				font-weight: 700;
-				display: -webkit-box;
-				-webkit-line-clamp: 2;
-				-webkit-box-orient: vertical;
-				overflow: hidden;
-			}
-			.featured-card-desc {
-				font-size: 0.86rem;
-				color: #716860;
-				line-height: 1.65;
-				margin-bottom: 1rem;
-				display: -webkit-box;
-				-webkit-line-clamp: 2;
-				-webkit-box-orient: vertical;
-				overflow: hidden;
-				flex-grow: 1;
-			}
-			.section-heading-row {
-				display: flex;
-				align-items: baseline;
-				justify-content: space-between;
-				gap: 0.75rem;
-				margin-bottom: 1.25rem;
-				padding-bottom: 0.5rem;
-				border-bottom: 2px solid rgba(120, 53, 15, 0.15);
-			}
-			.section-heading {
-				font-size: 1.25rem;
-				color: #451a03;
-				margin: 0;
-				font-weight: 800;
-			}
-			.section-more-link {
-				font-size: 0.82rem;
-				font-weight: 700;
-				color: #78350f;
-				text-decoration: none;
-				white-space: nowrap;
-			}
-			.section-more-link:hover {
-				text-decoration: underline;
-				color: #451a03;
-			}
-			/* テーマ別コンパクト一覧（画像なし3カラム） */
-			.theme-index-section {
-				margin-top: 2.75rem;
-				padding: 1.35rem 1.5rem;
-				background: #ffffff;
-				border: 1px solid rgba(120, 53, 15, 0.12);
-				border-radius: 14px;
-			}
-			.theme-index-grid {
-				display: grid;
-				grid-template-columns: repeat(3, minmax(0, 1fr));
-				gap: 1.5rem;
-			}
-			.theme-index-col-head {
-				display: flex;
-				align-items: baseline;
-				justify-content: space-between;
-				gap: 0.5rem;
-				margin-bottom: 0.65rem;
-				padding-bottom: 0.35rem;
-				border-bottom: 1px solid rgba(120, 53, 15, 0.14);
-				text-decoration: none;
-				color: #451a03;
-				font-size: 0.94rem;
-				font-weight: 800;
-			}
-			.theme-index-col-head:hover {
-				color: #b45309;
-			}
-			.theme-index-count {
-				font-size: 0.76rem;
-				font-weight: 700;
-				color: #8c7869;
-				white-space: nowrap;
-			}
-			.theme-index-list {
-				list-style: none;
-				padding: 0;
-				margin: 0;
-			}
-			.theme-index-list li {
-				position: relative;
-				padding-left: 0.95em;
-				margin-bottom: 0.55rem;
-				line-height: 1.5;
-			}
-			.theme-index-list li::before {
-				content: '・';
-				position: absolute;
-				left: 0;
-				top: 0;
-				color: #b45309;
-				font-weight: 700;
-			}
-			.theme-index-list a {
-				font-size: 0.85rem;
-				color: #5c524a;
-				text-decoration: none;
-			}
-			.theme-index-list a:hover {
-				color: #78350f;
-				text-decoration: underline;
-			}
-			.theme-index-more {
-				display: inline-block;
-				margin-top: 0.35rem;
-				font-size: 0.78rem;
-				font-weight: 700;
-				color: #78350f;
-				text-decoration: none;
-			}
-			.theme-index-more:hover {
-				text-decoration: underline;
-			}
 			.card-date {
-				font-size: 0.82rem;
+				font-size: 0.76rem;
 				color: #8c7869;
-			}
-
-			/* 記事カードグリッド */
-			.articles-grid {
-				display: grid;
-				grid-template-columns: repeat(3, minmax(0, 1fr));
-				gap: 1.25rem;
-			}
-			.post-card {
-				background: #ffffff;
-				border-radius: 1rem;
-				overflow: hidden;
-				border: 1px solid rgba(140, 120, 105, 0.15);
-				box-shadow: 0 2px 10px rgba(120, 53, 15, 0.04);
-				text-decoration: none;
-				color: inherit;
-				display: flex;
-				flex-direction: column;
-				transition: all 0.22s ease;
-			}
-			.post-card:hover {
-				transform: translateY(-4px);
-				box-shadow: 0 8px 24px rgba(120, 53, 15, 0.1);
-				border-color: rgba(120, 53, 15, 0.3);
-			}
-			.card-img-wrap {
-				position: relative;
-				overflow: hidden;
-				background: #f5efe6;
-				aspect-ratio: 16 / 9;
-			}
-			.card-img {
-				width: 100%;
-				height: 100%;
-				object-fit: cover;
-				transition: transform 0.35s ease;
-			}
-			.post-card:hover .card-img {
-				transform: scale(1.05);
-			}
-			.card-body {
-				padding: 1rem 1.1rem;
-				display: flex;
-				flex-direction: column;
-				flex-grow: 1;
 			}
 			.card-title {
-				font-size: 1.05rem;
-				color: #2c2520;
-				line-height: 1.5;
-				margin: 0 0 0.65rem;
+				font-family: 'Noto Serif JP', serif;
+				font-size: 0.98rem;
 				font-weight: 700;
+				line-height: 1.5;
+				color: #2c2520;
+				margin: 0 0 0.55rem;
 				display: -webkit-box;
 				-webkit-line-clamp: 2;
 				-webkit-box-orient: vertical;
 				overflow: hidden;
 			}
 			.card-desc {
-				font-size: 0.86rem;
-				color: #716860;
+				margin: 0 0 0.85rem;
+				font-size: 0.82rem;
 				line-height: 1.65;
-				margin-bottom: 1rem;
+				color: #6b5f55;
 				display: -webkit-box;
 				-webkit-line-clamp: 2;
 				-webkit-box-orient: vertical;
 				overflow: hidden;
 				flex-grow: 1;
 			}
-			.card-footer {
+			.card-foot {
 				display: flex;
-				justify-content: space-between;
-				align-items: center;
-				padding-top: 0.75rem;
-				border-top: 1px solid rgba(140, 120, 105, 0.1);
+				justify-content: flex-end;
+				padding-top: 0.55rem;
+				border-top: 1px solid rgba(120, 53, 15, 0.09);
 			}
-			.read-more-text {
-				font-size: 0.82rem;
-				font-weight: 600;
+			.card-read {
+				font-size: 0.78rem;
+				font-weight: 700;
 				color: #78350f;
 			}
 
-			/* トップ紹介ボックス（一次体験・編集方針） */
-			.editorial-intro-card {
-				display: grid;
-				grid-template-columns: 1.35fr 1fr;
-				gap: 1.5rem;
-				align-items: center;
-				background: #ffffff;
-				border: 1px solid rgba(120, 53, 15, 0.14);
-				border-radius: 1.25rem;
-				padding: 1.5rem 1.75rem;
-				margin-bottom: 2.25rem;
-				box-shadow: 0 4px 16px rgba(120, 53, 15, 0.04);
-			}
-			.editorial-intro-badge {
-				display: inline-flex;
-				align-items: center;
-				gap: 0.35rem;
-				background: #fef3c7;
-				color: #78350f;
-				border: 1px solid #fde68a;
-				font-size: 0.76rem;
-				font-weight: 700;
-				padding: 0.22rem 0.7rem;
-				border-radius: 9999px;
-				margin-bottom: 0.65rem;
-			}
-			.editorial-intro-title {
-				font-size: 1.18rem;
-				color: #451a03;
-				margin: 0 0 0.6rem;
-				font-weight: 800;
-				line-height: 1.45;
-			}
-			.editorial-intro-text {
-				font-size: 0.9rem;
-				color: #5c524a;
-				line-height: 1.75;
-				margin: 0 0 0.95rem;
-			}
-			.editorial-intro-links {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 0.65rem;
-			}
-			.editorial-intro-link {
-				font-size: 0.83rem;
-				font-weight: 700;
-				color: #78350f;
-				text-decoration: none;
-				background: #fdf6e2;
-				border: 1px solid #fde68a;
-				padding: 0.38rem 0.85rem;
-				border-radius: 8px;
-				transition: background 0.15s ease;
-			}
-			.editorial-intro-link:hover {
-				background: #fef3c7;
-			}
-			.editorial-intro-photos {
-				display: grid;
-				grid-template-columns: 1fr 1fr;
-				gap: 0.75rem;
-			}
-			.editorial-intro-photo {
-				margin: 0;
-				border-radius: 0.85rem;
-				overflow: hidden;
-				border: 1px solid #e7ded3;
-				background: #fdfbf7;
-			}
-			.editorial-intro-photo img {
-				width: 100%;
-				aspect-ratio: 4 / 3;
-				object-fit: cover;
-				display: block;
-			}
-			.editorial-intro-photo figcaption {
-				font-size: 0.72rem;
-				color: #6b5f55;
-				padding: 0.35rem 0.55rem;
-				text-align: center;
-				font-weight: 600;
-			}
-
-			/* 外部サムネ非依存のクリーンな記事カバー表現 */
+			/* 画像フォールバックカバー */
 			.editorial-card-cover {
 				width: 100%;
 				height: 100%;
@@ -760,274 +555,323 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 				flex-direction: column;
 				align-items: center;
 				justify-content: center;
+				gap: 0.35rem;
+				background: #f5efe6;
+				color: #451a03;
+				text-align: center;
 				padding: 1rem;
 				box-sizing: border-box;
-				text-align: center;
-				gap: 0.4rem;
-				background: linear-gradient(135deg, #fdf6e2 0%, #f5ebe0 100%);
-				color: #451a03;
 			}
-			.editorial-card-cover.cover-grinder {
-				background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
-				color: #1e293b;
+			.cover-icon { font-size: 1.75rem; line-height: 1; }
+			.cover-eng { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; opacity: 0.7; }
+			.cover-label { font-size: 0.82rem; font-weight: 700; }
+
+			/* 5. おうちコーヒー基礎知識（5枚棚） */
+			.guides-shelf {
+				padding-top: 0.5rem;
 			}
-			.editorial-card-cover.cover-dripper {
-				background: linear-gradient(135deg, #ecfeff 0%, #e0f2fe 100%);
-				color: #0c4a6e;
+			.guides-grid {
+				display: grid;
+				grid-template-columns: repeat(5, minmax(0, 1fr));
+				gap: 0.85rem;
 			}
-			.editorial-card-cover.cover-kettle {
-				background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
-				color: #4c1d95;
+			.guide-shelf-card {
+				display: flex;
+				flex-direction: column;
+				gap: 0.35rem;
+				padding: 1rem 0.95rem;
+				background: #f7f3eb;
+				border: 1px solid rgba(120, 53, 15, 0.14);
+				border-radius: 10px;
+				text-decoration: none;
+				color: inherit;
+				transition: background 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
 			}
-			.editorial-card-cover.cover-machine {
-				background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
-				color: #7c2d12;
+			.guide-shelf-card:hover {
+				background: #fffdf8;
+				border-color: rgba(120, 53, 15, 0.35);
+				transform: translateY(-2px);
 			}
-			.cover-icon {
-				font-size: 2rem;
+			.guide-shelf-icon {
+				font-size: 1.2rem;
 				line-height: 1;
+				margin-bottom: 0.15rem;
 			}
-			.cover-eng {
-				font-size: 0.72rem;
-				font-weight: 800;
-				letter-spacing: 0.1em;
-				opacity: 0.75;
-			}
-			.cover-label {
-				font-size: 0.86rem;
+			.guide-shelf-title {
+				font-family: 'Noto Serif JP', serif;
+				font-size: 0.92rem;
 				font-weight: 700;
+				color: #2c1810;
+				line-height: 1.35;
+			}
+			.guide-shelf-desc {
+				margin: 0;
+				font-size: 0.76rem;
+				line-height: 1.55;
+				color: #6b5f55;
 			}
 
-			/* 検索空状態 */
+			/* 空状態 */
 			.no-results {
 				display: none;
 				text-align: center;
-				padding: 4rem 1rem;
+				padding: 3rem 1rem;
 				background: #ffffff;
-				border-radius: 1rem;
-				border: 1px dashed rgba(140, 120, 105, 0.3);
-				margin: 2rem 0;
+				border-radius: 10px;
+				border: 1px dashed rgba(120, 53, 15, 0.25);
+				margin: 1rem 0 2rem;
 			}
 			.no-results p {
-				color: #716860;
-				font-size: 1rem;
-				margin-bottom: 1rem;
+				color: #6b5f55;
+				font-size: 0.92rem;
+				margin: 0 0 1rem;
 			}
 			.reset-btn {
-				background: #78350f;
-				color: #ffffff;
+				background: #3e2723;
+				color: #faf9f6;
 				border: none;
-				padding: 0.5rem 1.25rem;
+				padding: 0.5rem 1.2rem;
 				border-radius: 9999px;
-				font-size: 0.88rem;
-				cursor: pointer;
+				font-size: 0.84rem;
 				font-weight: 600;
+				cursor: pointer;
 			}
 
+			/* レスポンシブ */
+			@media (max-width: 960px) {
+				.guides-grid {
+					grid-template-columns: repeat(3, minmax(0, 1fr));
+				}
+			}
 			@media (max-width: 900px) {
-				.portal-hero {
+				.craft-hero {
 					grid-template-columns: 1fr;
-					padding: 1.4rem 1.25rem;
-					gap: 1.1rem;
+					gap: 1.35rem;
+					padding-bottom: 1.75rem;
 				}
 				.hero-photo {
-					max-width: 420px;
+					max-width: 480px;
 				}
-				.featured-grid,
-				.articles-grid,
-				.theme-index-grid {
+				.tools-grid {
+					grid-template-columns: 1fr;
+					gap: 0.75rem;
+				}
+				.tool-card {
+					padding: 0.9rem 1.05rem;
+				}
+				.cards-grid {
 					grid-template-columns: repeat(2, minmax(0, 1fr));
+					gap: 1.1rem;
 				}
 			}
-
 			@media (max-width: 640px) {
-				.portal-hero h1 {
-					font-size: 1.65rem;
+				main.home-main {
+					padding: 1.25rem 0.9rem 2.5rem;
 				}
-				.guide-banner-strip {
-					padding: 0.75rem 0.9rem;
+				.craft-hero h1 {
+					font-size: 1.85rem;
 				}
-				.theme-index-section {
-					padding: 1.1rem;
+				.hero-lead {
+					font-size: 0.9rem;
 				}
-				.featured-grid,
-				.articles-grid,
-				.theme-index-grid {
+				.library-toolbar {
+					gap: 0.65rem;
+				}
+				.mini-search-wrap {
+					width: 100%;
+				}
+				.cards-grid {
 					grid-template-columns: 1fr;
-					gap: 1.1rem;
+					gap: 1rem;
+				}
+				.guides-grid {
+					grid-template-columns: repeat(2, minmax(0, 1fr));
+					gap: 0.65rem;
+				}
+			}
+			@media (max-width: 420px) {
+				.guides-grid {
+					grid-template-columns: 1fr;
 				}
 			}
 		</style>
 	</head>
 	<body>
 		<Header />
-		<main>
-			<!-- 統合ヒーローセクション（ファーストビューで記事まで見える高さ） -->
-			<section class="portal-hero" aria-label="珈琲暮らしについて">
+		<main class="home-main">
+			<!-- 1. コンパクト・ヒーロー（雑誌扉風） -->
+			<section class="craft-hero" aria-label="珈琲暮らしについて">
 				<div>
-					<span class="hero-eyebrow">自家焙煎15年の記録 ＋ 公式スペック比較</span>
+					<span class="hero-eyebrow">自家焙煎15年の実験ノートと暮らしの珈琲道具</span>
 					<h1>珈琲暮らし</h1>
-					<p>
-						手網から回転ドラムまで続けてきた自宅焙煎の記録と、豆選び・抽出・器具比較をまとめた個人ブログです。
+					<p class="hero-lead">
+						手網から回転ドラムまで続けてきた自宅焙煎の記録と、毎日の計量・抽出に使える無料ツールをまとめた個人サイトです。
 					</p>
 					<div class="hero-actions">
 						<a href="/blog/home-roasting-log-insights/" class="hero-btn-primary">自家焙煎15年の記録を読む</a>
-						<a href="/guide/home-roasting/" class="hero-btn-secondary">手網焙煎の始め方</a>
+						<a href="#tools-showcase" class="hero-btn-secondary">計算ツールを使う</a>
+						<a href="/about/" class="hero-text-link">管理人について →</a>
 					</div>
 				</div>
 				<figure class="hero-photo">
-					<img src="/images/original/roasted-beans-glass-jars.webp" alt="自宅の棚に並んだ常温・密封ガラスビン入りの自家焙煎コーヒー豆" loading="eager" />
+					<img
+						src="/images/original/roasted-beans-glass-jars.webp"
+						alt="自宅の棚に並んだ常温・密封ガラスビン入りの自家焙煎コーヒー豆"
+						loading="eager"
+					/>
 				</figure>
 			</section>
 
-			<!-- おうちコーヒー基礎知識＆便利ツール導線（すっきり1行帯） -->
-			<section class="guide-banner-strip" aria-label="おうちコーヒー基礎知識とツール">
-				<span class="guide-banner-label">基礎知識</span>
-				<div class="guide-banner-chips">
-					{GUIDE_PAGES.map((g) => (
-						<a href={g.href} class="guide-chip">
-							{chipLabelMap[g.id] || g.shortTitle}
+			<!-- 2. 実用計算ツール ショーケース帯 -->
+			<section class="tools-showcase" id="tools-showcase" aria-label="実用計算ツール">
+				<div class="section-head">
+					<h2 class="section-title">実用計算ツール</h2>
+					<a href="/tools/" class="section-more">ツール一覧・計算基準 →</a>
+				</div>
+				<div class="tools-grid">
+					{toolCards.map((tool) => (
+						<a
+							href={tool.href}
+							class="tool-card"
+							style={`--tool-accent:${tool.accent};`}
+						>
+							<div class="tool-card-top">
+								<span class="tool-card-icon" aria-hidden="true">{tool.icon}</span>
+								<span>{tool.label}</span>
+							</div>
+							<div class="tool-card-title">{tool.title}</div>
+							<p class="tool-card-desc">{tool.desc}</p>
+							<span class="tool-card-cta">開く →</span>
 						</a>
 					))}
-					<a href="/tools/drip-recipe/" class="guide-chip guide-chip-tool">抽出計算機</a>
-					<a href="/tools/cost-calculator/" class="guide-chip guide-chip-tool">単価計算機</a>
 				</div>
-				<a href="/guide/" class="guide-banner-all">一覧 →</a>
 			</section>
 
-			<!-- 検索 & ジャンルフィルター（記事が12件以上に増えたら自動表示） -->
-			{showFilterUI && (
-				<section class="filter-section">
-					<div class="search-box-wrapper">
-						<span class="search-icon">🔍</span>
+			<!-- 3. 記事ライブラリ（1軸ピルタブ＋ミニ検索＋記事カード） -->
+			<section class="library-section" id="librarySection" aria-label="記事一覧">
+				<div class="library-toolbar">
+					<div class="group-tabs" id="groupTabs" role="tablist" aria-label="記事の分類">
+						{filterTabs.map((tab) => (
+							<button
+								type="button"
+								class={`group-tab-btn ${tab.id === 'all' ? 'is-active' : ''}`}
+								data-group-tab={tab.id}
+								role="tab"
+								aria-selected={tab.id === 'all' ? 'true' : 'false'}
+							>
+								<span>{tab.label}</span>
+								<span class="tab-count">({tab.count})</span>
+							</button>
+						))}
+					</div>
+					<div class="mini-search-wrap">
+						<span class="mini-search-icon" aria-hidden="true">🔍</span>
 						<input
 							type="search"
 							id="searchInput"
-							class="search-input"
-							placeholder="記事タイトルやキーワードで検索..."
+							class="mini-search-input"
+							placeholder="キーワードで絞り込み..."
 							autocomplete="off"
+							aria-label="記事をキーワードで絞り込み"
 						/>
 					</div>
-
-					<div class="genre-tabs" id="genreTabs">
-						{
-							genres.map((g) => (
-								<button
-									type="button"
-									class={`genre-btn ${g.id === 'all' ? 'active' : ''}`}
-									data-genre={g.id}
-								>
-									{g.label}
-								</button>
-							))
-						}
-					</div>
-					<div class="count-display" id="countDisplay">
-						全 {posts.length} 件の記事を掲載中
-					</div>
-				</section>
-			)}
-
-			<!-- まず読んでほしい記事（3列整列） -->
-			{
-				featuredPosts.length > 0 && (
-					<section class="featured-section" id="featuredSection">
-						<div class="featured-header">
-							<div class="featured-header-top">
-								<h2 class="featured-heading">まず読んでほしい記事</h2>
-							</div>
-						</div>
-						<div class="featured-grid">
-							{
-								featuredPosts.map((post) => {
-									const media = post.data.mediaType ? mediaBadgeMap[post.data.mediaType] : null;
-									const ribbonLabel = getRibbonLabel(post);
-									const isGuide = ribbonLabel === 'ガイド';
-									const cover = mediaCoverMeta[post.data.mediaType || 'beans'] || mediaCoverMeta.beans;
-									const cardImg = getCardImage(post);
-									return (
-										<a
-											href={`/blog/${post.id}/`}
-											class="featured-card-item"
-											data-title={post.data.title}
-											data-description={post.data.description}
-											data-genre={post.data.mediaType || post.data.genre || ''}
-										>
-											<div class={`featured-ribbon ${isGuide ? 'is-guide' : ''}`}>
-												{ribbonLabel}
-											</div>
-											<div class="featured-card-img-wrap" style={cardImg?.bg ? `background:${cardImg.bg}` : undefined}>
-												{cardImg ? (
-													<img
-														src={cardImg.src}
-														alt={post.data.title}
-														class={`featured-card-img ${cardImg.contain ? 'card-img-contain' : ''}`}
-														loading="eager"
-														decoding="async"
-													/>
-												) : (
-													<div class={`editorial-card-cover cover-${post.data.mediaType || 'beans'}`} aria-hidden="true">
-														<span class="cover-icon">{cover.icon}</span>
-														<span class="cover-eng">{cover.eng}</span>
-														<span class="cover-label">{cover.label}</span>
-													</div>
-												)}
-											</div>
-											<div class="featured-card-body">
-												<div class="card-meta-line">
-													{media && <span class="card-media-text">{media.label}</span>}
-												</div>
-												<h3 class="featured-card-title">{post.data.title}</h3>
-												<p class="featured-card-desc">{post.data.description}</p>
-												<div class="card-footer">
-													<span class="card-date">
-														<FormattedDate date={post.data.pubDate} />
-													</span>
-													<span class="read-more-text">読む →</span>
-												</div>
-											</div>
-										</a>
-									);
-								})
-							}
-						</div>
-					</section>
-				)
-			}
-
-			<!-- そのほかの記事（3×2の端数なしグリッド） -->
-			<section id="gridSection">
-				<div class="section-heading-row" id="gridHeading">
-					<h2 class="section-heading">そのほかの記事</h2>
-					<a href="/archive/" class="section-more-link">テーマ別に見る →</a>
 				</div>
-				<div class="articles-grid" id="articlesGrid">
-					{
-						gridPosts.map((post) => {
-							const media = post.data.mediaType ? mediaBadgeMap[post.data.mediaType] : null;
-							const kindLabel = getRibbonLabel(post);
+
+				<div class="filter-status" id="filterStatus" hidden>
+					<span id="filterStatusText"></span>
+					<button type="button" class="filter-clear-link" id="filterClearLink">条件をリセット</button>
+				</div>
+
+				<!-- まず読んでほしい記事（3列整列） -->
+				{featuredPosts.length > 0 && (
+					<div class="featured-block" id="featuredSection">
+						<div class="section-head">
+							<h2 class="section-title">まず読んでほしい記事</h2>
+						</div>
+						<div class="cards-grid" id="featuredGrid">
+							{featuredPosts.map((post) => {
+								const kindLabel = getArticleKindLabel(post);
+								const isGuide = kindLabel === 'ガイド';
+								const groupId = getArticleGroupId(post);
+								const cover = mediaCoverMeta[post.data.mediaType || 'beans'] || mediaCoverMeta.beans;
+								const cardImg = getCardImage(post);
+								return (
+									<a
+										href={`/blog/${post.id}/`}
+										class="article-card is-featured filterable-card"
+										data-section="featured"
+										data-group={groupId}
+										data-title={post.data.title}
+										data-description={post.data.description}
+									>
+										<div class="card-thumb-wrap" style={cardImg?.bg ? `background:${cardImg.bg}` : undefined}>
+											{cardImg ? (
+												<img
+													src={cardImg.src}
+													alt={post.data.title}
+													class={`card-thumb ${cardImg.contain ? 'is-contain' : ''}`}
+													loading="eager"
+													decoding="async"
+												/>
+											) : (
+												<div class="editorial-card-cover" aria-hidden="true">
+													<span class="cover-icon">{cover.icon}</span>
+													<span class="cover-eng">{cover.eng}</span>
+													<span class="cover-label">{cover.label}</span>
+												</div>
+											)}
+										</div>
+										<div class="card-body">
+											<div class="card-meta">
+												<span class={`kind-tag ${isGuide ? 'is-guide' : ''}`}>{kindLabel}</span>
+												<span class="card-date"><FormattedDate date={post.data.pubDate} /></span>
+											</div>
+											<h3 class="card-title">{post.data.title}</h3>
+											<p class="card-desc">{post.data.description}</p>
+											<div class="card-foot">
+												<span class="card-read">読む →</span>
+											</div>
+										</div>
+									</a>
+								);
+							})}
+						</div>
+					</div>
+				)}
+
+				<!-- そのほかの記事（3列整列） -->
+				<div id="gridSection">
+					<div class="section-head" id="gridHeading">
+						<h2 class="section-title">そのほかの記事</h2>
+						<a href="/archive/" class="section-more">テーマ別一覧ページへ →</a>
+					</div>
+					<div class="cards-grid" id="articlesGrid">
+						{gridPosts.map((post) => {
+							const kindLabel = getArticleKindLabel(post);
 							const isGuide = kindLabel === 'ガイド';
+							const groupId = getArticleGroupId(post);
 							const cover = mediaCoverMeta[post.data.mediaType || 'beans'] || mediaCoverMeta.beans;
 							const cardImg = getCardImage(post);
 							return (
 								<a
 									href={`/blog/${post.id}/`}
-									class="post-card article-item"
+									class="article-card filterable-card"
+									data-section="grid"
+									data-group={groupId}
 									data-title={post.data.title}
 									data-description={post.data.description}
-									data-genre={post.data.mediaType || post.data.genre || ''}
 								>
-									<div class="card-img-wrap" style={cardImg?.bg ? `background:${cardImg.bg}` : undefined}>
+									<div class="card-thumb-wrap" style={cardImg?.bg ? `background:${cardImg.bg}` : undefined}>
 										{cardImg ? (
 											<img
 												src={cardImg.src}
 												alt={post.data.title}
-												class={`card-img ${cardImg.contain ? 'card-img-contain' : ''}`}
+												class={`card-thumb ${cardImg.contain ? 'is-contain' : ''}`}
 												loading="lazy"
 												decoding="async"
 											/>
 										) : (
-											<div class={`editorial-card-cover cover-${post.data.mediaType || 'beans'}`} aria-hidden="true">
+											<div class="editorial-card-cover" aria-hidden="true">
 												<span class="cover-icon">{cover.icon}</span>
 												<span class="cover-eng">{cover.eng}</span>
 												<span class="cover-label">{cover.label}</span>
@@ -1035,173 +879,141 @@ function getArticleTypeBadge(post: { id: string; data: { title: string } }): Art
 										)}
 									</div>
 									<div class="card-body">
-										<div class="card-meta-line">
-											<span class={`card-kind-pill ${isGuide ? 'is-guide' : ''}`}>{kindLabel}</span>
-											{media && <span class="card-media-text">{media.label}</span>}
+										<div class="card-meta">
+											<span class={`kind-tag ${isGuide ? 'is-guide' : ''}`}>{kindLabel}</span>
+											<span class="card-date"><FormattedDate date={post.data.pubDate} /></span>
 										</div>
 										<h3 class="card-title">{post.data.title}</h3>
 										<p class="card-desc">{post.data.description}</p>
-										<div class="card-footer">
-											<span class="card-date">
-												<FormattedDate date={post.data.pubDate} />
-											</span>
-											<span class="read-more-text">読む →</span>
+										<div class="card-foot">
+											<span class="card-read">読む →</span>
 										</div>
 									</div>
 								</a>
 							);
-						})
-					}
+						})}
+					</div>
 				</div>
 
-				<!-- ヒット0件時の空状態表示 -->
+				<!-- ヒット0件時 -->
 				<div class="no-results" id="noResults">
-					<p>お探しの条件に一致する記事は見つかりませんでした。</p>
+					<p>条件に一致する記事は見つかりませんでした。</p>
 					<button type="button" class="reset-btn" id="resetBtn">条件をリセットする</button>
 				</div>
 			</section>
 
-			<!-- テーマ別・コンパクト記事一覧（画像なし3カラム） -->
-			<section class="theme-index-section" aria-label="テーマから記事を探す">
-				<div class="section-heading-row">
-					<h2 class="section-heading">テーマから探す</h2>
-					<a href="/archive/" class="section-more-link">記事一覧ページへ →</a>
+			<!-- 4. おうちコーヒー基礎知識（独立5カード棚） -->
+			<section class="guides-shelf" aria-label="おうちコーヒー基礎知識">
+				<div class="section-head">
+					<h2 class="section-title">おうちコーヒー基礎知識</h2>
+					<a href="/guide/" class="section-more">基礎知識トップ →</a>
 				</div>
-				<div class="theme-index-grid">
-					{themeGroups.map((group) => (
-						<div>
-							<a href={`/archive/#${group.id}`} class="theme-index-col-head">
-								<span>{group.label}</span>
-								<span class="theme-index-count">{group.posts.length}件 →</span>
-							</a>
-							<ul class="theme-index-list">
-								{group.posts.slice(0, 5).map((post) => (
-									<li>
-										<a href={`/blog/${post.id}/`}>{post.data.title}</a>
-									</li>
-								))}
-							</ul>
-							{group.posts.length > 5 && (
-								<a href={`/archive/#${group.id}`} class="theme-index-more">
-									すべて見る（全{group.posts.length}件） →
-								</a>
-							)}
-						</div>
+				<div class="guides-grid">
+					{GUIDE_PAGES.map((g) => (
+						<a href={g.href} class="guide-shelf-card">
+							<span class="guide-shelf-icon" aria-hidden="true">{g.icon}</span>
+							<span class="guide-shelf-title">{g.shortTitle}</span>
+							<p class="guide-shelf-desc">{guideShortSummary[g.id] || g.summary}</p>
+						</a>
 					))}
 				</div>
 			</section>
 		</main>
 		<Footer />
 
-		<!-- 超軽量リアルタイム検索 & ジャンルフィルター -->
+		<!-- 1軸テーマタブ & ミニ検索フィルタ -->
 		<script is:inline>
 			(function () {
 				const searchInput = document.getElementById('searchInput');
-				const genreTabs = document.getElementById('genreTabs');
-				const genreBtns = genreTabs ? genreTabs.querySelectorAll('.genre-btn') : [];
-				const articles = document.querySelectorAll('.article-item');
-				const noResults = document.getElementById('noResults');
-				const countDisplay = document.getElementById('countDisplay');
-				const resetBtn = document.getElementById('resetBtn');
+				const groupBtns = document.querySelectorAll('[data-group-tab]');
+				const cards = document.querySelectorAll('.filterable-card');
 				const featuredSection = document.getElementById('featuredSection');
-				const gridHeading = document.getElementById('gridHeading');
-				const articlesGrid = document.getElementById('articlesGrid');
-				const featuredItemsAll = featuredSection ? featuredSection.querySelectorAll('.featured-card-item') : [];
-				const totalPostsCount = articles.length + featuredItemsAll.length;
+				const gridSection = document.getElementById('gridSection');
+				const filterStatus = document.getElementById('filterStatus');
+				const filterStatusText = document.getElementById('filterStatusText');
+				const filterClearLink = document.getElementById('filterClearLink');
+				const noResults = document.getElementById('noResults');
+				const resetBtn = document.getElementById('resetBtn');
 
-				let currentGenre = 'all';
-				let currentSearch = '';
+				let currentGroup = 'all';
+				let currentQuery = '';
 
-				function filterArticles() {
-					let visibleGridCount = 0;
-					let visibleFeaturedCount = 0;
-					const query = currentSearch.trim().toLowerCase();
+				function applyFilter() {
+					const q = currentQuery.trim().toLowerCase();
+					let featuredVisible = 0;
+					let gridVisible = 0;
 
-					articles.forEach((item) => {
-						const title = (item.getAttribute('data-title') || '').toLowerCase();
-						const desc = (item.getAttribute('data-description') || '').toLowerCase();
-						const genre = item.getAttribute('data-genre') || '';
+					cards.forEach((card) => {
+						const group = card.getAttribute('data-group') || '';
+						const title = (card.getAttribute('data-title') || '').toLowerCase();
+						const desc = (card.getAttribute('data-description') || '').toLowerCase();
 
-						const matchesGenre = currentGenre === 'all' || genre === currentGenre;
-						const matchesQuery = !query || title.includes(query) || desc.includes(query);
+						const matchGroup = currentGroup === 'all' || group === currentGroup;
+						const matchQuery = !q || title.includes(q) || desc.includes(q);
+						const show = matchGroup && matchQuery;
 
-						if (matchesGenre && matchesQuery) {
-							item.style.display = '';
-							visibleGridCount++;
-						} else {
-							item.style.display = 'none';
+						card.style.display = show ? '' : 'none';
+						if (show) {
+							if (card.getAttribute('data-section') === 'featured') {
+								featuredVisible++;
+							} else {
+								gridVisible++;
+							}
 						}
 					});
 
-					// 検索やジャンル絞り込み時は看板枠内のカードも連動してフィルタリング
+					const totalVisible = featuredVisible + gridVisible;
+					const isFiltering = currentGroup !== 'all' || q.length > 0;
+
 					if (featuredSection) {
-						featuredItemsAll.forEach((fItem) => {
-							const fTitle = (fItem.getAttribute('data-title') || '').toLowerCase();
-							const fDesc = (fItem.getAttribute('data-description') || '').toLowerCase();
-							const fGenre = fItem.getAttribute('data-genre') || '';
-
-							const fMatchesGenre = currentGenre === 'all' || fGenre === currentGenre;
-							const fMatchesQuery = !query || fTitle.includes(query) || fDesc.includes(query);
-
-							if (fMatchesGenre && fMatchesQuery) {
-								fItem.style.display = '';
-								visibleFeaturedCount++;
-							} else {
-								fItem.style.display = 'none';
-							}
-						});
-
-						// 該当する看板記事が0件の場合は看板枠ごと非表示にして一覧に集中
-						featuredSection.style.display = visibleFeaturedCount === 0 ? 'none' : '';
+						featuredSection.style.display = featuredVisible === 0 ? 'none' : '';
 					}
-
-					const totalVisible = visibleGridCount + visibleFeaturedCount;
-
-					if (gridHeading) {
-						gridHeading.style.display = visibleGridCount === 0 ? 'none' : '';
+					if (gridSection) {
+						gridSection.style.display = gridVisible === 0 ? 'none' : '';
 					}
-					if (articlesGrid) {
-						articlesGrid.style.display = visibleGridCount === 0 ? 'none' : '';
+					if (filterStatus && filterStatusText) {
+						filterStatus.hidden = !isFiltering;
+						if (isFiltering) {
+							filterStatusText.textContent = `絞り込み結果：${totalVisible} 件 / 全 ${cards.length} 件`;
+						}
 					}
-
-					// 件数表示の更新
-					if (countDisplay) {
-						countDisplay.textContent = `表示中: ${totalVisible} 件 / 全 ${totalPostsCount} 件`;
-					}
-
-					// 0件メッセージ
 					if (noResults) {
 						noResults.style.display = totalVisible === 0 ? 'block' : 'none';
 					}
 				}
 
-				if (searchInput) {
-					searchInput.addEventListener('input', (e) => {
-						currentSearch = e.target.value;
-						filterArticles();
+				function resetAll() {
+					currentGroup = 'all';
+					currentQuery = '';
+					if (searchInput) searchInput.value = '';
+					groupBtns.forEach((btn) => {
+						const active = btn.getAttribute('data-group-tab') === 'all';
+						btn.classList.toggle('is-active', active);
+						btn.setAttribute('aria-selected', String(active));
 					});
+					applyFilter();
 				}
 
-				genreBtns.forEach((btn) => {
+				groupBtns.forEach((btn) => {
 					btn.addEventListener('click', () => {
-						genreBtns.forEach((b) => b.classList.remove('active'));
-						btn.classList.add('active');
-						currentGenre = btn.getAttribute('data-genre') || 'all';
-						filterArticles();
+						currentGroup = btn.getAttribute('data-group-tab') || 'all';
+						groupBtns.forEach((b) => {
+							const active = b === btn;
+							b.classList.toggle('is-active', active);
+							b.setAttribute('aria-selected', String(active));
+						});
+						applyFilter();
 					});
 				});
 
-				if (resetBtn) {
-					resetBtn.addEventListener('click', () => {
-						if (searchInput) searchInput.value = '';
-						currentSearch = '';
-						currentGenre = 'all';
-						genreBtns.forEach((b) => {
-							b.classList.toggle('active', b.getAttribute('data-genre') === 'all');
-						});
-						filterArticles();
+				if (searchInput) {
+					searchInput.addEventListener('input', (e) => {
+						currentQuery = e.target.value;
+						applyFilter();
 					});
 				}
+				if (resetBtn) resetBtn.addEventListener('click', resetAll);
+				if (filterClearLink) filterClearLink.addEventListener('click', resetAll);
 			})();
 		</script>
 	</body>

@@ -4,10 +4,10 @@ import '../../styles/guide.css';
 ---
 
 <Layout
-	title="おうちコーヒー便利ツール一覧｜抽出レシピ・1杯単価計算機"
-	description="自家焙煎歴15年の管理人が実体験をもとに設計したおうちコーヒー専用無料Webツール。高木まろやか式対応の抽出レシピ＆タイマー計算機と、生豆歩留まり込みの1杯単価・年間コスパシミュレーターの使い方・調整目安・逆引きチューニングを解説します。"
+	title="おうちコーヒー便利ツール一覧｜抽出レシピ・歩留まり・1杯単価計算機"
+	description="自家焙煎歴15年の管理人が実体験をもとに設計したおうちコーヒー専用無料Webツール。高木まろやか式対応の抽出レシピ＆タイマー、焙煎歩留まり＆必要生豆計算機、生豆歩留まり込みの1杯単価シミュレーターをまとめて公開しています。"
 	pubDate={new Date('2026-12-07')}
-	updatedDate={new Date('2026-12-18')}
+	updatedDate={new Date('2026-12-26')}
 	heroImage="/images/profile-beans.webp"
 	hideHeroImage={true}
 >
@@ -28,6 +28,15 @@ import '../../styles/guide.css';
 				<span class="tools-hub-cta">計算機・タイマーを開く →</span>
 			</a>
 
+			<a href="/tools/roast-yield/" class="tools-hub-card">
+				<span class="tools-hub-badge">🔥 焙煎計量・逆算</span>
+				<div class="tools-hub-title">焙煎歩留まり＆必要生豆 計算機</div>
+				<p>
+					焼く前後の重さ(g)から<strong>「歩留まり率・重量減少率・推定焙煎度・杯数・飲み頃日」</strong>を即算出。飲みたい杯数からの乾燥生豆の必要量逆算や、ワンタップの焙煎メモコピーにも対応しています。
+				</p>
+				<span class="tools-hub-cta">歩留まりを計算する →</span>
+			</a>
+
 			<a href="/tools/cost-calculator/" class="tools-hub-card">
 				<span class="tools-hub-badge">💰 原価・コスパ比較</span>
 				<div class="tools-hub-title">コーヒー1杯単価＆年間コスパシミュレーター</div>
@@ -38,7 +47,7 @@ import '../../styles/guide.css';
 			</a>
 		</div>
 
-		<h2>2つのツールの設計基準と前提条件</h2>
+		<h2>3つのツールの設計基準と前提条件</h2>
 		<p>
 			当サイトのWebツールは、汎用レシピの平均値ではなく<strong>自家焙煎歴15年の実体験と抽出理論（標準マグ1杯＝豆15g：投入湯量225ml、焙煎歩留まり78〜86%）</strong>をもとに計算条件を組んでいます。ツールごとに織り込んでいる基準値は以下の通りです。
 		</p>
@@ -56,6 +65,11 @@ import '../../styles/guide.css';
 						<td><strong><a href="/tools/drip-recipe/">抽出レシピ＆タイマー計算機</a></strong></td>
 						<td>1〜6杯の配分決定、来客時のまとめ淹れ、フレンチプレス・水出しの比率確認</td>
 						<td>高木まろやか式2分蒸らし＆バイパス希釈、焙煎度別湯温（82〜93℃）、粉の吸水ロス</td>
+					</tr>
+					<tr>
+						<td><strong><a href="/tools/roast-yield/">焙煎歩留まり＆必要生豆計算機</a></strong></td>
+						<td>焙煎後の煎り度答え合わせ、ハンドピック後の実杯数、仕込み時の必要生豆逆算</td>
+						<td>減少率13〜24%の6段階目安、常温・密封ガラスビンの飲み頃日(+6〜10日/+11〜15日)、予備マージン</td>
 					</tr>
 					<tr>
 						<td><strong><a href="/tools/cost-calculator/">1杯単価＆年間コスパ計算機</a></strong></td>
@@ -159,7 +173,7 @@ import '../../styles/guide.css';
 	}
 	.tools-hub-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 		gap: 1.25rem;
 		margin: 1.5rem 0 2rem;
 	}

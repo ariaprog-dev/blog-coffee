@@ -7,6 +7,7 @@ const today = new Date();
 	<div class="footer-links">
 		<a href="/guide/">基礎知識</a>
 		<a href="/tools/">便利ツール</a>
+		<a href="/archive/">記事一覧</a>
 		<a href="/about/">プロフィール</a>
 		<a href="/privacy/">プライバシーポリシー</a>
 		<a href="/disclaimer/">免責事項・運営者情報</a>
@@ -16,21 +17,24 @@ const today = new Date();
 </footer>
 <style>
 	footer {
-		padding: 2em 1em 6em 1em;
+		padding: 2.25em 1em 5em 1em;
 		background: linear-gradient(var(--gray-gradient)) no-repeat;
+		border-top: 1px solid rgba(120, 53, 15, 0.1);
 		color: rgb(var(--gray));
 		text-align: center;
+		font-size: 0.9em;
 	}
 	.footer-links {
 		display: flex;
+		flex-wrap: wrap;
 		justify-content: center;
-		gap: 1.5em;
-		margin-bottom: 1.5em;
+		gap: 0.75rem 1.4rem;
+		margin-bottom: 1.25em;
 	}
 	.footer-links a {
 		text-decoration: none;
 		color: rgb(var(--gray));
-		font-size: 0.9em;
+		font-size: 0.92em;
 	}
 	.footer-links a:hover {
 		color: rgb(var(--gray-dark));

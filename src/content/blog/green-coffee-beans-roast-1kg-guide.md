@@ -169,7 +169,7 @@ sidebarProducts:
 <div style="margin: 18px 0; padding: 15px 18px; background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #c2410c; border-radius: 10px;">
 <p style="margin: 0 0 8px 0; font-weight: 700; color: #9a3412; font-size: 0.95rem;">⚠️ 生豆1kgを「買わなくていいケース」＆目減り計算</p>
 <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.7; color: #431407;">
-<li><strong>歩留まり（目減り）を織り込む</strong>：生豆1kgは焙煎で水分が抜け、焼き上がりは<strong>約780〜860g（約52〜57杯分/1杯15g換算）</strong>になります。実際の1杯原価は <a href="/tools/cost-calculator/" style="color: #9a3412; text-decoration: underline;">1杯単価＆年間コスパシミュレーター</a> で正確に試算できます。</li>
+<li><strong>歩留まり（目減り）を織り込む</strong>：生豆1kgは焙煎で水分が抜け、焼き上がりは<strong>約780〜860g（約52〜57杯分/1杯15g換算）</strong>になります。煎り度別の減少率と判定のコツは <a href="/blog/coffee-roasting-weight-loss-yield-guide/" style="color: #9a3412; text-decoration: underline;">歩留まり目安と焼きムラ判定ガイド</a>、焼く前後の重さ計算や必要生豆の逆算は <a href="/tools/roast-yield/" style="color: #9a3412; text-decoration: underline;">焙煎歩留まり計算機</a>、年間原価は <a href="/tools/cost-calculator/" style="color: #9a3412; text-decoration: underline;">1杯単価＆年間コスパシミュレーター</a> で試算できます。</li>
 <li><strong>換気・煙対策が難しい住まい</strong>：コンロ上の手網焙煎でも中深煎り以降は煙とチャフ（薄皮）がかなり出ます。強換気扇や屋外環境を確保できない場合は、無理に生豆を買わず市販の焙煎豆を選ぶ方が安全で快適です。</li>
 </ul>
 </div>

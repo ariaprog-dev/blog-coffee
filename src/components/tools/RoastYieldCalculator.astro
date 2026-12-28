@@ -1,0 +1,1155 @@
+---
+export interface Props {
+	compact?: boolean;
+	showFullPageLink?: boolean;
+	id?: string;
+}
+
+const {
+	compact = false,
+	showFullPageLink = true,
+	id = 'ryc',
+} = Astro.props;
+
+const uid = id;
+const TitleTag = compact ? 'h3' : 'h2';
+const SubTag = compact ? 'h4' : 'h3';
+---
+
+<section
+	class={`yield-tool-card${compact ? ' is-compact' : ''}`}
+	data-tool="roast-yield"
+	aria-label="焙煎歩留まり＆必要生豆 計算機"
+>
+	<div class="tool-header">
+		<div class="tool-header-top">
+			<span class="tool-badge">🔥 焙煎計量・逆算ツール</span>
+			{compact && showFullPageLink && (
+				<a href="/tools/roast-yield/" class="tool-full-link">専用ページで詳しく使う →</a>
+			)}
+		</div>
+		<TitleTag class="tool-title">焙煎歩留まり＆必要生豆 計算機</TitleTag>
+		<p class="tool-subtitle">
+			焼く前後の重さから「歩留まり率・重量減少率・推定焙煎度・杯数・飲み頃日」をすぐ算出できます。飲みたい杯数から乾燥生豆の必要量を逆算する仕込みモード付き。
+		</p>
+	</div>
+
+	<div class="mode-switch" role="tablist" aria-label="計算モード切替">
+		<button
+			type="button"
+			class="mode-btn is-active"
+			id={`${uid}-tab-after`}
+			data-mode="after"
+			role="tab"
+			aria-selected="true"
+			aria-controls={`${uid}-panel-after`}
+		>
+			焼いた後の判定
+		</button>
+		<button
+			type="button"
+			class="mode-btn"
+			id={`${uid}-tab-before`}
+			data-mode="before"
+			role="tab"
+			aria-selected="false"
+			aria-controls={`${uid}-panel-before`}
+		>
+			焼く前の逆算
+		</button>
+	</div>
+
+	<!-- モードA：焼いた後の判定 -->
+	<div class="mode-panel" id={`${uid}-panel-after`} data-panel="after" role="tabpanel" aria-labelledby={`${uid}-tab-after`}>
+		<div class="yield-controls-grid">
+			<div class="input-panel">
+				<SubTag class="panel-title">1. 重さを入力（キッチン計量）</SubTag>
+
+				<div class="field-row">
+					<span class="field-label">投入した生豆の重さ (g)</span>
+					<div class="num-unit-wrap">
+						<input type="number" min="10" max="2000" step="0.5" value="120" data-in="green" aria-label="投入した生豆の重さ（グラム）" class="num-input" />
+						<span class="unit-label">g</span>
+					</div>
+					<div class="pill-group">
+						<button type="button" class="pill-btn" data-preset-green="100">100g</button>
+						<button type="button" class="pill-btn is-active" data-preset-green="120">120g</button>
+						<button type="button" class="pill-btn" data-preset-green="150">150g</button>
+						<button type="button" class="pill-btn" data-preset-green="200">200g</button>
+						<button type="button" class="pill-btn" data-preset-green="500">500g</button>
+					</div>
+					<span class="field-hint">※生豆を水洗いする場合は、洗う前の乾燥重量を入力してください。</span>
+				</div>
+
+				<div class="field-row">
+					<span class="field-label">焙煎・冷却後の重さ (g)</span>
+					<div class="stepper-input-row">
+						<button type="button" class="step-btn" data-step-roasted="-0.5" aria-label="焙煎後重量を0.5g減らす">−0.5</button>
+						<div class="num-unit-wrap">
+							<input type="number" min="5" max="2000" step="0.5" value="98.5" data-in="roasted" aria-label="焙煎・冷却後の重さ（グラム）" class="num-input" />
+							<span class="unit-label">g</span>
+						</div>
+						<button type="button" class="step-btn" data-step-roasted="0.5" aria-label="焙煎後重量を0.5g増やす">＋0.5</button>
+					</div>
+				</div>
+
+				<div class="field-row">
+					<span class="field-label">ハンドピックで除いた豆 (g)（任意）</span>
+					<div class="num-unit-wrap">
+						<input type="number" min="0" max="500" step="0.5" value="0" data-in="picked" aria-label="ハンドピックで除いた豆（グラム）" class="num-input" />
+						<span class="unit-label">g</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="input-panel">
+				<SubTag class="panel-title">2. 杯数・単価・飲み頃の設定</SubTag>
+
+				<div class="field-row">
+					<span class="field-label">
+						1杯の豆使用量：<strong data-out="grams-val">15g</strong>
+					</span>
+					<input type="range" min="10" max="22" step="1" value="15" data-in="grams" aria-label="1杯のコーヒー豆使用量（グラム）" class="range-input" />
+					<span class="field-hint">※当ブログ標準目安は 1杯＝15g（マグ1杯）</span>
+				</div>
+
+				<div class="mini-inputs-2col">
+					<div class="field-row">
+						<span class="field-label">焙煎日</span>
+						<input type="date" data-in="roast-date" aria-label="焙煎日" class="num-input date-input" />
+					</div>
+					<div class="field-row">
+						<span class="field-label">生豆1kg価格（任意）</span>
+						<div class="num-unit-wrap">
+							<input type="number" min="0" max="20000" step="100" value="2400" data-in="green-price" aria-label="生豆1kgあたりの価格（円）" class="num-input" />
+							<span class="unit-label">円</span>
+						</div>
+					</div>
+				</div>
+				<span class="field-hint">※単価欄は燃料費・フィルター代を含まない「豆代のみ」の実質1杯単価を表示します。</span>
+			</div>
+		</div>
+
+		<div class="results-card">
+			<div class="warning-banner" data-out="input-warning" hidden></div>
+
+			<div class="stat-grid-4">
+				<div class="stat-box is-primary">
+					<span class="stat-label">重量減少率</span>
+					<strong class="stat-num" data-out="loss-pct">17.9%</strong>
+					<span class="stat-sub" data-out="yield-pct">歩留まり 82.1%</span>
+				</div>
+				<div class="stat-box">
+					<span class="stat-label">正味可飲重量</span>
+					<strong class="stat-num" data-out="net-grams">98.5g</strong>
+					<span class="stat-sub" data-out="lost-grams">減少 21.5g</span>
+				</div>
+				<div class="stat-box">
+					<span class="stat-label">抽出可能杯数</span>
+					<strong class="stat-num" data-out="cups">約 6.6杯</strong>
+					<span class="stat-sub" data-out="cups-basis">1杯 15g 換算</span>
+				</div>
+				<div class="stat-box">
+					<span class="stat-label">1杯あたりの豆代</span>
+					<strong class="stat-num" data-out="bean-cost">約 44円</strong>
+					<span class="stat-sub" data-out="batch-cost">今回分 288円</span>
+				</div>
+			</div>
+
+			<div class="gauge-panel" data-out="gauge-panel">
+				<div class="gauge-head">
+					<span class="zone-badge" data-out="zone-badge">中煎り〜中深煎り前半目安</span>
+					<span class="zone-temp" data-out="zone-temp">推奨湯温：88〜90℃</span>
+				</div>
+				<div class="gauge-track" aria-hidden="true">
+					<div class="gauge-segments">
+						<span class="seg seg-under"></span>
+						<span class="seg seg-light"></span>
+						<span class="seg seg-med"></span>
+						<span class="seg seg-dark"></span>
+						<span class="seg seg-very-dark"></span>
+						<span class="seg seg-burn"></span>
+					</div>
+					<div class="gauge-marker" data-out="gauge-marker" style="left: 49.4%;"></div>
+				</div>
+				<div class="gauge-ticks" aria-hidden="true">
+					<span class="is-start" style="left: 0%;">10%</span>
+					<span style="left: 18.75%;">13%</span>
+					<span style="left: 34.375%;">15.5%</span>
+					<span style="left: 53.125%;">18.5%</span>
+					<span style="left: 71.875%;">21.5%</span>
+					<span style="left: 87.5%;">24%</span>
+					<span class="is-end" style="left: 100%;">26%</span>
+				</div>
+				<p class="zone-note" data-out="zone-note">
+					甘みとコクのバランスが整いやすい帯域です。まずは88〜90℃のドリップから試すと傾向が掴みやすくなります。
+				</p>
+			</div>
+
+			<div class="aging-row">
+				<div class="aging-info">
+					<span class="aging-label">飲み頃カレンダー（常温・密封ガラスビン保管前提）</span>
+					<div class="aging-dates">
+						<span class="aging-chip is-balance">バランス期：<strong data-out="aging-balance">--/--〜--/--</strong>（+6〜10日）</span>
+						<span class="aging-chip is-aroma">香りピーク：<strong data-out="aging-aroma">--/--〜--/--</strong>（+11〜15日 / 85〜87℃目安）</span>
+					</div>
+				</div>
+				<button type="button" class="copy-btn" data-action="copy-memo">焙煎メモをコピー</button>
+			</div>
+
+			<p class="memo-preview" data-out="memo-preview"></p>
+
+			<p class="tool-footnote">
+				※生豆の初期含水率（新豆か古豆か）や精製法でも±1〜2%前後するため、色・香り・ハゼと合わせて自分の基準作りに活用してください。
+			</p>
+		</div>
+	</div>
+
+	<!-- モードB：焼く前の逆算 -->
+	<div class="mode-panel" id={`${uid}-panel-before`} data-panel="before" role="tabpanel" aria-labelledby={`${uid}-tab-before`} hidden>
+		<div class="yield-controls-grid">
+			<div class="input-panel">
+				<SubTag class="panel-title">1. 欲しい焙煎豆の量</SubTag>
+
+				<div class="pill-group" role="group" aria-label="目標指定方法">
+					<button type="button" class="pill-btn is-active" data-target-mode="cups">杯数から逆算</button>
+					<button type="button" class="pill-btn" data-target-mode="grams">焙煎後の重さ(g)で指定</button>
+				</div>
+
+				<div class="field-row" data-target-block="cups">
+					<span class="field-label">飲みたい杯数</span>
+					<div class="stepper-row">
+						<button type="button" class="step-btn" data-step-target-cups="-1" aria-label="目標杯数を減らす">−</button>
+						<span class="step-value" data-out="target-cups-val">10杯</span>
+						<button type="button" class="step-btn" data-step-target-cups="1" aria-label="目標杯数を増やす">＋</button>
+					</div>
+					<span class="field-hint" data-out="target-grams-hint">1杯 15g 換算 ＝ 焙煎豆 150g 目標</span>
+				</div>
+
+				<div class="field-row" data-target-block="grams" hidden>
+					<span class="field-label">欲しい焙煎豆の重さ (g)</span>
+					<div class="num-unit-wrap">
+						<input type="number" min="20" max="2000" step="10" value="150" data-in="target-grams" aria-label="欲しい焙煎豆の重さ（グラム）" class="num-input" />
+						<span class="unit-label">g</span>
+					</div>
+				</div>
+
+				<div class="field-row">
+					<span class="field-label">1杯の豆使用量：<strong data-out="rev-grams-val">15g</strong></span>
+					<input type="range" min="10" max="22" step="1" value="15" data-in="rev-grams" aria-label="逆算用の1杯豆使用量（グラム）" class="range-input" />
+				</div>
+			</div>
+
+			<div class="input-panel">
+				<SubTag class="panel-title">2. 狙う焙煎度と予備マージン</SubTag>
+
+				<div class="field-row">
+					<span class="field-label">想定歩留まり：<strong data-out="rev-yield-val">82%</strong>（減少 <span data-out="rev-loss-val">18</span>%）</span>
+					<div class="pill-group">
+						<button type="button" class="pill-btn" data-rev-yield="86">浅煎り (86%)</button>
+						<button type="button" class="pill-btn is-active" data-rev-yield="82">中煎り (82%)</button>
+						<button type="button" class="pill-btn" data-rev-yield="80">中深煎り (80%)</button>
+						<button type="button" class="pill-btn" data-rev-yield="78">深煎り (78%)</button>
+					</div>
+					<input type="range" min="75" max="88" step="1" value="82" data-in="rev-yield" aria-label="想定歩留まり率（パーセント）" class="range-input" />
+				</div>
+
+				<div class="field-row">
+					<span class="field-label">ハンドピック予備マージン</span>
+					<div class="pill-group">
+						<button type="button" class="pill-btn" data-margin="0">なし (0%)</button>
+						<button type="button" class="pill-btn is-active" data-margin="3">標準 (+3%)</button>
+						<button type="button" class="pill-btn" data-margin="5">多め (+5%)</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="results-card rev-result-box">
+			<span class="stat-label">計量すべき乾燥生豆の目安</span>
+			<strong class="rev-big" data-out="required-green">約 189 g</strong>
+			<p class="rev-detail" data-out="required-detail">
+				目標の焙煎豆 150g（10杯分） ÷ 歩留まり 82% × 予備 1.03
+			</p>
+			<div class="batch-advice" data-out="batch-advice">
+				手網焙煎（1回100〜150g目安）なら <strong>約95g × 2回</strong> に分けて焼くと焼きムラを抑えやすくなります。
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.yield-tool-card {
+		background: linear-gradient(180deg, #fffdf9 0%, #ffffff 100%);
+		border: 1px solid #e7d8c5;
+		border-top: 4px solid #b45309;
+		border-radius: 16px;
+		padding: 1.5rem;
+		margin: 2rem 0;
+		box-shadow: 0 8px 24px -6px rgba(120, 53, 15, 0.08);
+		font-family: 'Noto Sans JP', sans-serif;
+	}
+	.yield-tool-card.is-compact {
+		padding: 1.25rem;
+		margin: 1.75rem 0;
+	}
+	.tool-header-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+		margin-bottom: 0.5rem;
+	}
+	.tool-badge {
+		display: inline-block;
+		background: #fef3c7;
+		color: #78350f;
+		font-size: 0.78rem;
+		font-weight: 700;
+		padding: 0.25rem 0.7rem;
+		border-radius: 999px;
+		border: 1px solid #fde68a;
+	}
+	.tool-full-link {
+		font-size: 0.84rem;
+		font-weight: 700;
+		color: #b45309;
+		text-decoration: none;
+	}
+	.tool-full-link:hover {
+		text-decoration: underline;
+	}
+	.tool-title {
+		margin: 0 0 0.4rem;
+		padding-bottom: 0;
+		border-bottom: none;
+		font-size: 1.28rem;
+		color: #451a03;
+		font-family: 'Noto Serif JP', serif;
+	}
+	.tool-subtitle {
+		margin: 0 0 1.1rem;
+		font-size: 0.9rem;
+		line-height: 1.65;
+		color: #57534e;
+	}
+	.mode-switch {
+		display: inline-flex;
+		gap: 0.35rem;
+		padding: 0.3rem;
+		background: #f5efe6;
+		border: 1px solid #e7d8c5;
+		border-radius: 10px;
+		margin-bottom: 1.2rem;
+	}
+	.mode-btn {
+		appearance: none;
+		border: none;
+		background: transparent;
+		color: #5c4028;
+		font-size: 0.88rem;
+		font-weight: 700;
+		padding: 0.48rem 1rem;
+		border-radius: 7px;
+		cursor: pointer;
+		transition: all 0.15s ease;
+	}
+	.mode-btn.is-active {
+		background: #78350f;
+		color: #ffffff;
+		box-shadow: 0 2px 6px rgba(120, 53, 15, 0.2);
+	}
+	.yield-controls-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1rem;
+		margin-bottom: 1.2rem;
+	}
+	.input-panel {
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 12px;
+		padding: 1rem 1.1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.85rem;
+	}
+	.panel-title {
+		margin: 0;
+		font-size: 0.95rem;
+		font-weight: 700;
+		color: #78350f;
+	}
+	.field-row {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+	.field-label {
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: #475569;
+	}
+	.field-hint {
+		font-size: 0.74rem;
+		line-height: 1.5;
+		color: #64748b;
+	}
+	.num-unit-wrap {
+		display: flex;
+		align-items: center;
+		gap: 0.35rem;
+		width: 100%;
+	}
+	.num-input {
+		width: 100%;
+		min-width: 0;
+		padding: 0.42rem 0.55rem;
+		border: 1px solid #cbd5e1;
+		border-radius: 7px;
+		font-size: 0.9rem;
+		font-weight: 700;
+		color: #1e293b;
+		background: #f8fafc;
+	}
+	.date-input {
+		font-size: 0.82rem;
+	}
+	.unit-label {
+		font-size: 0.78rem;
+		color: #64748b;
+		white-space: nowrap;
+	}
+	.stepper-input-row {
+		display: grid;
+		grid-template-columns: auto 1fr auto;
+		gap: 0.45rem;
+		align-items: center;
+	}
+	.stepper-row {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
+		background: #f8fafc;
+		border: 1px solid #e2e8f0;
+		border-radius: 8px;
+		padding: 0.25rem 0.45rem;
+		width: fit-content;
+	}
+	.step-btn {
+		min-width: 34px;
+		height: 34px;
+		padding: 0 0.5rem;
+		border: 1px solid #cbd5e1;
+		background: #ffffff;
+		color: #334155;
+		border-radius: 6px;
+		font-size: 0.85rem;
+		font-weight: 700;
+		cursor: pointer;
+	}
+	.step-btn:hover {
+		background: #fef3c7;
+		border-color: #b45309;
+	}
+	.step-value {
+		min-width: 4.5rem;
+		text-align: center;
+		font-weight: 700;
+		color: #1e293b;
+		font-size: 0.94rem;
+	}
+	.range-input {
+		width: 100%;
+		accent-color: #b45309;
+		cursor: pointer;
+	}
+	.pill-group {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.35rem;
+	}
+	.pill-btn {
+		appearance: none;
+		border: 1px solid #d6d3d1;
+		background: #ffffff;
+		color: #44403c;
+		padding: 0.34rem 0.6rem;
+		border-radius: 7px;
+		font-size: 0.77rem;
+		font-weight: 600;
+		cursor: pointer;
+		transition: all 0.15s ease;
+	}
+	.pill-btn.is-active {
+		background: #78350f;
+		border-color: #78350f;
+		color: #ffffff;
+	}
+	.mini-inputs-2col {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.65rem;
+	}
+	.results-card {
+		background: #fffbeb;
+		border: 1px solid #fde68a;
+		border-radius: 12px;
+		padding: 1.1rem 1.2rem;
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+	}
+	.warning-banner {
+		background: #fef2f2;
+		border: 1px solid #fecaca;
+		border-left: 4px solid #dc2626;
+		color: #991b1b;
+		border-radius: 8px;
+		padding: 0.65rem 0.9rem;
+		font-size: 0.84rem;
+		font-weight: 600;
+	}
+	.stat-grid-4 {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+		gap: 0.7rem;
+	}
+	.stat-box {
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 10px;
+		padding: 0.75rem 0.85rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+	}
+	.stat-box.is-primary {
+		border-color: #f59e0b;
+		box-shadow: 0 2px 8px rgba(180, 83, 9, 0.1);
+	}
+	.stat-label {
+		font-size: 0.74rem;
+		font-weight: 700;
+		color: #64748b;
+	}
+	.stat-num {
+		font-size: 1.35rem;
+		font-weight: 800;
+		color: #451a03;
+		line-height: 1.25;
+	}
+	.stat-sub {
+		font-size: 0.76rem;
+		font-weight: 600;
+		color: #0369a1;
+	}
+	.gauge-panel {
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 10px;
+		padding: 0.9rem 1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.55rem;
+	}
+	.gauge-head {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.6rem;
+		flex-wrap: wrap;
+	}
+	.zone-badge {
+		display: inline-block;
+		padding: 0.24rem 0.7rem;
+		border-radius: 999px;
+		background: #b45309;
+		color: #ffffff;
+		font-size: 0.8rem;
+		font-weight: 700;
+	}
+	.zone-temp {
+		font-size: 0.84rem;
+		font-weight: 700;
+		color: #451a03;
+	}
+	.gauge-track {
+		position: relative;
+		height: 14px;
+		border-radius: 999px;
+		margin-top: 0.2rem;
+	}
+	.gauge-segments {
+		display: grid;
+		grid-template-columns: 18.75% 15.625% 18.75% 18.75% 15.625% 12.5%;
+		height: 100%;
+		border-radius: 999px;
+		overflow: hidden;
+	}
+	.seg-under { background: #7dd3fc; }
+	.seg-light { background: #fbbf24; }
+	.seg-med { background: #d97706; }
+	.seg-dark { background: #92400e; }
+	.seg-very-dark { background: #451a03; }
+	.seg-burn { background: #dc2626; }
+	.gauge-marker {
+		position: absolute;
+		top: -4px;
+		width: 6px;
+		height: 22px;
+		background: #ffffff;
+		border: 2px solid #0f172a;
+		border-radius: 4px;
+		transform: translateX(-50%);
+		transition: left 0.2s ease;
+		box-shadow: 0 2px 5px rgba(15, 23, 42, 0.25);
+	}
+	.gauge-ticks {
+		position: relative;
+		height: 1.15rem;
+		margin-top: 0.2rem;
+		font-size: 0.7rem;
+		color: #64748b;
+	}
+	.gauge-ticks span {
+		position: absolute;
+		top: 0;
+		transform: translateX(-50%);
+		white-space: nowrap;
+	}
+	.gauge-ticks span.is-start {
+		transform: translateX(0);
+	}
+	.gauge-ticks span.is-end {
+		transform: translateX(-100%);
+	}
+	@media (max-width: 420px) {
+		.gauge-ticks {
+			font-size: 0.64rem;
+		}
+	}
+	.zone-note {
+		margin: 0;
+		font-size: 0.82rem;
+		line-height: 1.6;
+		color: #334155;
+	}
+	.aging-row {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.85rem;
+		flex-wrap: wrap;
+	}
+	.aging-info {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+		flex: 1 1 280px;
+	}
+	.aging-label {
+		font-size: 0.78rem;
+		font-weight: 700;
+		color: #78350f;
+	}
+	.aging-dates {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem;
+	}
+	.aging-chip {
+		display: inline-block;
+		padding: 0.26rem 0.65rem;
+		border-radius: 7px;
+		font-size: 0.78rem;
+		background: #ffffff;
+		border: 1px solid #e7d8c5;
+		color: #334155;
+	}
+	.aging-chip.is-balance {
+		border-left: 3px solid #059669;
+	}
+	.aging-chip.is-aroma {
+		border-left: 3px solid #b45309;
+	}
+	.copy-btn {
+		appearance: none;
+		border: 1px solid #78350f;
+		background: #78350f;
+		color: #ffffff;
+		font-size: 0.82rem;
+		font-weight: 700;
+		padding: 0.55rem 0.95rem;
+		border-radius: 8px;
+		cursor: pointer;
+		white-space: nowrap;
+		transition: background 0.15s ease;
+	}
+	.copy-btn:hover {
+		background: #451a03;
+	}
+	.copy-btn:disabled {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+	.memo-preview {
+		margin: 0;
+		padding: 0.55rem 0.75rem;
+		background: #ffffff;
+		border: 1px dashed #d6d3d1;
+		border-radius: 7px;
+		font-size: 0.76rem;
+		line-height: 1.55;
+		color: #475569;
+		word-break: break-word;
+	}
+	.tool-footnote {
+		margin: 0;
+		font-size: 0.74rem;
+		line-height: 1.55;
+		color: #64748b;
+	}
+	.rev-result-box {
+		align-items: center;
+		text-align: center;
+		gap: 0.55rem;
+	}
+	.rev-big {
+		font-size: 2rem;
+		font-weight: 800;
+		color: #92400e;
+		line-height: 1.2;
+	}
+	.rev-detail {
+		margin: 0;
+		font-size: 0.84rem;
+		color: #475569;
+	}
+	.batch-advice {
+		margin-top: 0.25rem;
+		padding: 0.6rem 0.95rem;
+		border-radius: 8px;
+		background: #ffffff;
+		border: 1px solid #fde68a;
+		font-size: 0.84rem;
+		line-height: 1.6;
+		color: #334155;
+		max-width: 560px;
+	}
+	@media (max-width: 640px) {
+		.yield-tool-card {
+			padding: 1rem;
+		}
+		.mini-inputs-2col {
+			grid-template-columns: 1fr;
+		}
+		.mode-switch {
+			width: 100%;
+		}
+		.mode-btn {
+			flex: 1;
+			text-align: center;
+			padding: 0.48rem 0.5rem;
+		}
+	}
+</style>
+
+<script>
+	function initRoastYieldTools() {
+		const roots = document.querySelectorAll<HTMLElement>('[data-tool="roast-yield"]');
+		roots.forEach((root) => {
+			if (root.dataset.initialized === '1') return;
+			root.dataset.initialized = '1';
+
+			const today = new Date();
+			const pad2 = (n: number) => String(n).padStart(2, '0');
+			const todayStr = `${today.getFullYear()}-${pad2(today.getMonth() + 1)}-${pad2(today.getDate())}`;
+
+			const state = {
+				mode: 'after' as 'after' | 'before',
+				green: 120,
+				roasted: 98.5,
+				picked: 0,
+				grams: 15,
+				roastDate: todayStr,
+				greenPrice: 2400,
+				targetMode: 'cups' as 'cups' | 'grams',
+				targetCups: 10,
+				targetDirectGrams: 150,
+				revYield: 82,
+				pickMargin: 3,
+			};
+
+			const inGreen = root.querySelector('[data-in="green"]') as HTMLInputElement;
+			const inRoasted = root.querySelector('[data-in="roasted"]') as HTMLInputElement;
+			const inPicked = root.querySelector('[data-in="picked"]') as HTMLInputElement;
+			const inGrams = root.querySelector('[data-in="grams"]') as HTMLInputElement;
+			const inDate = root.querySelector('[data-in="roast-date"]') as HTMLInputElement;
+			const inGreenPrice = root.querySelector('[data-in="green-price"]') as HTMLInputElement;
+			const inTargetGrams = root.querySelector('[data-in="target-grams"]') as HTMLInputElement;
+			const inRevGrams = root.querySelector('[data-in="rev-grams"]') as HTMLInputElement;
+			const inRevYield = root.querySelector('[data-in="rev-yield"]') as HTMLInputElement;
+
+			inDate.value = state.roastDate;
+
+			const outWarning = root.querySelector('[data-out="input-warning"]') as HTMLElement;
+			const outLossPct = root.querySelector('[data-out="loss-pct"]')!;
+			const outYieldPct = root.querySelector('[data-out="yield-pct"]')!;
+			const outNetGrams = root.querySelector('[data-out="net-grams"]')!;
+			const outLostGrams = root.querySelector('[data-out="lost-grams"]')!;
+			const outCups = root.querySelector('[data-out="cups"]')!;
+			const outCupsBasis = root.querySelector('[data-out="cups-basis"]')!;
+			const outBeanCost = root.querySelector('[data-out="bean-cost"]')!;
+			const outBatchCost = root.querySelector('[data-out="batch-cost"]')!;
+			const outGramsVal = root.querySelector('[data-out="grams-val"]')!;
+			const outGaugePanel = root.querySelector('[data-out="gauge-panel"]') as HTMLElement;
+			const outZoneBadge = root.querySelector('[data-out="zone-badge"]') as HTMLElement;
+			const outZoneTemp = root.querySelector('[data-out="zone-temp"]')!;
+			const outZoneNote = root.querySelector('[data-out="zone-note"]')!;
+			const outMarker = root.querySelector('[data-out="gauge-marker"]') as HTMLElement;
+			const outAgingBalance = root.querySelector('[data-out="aging-balance"]')!;
+			const outAgingAroma = root.querySelector('[data-out="aging-aroma"]')!;
+			const outMemoPreview = root.querySelector('[data-out="memo-preview"]')!;
+			const copyBtn = root.querySelector('[data-action="copy-memo"]') as HTMLButtonElement;
+
+			const outTargetCupsVal = root.querySelector('[data-out="target-cups-val"]')!;
+			const outTargetGramsHint = root.querySelector('[data-out="target-grams-hint"]')!;
+			const outRevGramsVal = root.querySelector('[data-out="rev-grams-val"]')!;
+			const outRevYieldVal = root.querySelector('[data-out="rev-yield-val"]')!;
+			const outRevLossVal = root.querySelector('[data-out="rev-loss-val"]')!;
+			const outRequiredGreen = root.querySelector('[data-out="required-green"]')!;
+			const outRequiredDetail = root.querySelector('[data-out="required-detail"]')!;
+			const outBatchAdvice = root.querySelector('[data-out="batch-advice"]')!;
+
+			let latestMemo = '';
+
+			function formatMmDd(base: Date, addDays: number): string {
+				const d = new Date(base.getFullYear(), base.getMonth(), base.getDate() + addDays);
+				return `${pad2(d.getMonth() + 1)}/${pad2(d.getDate())}`;
+			}
+
+			function getZone(lossPct: number) {
+				if (lossPct < 13.0) {
+					return {
+						label: '水抜き不足・極浅注意',
+						temp: '目安確認（芯残り・青臭さに注意）',
+						color: '#0284c7',
+						note: '水分抜けが少なく、生焼けや青臭さが残りやすい帯域です。次回の焙煎では150℃までの立ち上げや1ハゼ到達のタイミングを確認してみてください。',
+					};
+				}
+				if (lossPct < 15.5) {
+					return {
+						label: '浅煎り〜中浅煎り目安',
+						temp: '推奨湯温：90〜93℃',
+						color: '#d97706',
+						note: '華やかな香りや明るい酸味が活きやすい帯域です。抽出時は高めの90〜93℃帯にすると果実感が開きやすくなります。',
+					};
+				}
+				if (lossPct < 18.5) {
+					return {
+						label: '中煎り〜中深煎り前半目安',
+						temp: '推奨湯温：88〜90℃',
+						color: '#b45309',
+						note: '甘み・香り・コクのバランスが整いやすい帯域です。まずは88〜90℃のドリップから試すと傾向を掴みやすくなります。',
+					};
+				}
+				if (lossPct <= 21.5) {
+					return {
+						label: '中深煎り〜深煎り目安',
+						temp: '推奨湯温：85〜88℃',
+						color: '#78350f',
+						note: 'しっかりした苦味とコクが乗る帯域です。雑味を抑えたいときは湯温を85〜87℃へ落とすと後味が丸くなります。',
+					};
+				}
+				if (lossPct <= 24.0) {
+					return {
+						label: '極深煎り目安',
+						temp: '推奨湯温：82〜85℃',
+						color: '#451a03',
+						note: '豆の表面に油分が浮きやすい深煎り帯域です。焦げ感が出やすいため低温抽出（82〜85℃）で淹れると穏やかにまとまります。',
+					};
+				}
+				return {
+					label: '焼きすぎ・炭化／着火注意',
+					temp: '状態確認（焦げ・油分過多に注意）',
+					color: '#b91c1c',
+					note: '重量減少が大きく、炭化や発火リスクが高まりやすい帯域です。煎り止めを早めるとともに、換気と消火設備を必ず手元に置いてください。',
+				};
+			}
+
+			function render() {
+				root.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((b) => {
+					const active = b.dataset.mode === state.mode;
+					b.classList.toggle('is-active', active);
+					b.setAttribute('aria-selected', String(active));
+				});
+				root.querySelectorAll<HTMLElement>('[data-panel]').forEach((p) => {
+					p.hidden = p.dataset.panel !== state.mode;
+				});
+
+				// Mode A: After roasting
+				root.querySelectorAll<HTMLButtonElement>('[data-preset-green]').forEach((b) => {
+					b.classList.toggle('is-active', Number(b.dataset.presetGreen) === state.green);
+				});
+				outGramsVal.textContent = `${state.grams}g`;
+				outCupsBasis.textContent = `1杯 ${state.grams}g 換算`;
+
+				const dateParts = (state.roastDate || todayStr).split('-').map(Number);
+				const baseDate =
+					dateParts.length === 3 && !dateParts.some(Number.isNaN)
+						? new Date(dateParts[0], dateParts[1] - 1, dateParts[2])
+						: today;
+				const balRange = `${formatMmDd(baseDate, 6)}〜${formatMmDd(baseDate, 10)}`;
+				const aroRange = `${formatMmDd(baseDate, 11)}〜${formatMmDd(baseDate, 15)}`;
+				outAgingBalance.textContent = balRange;
+				outAgingAroma.textContent = aroRange;
+
+				if (state.green <= 0 || state.roasted <= 0) {
+					outWarning.hidden = false;
+					outWarning.textContent = '生豆重量と焙煎後重量には 0 より大きい数値を入力してください。';
+					outGaugePanel.hidden = true;
+					copyBtn.disabled = true;
+					outLossPct.textContent = '—';
+					outYieldPct.textContent = '歩留まり —';
+					outNetGrams.textContent = '—';
+					outLostGrams.textContent = '減少 —';
+					outCups.textContent = '—';
+					outBeanCost.textContent = '—';
+					outBatchCost.textContent = '—';
+					outMemoPreview.textContent = '';
+					latestMemo = '';
+				} else if (state.roasted >= state.green) {
+					outWarning.hidden = false;
+					outWarning.textContent =
+						state.roasted === state.green
+							? '焙煎前後の重さが同じ（減少 0g）になっています。焙煎・冷却後の重さを入力してください。'
+							: '焙煎後の重さが生豆より重くなっています。水洗いする場合は「洗う前の乾燥重量」を入力してください。';
+					outGaugePanel.hidden = true;
+					copyBtn.disabled = true;
+					outLossPct.textContent = '—';
+					outYieldPct.textContent = '歩留まり —';
+					outNetGrams.textContent = '—';
+					outLostGrams.textContent = '減少 —';
+					outCups.textContent = '—';
+					outBeanCost.textContent = '—';
+					outBatchCost.textContent = '—';
+					outMemoPreview.textContent = '';
+					latestMemo = '';
+				} else {
+					outGaugePanel.hidden = false;
+					copyBtn.disabled = false;
+					if (state.picked >= state.roasted) {
+						outWarning.hidden = false;
+						outWarning.textContent = 'ハンドピック除外量が焙煎後重量以上になっているため、正味可飲重量と杯数が 0 になっています。';
+					} else {
+						outWarning.hidden = true;
+					}
+					const yieldPct = (state.roasted / state.green) * 100;
+					const lossPct = 100 - yieldPct;
+					const lostGrams = state.green - state.roasted;
+					const netGrams = Math.max(0, state.roasted - state.picked);
+					const cups = netGrams / state.grams;
+					const batchCost = state.greenPrice > 0 ? (state.greenPrice * (state.green / 1000)) : 0;
+					const beanCost = cups > 0 && batchCost > 0 ? batchCost / cups : null;
+
+					outLossPct.textContent = `${lossPct.toFixed(1)}%`;
+					outYieldPct.textContent = `歩留まり ${yieldPct.toFixed(1)}%`;
+					outNetGrams.textContent = `${netGrams.toFixed(1)}g`;
+					outLostGrams.textContent = `減少 ${lostGrams.toFixed(1)}g`;
+					outCups.textContent = `約 ${cups.toFixed(1)}杯`;
+					outBeanCost.textContent = beanCost !== null ? `約 ${Math.round(beanCost)}円` : '—';
+					outBatchCost.textContent = batchCost > 0 ? `今回分 ${Math.round(batchCost).toLocaleString('ja-JP')}円` : '価格未入力';
+
+					const zone = getZone(lossPct);
+					outZoneBadge.textContent = zone.label;
+					outZoneBadge.style.background = zone.color;
+					outZoneTemp.textContent = zone.temp;
+					outZoneNote.textContent = zone.note;
+
+					const markerPct = Math.min(100, Math.max(0, ((lossPct - 10) / 16) * 100));
+					outMarker.style.left = `${markerPct.toFixed(1)}%`;
+
+					latestMemo = `【焙煎メモ ${state.roastDate}】生豆${state.green}g → 焙煎後${state.roasted}g（歩留まり${yieldPct.toFixed(1)}% / 減少${lossPct.toFixed(1)}%：${zone.label}）正味${netGrams.toFixed(1)}g＝約${cups.toFixed(1)}杯分（${state.grams}g換算）｜飲み頃目安(常温密封ビン): ${balRange}`;
+					outMemoPreview.textContent = latestMemo;
+				}
+
+				// Mode B: Before roasting (reverse)
+				root.querySelectorAll<HTMLButtonElement>('[data-target-mode]').forEach((b) => {
+					b.classList.toggle('is-active', b.dataset.targetMode === state.targetMode);
+				});
+				root.querySelectorAll<HTMLElement>('[data-target-block]').forEach((blk) => {
+					blk.hidden = blk.dataset.targetBlock !== state.targetMode;
+				});
+				root.querySelectorAll<HTMLButtonElement>('[data-rev-yield]').forEach((b) => {
+					b.classList.toggle('is-active', Number(b.dataset.revYield) === state.revYield);
+				});
+				root.querySelectorAll<HTMLButtonElement>('[data-margin]').forEach((b) => {
+					b.classList.toggle('is-active', Number(b.dataset.margin) === state.pickMargin);
+				});
+
+				const targetRoasted =
+					state.targetMode === 'cups' ? state.targetCups * state.grams : state.targetDirectGrams;
+				const marginFactor = 1 + state.pickMargin / 100;
+				const requiredGreen =
+					targetRoasted > 0
+						? Math.ceil((targetRoasted / (state.revYield / 100)) * marginFactor)
+						: 0;
+
+				outTargetCupsVal.textContent = `${state.targetCups}杯`;
+				outTargetGramsHint.textContent = `1杯 ${state.grams}g 換算 ＝ 焙煎豆 ${state.targetCups * state.grams}g 目標`;
+				outRevGramsVal.textContent = `${state.grams}g`;
+				outRevYieldVal.textContent = `${state.revYield}%`;
+				outRevLossVal.textContent = String(100 - state.revYield);
+
+				outRequiredGreen.textContent = `約 ${requiredGreen} g`;
+				const marginText = state.pickMargin > 0 ? ` × 予備 ${marginFactor.toFixed(2)}` : '';
+				const basisText =
+					state.targetMode === 'cups'
+						? `目標の焙煎豆 ${targetRoasted}g（${state.targetCups}杯分）`
+						: `目標の焙煎豆 ${targetRoasted}g`;
+				outRequiredDetail.textContent = `${basisText} ÷ 歩留まり ${state.revYield}%${marginText}`;
+
+				if (requiredGreen <= 0) {
+					outBatchAdvice.textContent = '目標量を入力すると、1回あたりの分割目安が表示されます。';
+				} else if (requiredGreen <= 150) {
+					outBatchAdvice.innerHTML = `手網焙煎（1回100〜150g目安）で <strong>1回で焼き切れる量</strong> です。`;
+				} else {
+					const batches = Math.ceil(requiredGreen / 150);
+					const perBatch = Math.ceil(requiredGreen / batches);
+					outBatchAdvice.innerHTML = `手網焙煎（1回100〜150g目安）なら <strong>約${perBatch}g × ${batches}回</strong> に分けて焼くと焼きムラを抑えやすくなります。`;
+				}
+			}
+
+			// Event bindings
+			root.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.mode = btn.dataset.mode === 'before' ? 'before' : 'after';
+					render();
+				});
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-preset-green]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					const nextGreen = Number(btn.dataset.presetGreen) || 120;
+					const prevRatio = state.green > 0 && state.roasted <= state.green ? state.roasted / state.green : 0.82;
+					state.green = nextGreen;
+					state.roasted = Math.round(nextGreen * prevRatio * 2) / 2;
+					inGreen.value = String(state.green);
+					inRoasted.value = String(state.roasted);
+					render();
+				});
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-step-roasted]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					const delta = Number(btn.dataset.stepRoasted) || 0;
+					state.roasted = Math.max(5, Math.round((state.roasted + delta) * 2) / 2);
+					inRoasted.value = String(state.roasted);
+					render();
+				});
+			});
+			inGreen.addEventListener('input', () => {
+				state.green = Math.max(0, Number(inGreen.value) || 0);
+				render();
+			});
+			inRoasted.addEventListener('input', () => {
+				state.roasted = Math.max(0, Number(inRoasted.value) || 0);
+				render();
+			});
+			inPicked.addEventListener('input', () => {
+				state.picked = Math.max(0, Number(inPicked.value) || 0);
+				render();
+			});
+			inGrams.addEventListener('input', () => {
+				state.grams = Number(inGrams.value) || 15;
+				inRevGrams.value = String(state.grams);
+				render();
+			});
+			inRevGrams.addEventListener('input', () => {
+				state.grams = Number(inRevGrams.value) || 15;
+				inGrams.value = String(state.grams);
+				render();
+			});
+			inDate.addEventListener('input', () => {
+				state.roastDate = inDate.value || todayStr;
+				render();
+			});
+			inGreenPrice.addEventListener('input', () => {
+				state.greenPrice = Math.max(0, Number(inGreenPrice.value) || 0);
+				render();
+			});
+
+			root.querySelectorAll<HTMLButtonElement>('[data-target-mode]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.targetMode = btn.dataset.targetMode === 'grams' ? 'grams' : 'cups';
+					render();
+				});
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-step-target-cups]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					const delta = Number(btn.dataset.stepTargetCups) || 0;
+					state.targetCups = Math.min(60, Math.max(1, state.targetCups + delta));
+					render();
+				});
+			});
+			inTargetGrams.addEventListener('input', () => {
+				state.targetDirectGrams = Math.max(0, Number(inTargetGrams.value) || 0);
+				render();
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-rev-yield]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.revYield = Number(btn.dataset.revYield) || 82;
+					inRevYield.value = String(state.revYield);
+					render();
+				});
+			});
+			inRevYield.addEventListener('input', () => {
+				state.revYield = Number(inRevYield.value) || 82;
+				render();
+			});
+			root.querySelectorAll<HTMLButtonElement>('[data-margin]').forEach((btn) => {
+				btn.addEventListener('click', () => {
+					state.pickMargin = Number(btn.dataset.margin) || 0;
+					render();
+				});
+			});
+
+			copyBtn.addEventListener('click', async () => {
+				if (!latestMemo) return;
+				let copied = false;
+				try {
+					if (navigator.clipboard && navigator.clipboard.writeText) {
+						await navigator.clipboard.writeText(latestMemo);
+						copied = true;
+					}
+				} catch {
+					copied = false;
+				}
+				if (!copied) {
+					const ta = document.createElement('textarea');
+					ta.value = latestMemo;
+					ta.style.position = 'fixed';
+					ta.style.opacity = '0';
+					document.body.appendChild(ta);
+					ta.select();
+					try {
+						document.execCommand('copy');
+						copied = true;
+					} finally {
+						document.body.removeChild(ta);
+					}
+				}
+				const original = '焙煎メモをコピー';
+				copyBtn.textContent = copied ? 'コピーしました' : '選択してコピーしてください';
+				window.setTimeout(() => {
+					copyBtn.textContent = original;
+				}, 1800);
+			});
+
+			render();
+		});
+	}
+
+	initRoastYieldTools();
+	document.addEventListener('astro:page-load', initRoastYieldTools);
+</script>
