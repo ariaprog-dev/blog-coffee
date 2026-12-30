@@ -2,7 +2,7 @@
 title: 'コーヒー生豆（焙煎用1kg）の選び方ガイド｜品種特性と手網・家庭用焙煎機との相性'
 description: '自宅焙煎向けコーヒー生豆1kgの選び方を解説。コロンビア・ブラジルなど生産国別の味わい傾向、精製法や等級のチェック基準、目的別のおすすめ生豆3銘柄と保管・焙煎の基本を整理します。'
 pubDate: '2026-09-14'
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-30'
 experienceVerified: true
 featured: true
 featuredOrder: 2

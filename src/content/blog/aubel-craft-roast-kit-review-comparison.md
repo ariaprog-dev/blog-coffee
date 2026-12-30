@@ -2,7 +2,7 @@
 title: '自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由'
 description: 'アウベルクラフト遠赤コーヒー焙煎キットの構造と仕様を詳しく解説。四角い焙煎カゴと羽根・遠赤ネットによる焼きムラ抑制の仕組み、手回し焙煎ならではの注意点や1杯あたりのコスパ目安を整理します。'
 pubDate: '2026-09-21'
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-30'
 experienceVerified: true
 heroImage: '/images/original/roaster-base-burner-unit.webp'
 hideHeroImage: true

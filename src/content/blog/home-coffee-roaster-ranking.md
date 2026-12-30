@@ -2,7 +2,7 @@
 title: '家庭用コーヒー焙煎機2モデル比較｜熱風式・直火式の違いと自宅焙煎の選び方'
 description: '熱風式「THE ROASTER」と電熱直火式「SANDBOX SMART R2」の家庭用焙煎機2モデルを仕様比較。自家焙煎15年のドラム検証から見えた火力制御・排気・チャフ対策や初期費用の回収ラインも解説します。'
 pubDate: '2026-09-15'
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-30'
 experienceVerified: true
 heroImage: '/images/original/roaster-perforated-drum-setup.webp'
 hideHeroImage: true
