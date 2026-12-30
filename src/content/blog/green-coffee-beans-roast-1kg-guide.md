@@ -174,6 +174,15 @@ sidebarProducts:
 </ul>
 </div>
 
+<div class="official-ad-callout">
+<div class="official-ad-meta">
+<span class="official-ad-badge">PR・ロースター定期便</span>
+<span class="official-ad-label">Kurasu（京都自家焙煎・国内ロースターのコーヒー定期便）</span>
+</div>
+<p class="official-ad-desc">換気や煙の都合で自家焙煎が難しい場合や、まずはプロの焙煎したてスペシャルティ豆で味の基準を知りたい場合の選択肢です。</p>
+<a href="https://px.a8.net/svt/ejp?a8mat=4B86H0+35PVMY+5T88+5YJRM" target="_blank" rel="sponsored nofollow noopener noreferrer" class="official-ad-btn">新鮮なスペシャルティコーヒー豆を毎月ご自宅にお届け【Kurasu】 →</a><img class="a8-pixel" border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4B86H0+35PVMY+5T88+5YJRM" alt="" />
+</div>
+
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/home-roasting-log-insights/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎15年の試行錯誤ログから見えた、雑味を減らし甘みを残す5原則</a> ／ <a href="/blog/aubel-craft-roast-kit-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自家焙煎の壁を越える。アウベルクラフト焙煎キットで自宅コーヒーが劇的に変わる理由</a> ／ <a href="/guide/roasting/#storage" style="color: #0369a1; font-weight: 600; text-decoration: underline;">焙煎後のエイジングと正しい保存方法（常温・密封管理）</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 8px; background: #fffbeb; font-family: sans-serif;">

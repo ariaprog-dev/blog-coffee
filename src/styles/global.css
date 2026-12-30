@@ -445,4 +445,23 @@ hr {
 	}
 }
 
+img.a8-pixel {
+	width: 1px !important;
+	height: 1px !important;
+	border: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	box-shadow: none !important;
+	border-radius: 0 !important;
+	display: inline !important;
+	vertical-align: baseline !important;
+}
+
+.guide-pr-notice {
+	margin: 0 0 1rem 0 !important;
+	font-size: 0.78rem;
+	line-height: 1.5;
+	color: #786a5e;
+}
+
 
